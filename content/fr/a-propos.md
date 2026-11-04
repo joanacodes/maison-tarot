@@ -1,6 +1,6 @@
 ---
 title: "À propos — Maison Tarot, et moi"
-description: "Maison Tarot est une maison où je vous apprends à lire les cartes. Je suis venue à l’astrologie pour m’en moquer ; 300 tirages à l’aveugle plus tard, je publie mes chiffres."
+description: "Maison Tarot est une maison où l’on apprend à lire les cartes. Je suis venue à l’astrologie pour m’en moquer ; 300 tirages à l’aveugle plus tard, je publie mes chiffres."
 translationKey: about
 eyebrow: "à propos"
 h1: "Une maison, une enseignante, et aucun <em>don</em>."
@@ -31,4 +31,4 @@ Et parce qu’une partie de ce qu’on apporte aux cartes n’est pas pour les c
 
 ## Me contacter
 
-Les cours en visio, pour une personne ou pour un groupe, se demandent par la page [contact](/fr/contact/), comme tout le reste ; vous pouvez aussi écrire à {{< lang-email >}}.
+Pour une question, passez par la page [contact](/fr/contact/), ou écrivez à {{< lang-email >}}.

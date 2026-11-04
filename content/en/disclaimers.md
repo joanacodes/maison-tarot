@@ -10,7 +10,7 @@ lede: "Someone pointed out we sounded pedantic. Fair. So instead of repeating th
 ---
 ## Entertainment {#entertainment}
 
-Everything Maison Tarot offers — video lessons for one person or a group, and readings — is offered **as entertainment**, with no outcome promised, and never in place of a doctor, a lawyer, a financial adviser or a therapist.
+Everything Maison Tarot publishes — the course, The Deck, the articles — is offered **as entertainment**, with no outcome promised, and never in place of a doctor, a lawyer, a financial adviser or a therapist.
 
 That’s what the law expects us to say, and we think it’s fair. Not because we take tarot lightly — we did 300 readings to check — but because **nobody knows how it works**, us included. Saying “entertainment” means promising not to pretend.
 
@@ -47,10 +47,6 @@ Sometimes it’s psychological, sometimes psychiatric. In those cases the right 
 
 “It’s because I’m a Scorpio.” No. A birth chart describes tendencies, not permissions. I tested mine box by box and publish the result; it never once excused me from being responsible for what I do.
 
-## Events {#events}
-
-Free readings at events follow the same rules as everything else: entertainment, adults, refused subjects. Others will hear your reading; come only if you’re comfortable with that.
-
 ## Data {#data}
 
-What we collect and why is in the [privacy policy](/privacy/). The terms of sale are in the [terms](/terms/). The legal notice is [here](/legal-notice/). That’s it, we’re done. You can go back to reading cards.
+What we collect and why is in the [privacy policy](/privacy/). The legal notice is [here](/legal-notice/). That’s it, we’re done. You can go back to reading cards.

@@ -1,6 +1,6 @@
 ---
 title: "About — Maison Tarot, and me"
-description: "Maison Tarot is a house where I teach you to read the cards. I came to astrology to mock it; 300 blind readings later, I publish my numbers."
+description: "Maison Tarot is a house where you learn to read the cards. I came to astrology to mock it; 300 blind readings later, I publish my numbers."
 translationKey: about
 eyebrow: "about"
 h1: "A house, a teacher, and no <em>gift</em>."
@@ -31,4 +31,4 @@ And because some of what people bring to the cards isn’t for the cards: when i
 
 ## Get in touch
 
-For a lesson (by video, just you or a group, on request) or for anything else, use the [contact](/contact/) page, or write to {{< lang-email >}}.
+For a question, use the [contact](/contact/) page, or write to {{< lang-email >}}.

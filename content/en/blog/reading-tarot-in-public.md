@@ -23,7 +23,7 @@ The silence rule helps more in public than anywhere else. The person gives no qu
 
 ## Consent, twice {#consent}
 
-I always ask permission before reading someone, wherever we are. In public, consent comes twice: to being read at all, and to being read in front of others. [The note on events](/disclaimers/#events) says it plainly: a reading in front of others is a reading in front of others, so come only if that suits you.
+I always ask permission before reading someone, wherever we are. In public, consent comes twice: to being read at all, and to being read in front of others. A reading in front of others is a reading in front of others, so check that the person is comfortable with that before the first card.
 
 At Maison Tarot's events, people register and are drawn at random, so they've opted in. I still check at the table, in a sentence that makes saying no painless: "You're happy to be read here, with everyone listening? It's completely fine if not."
 

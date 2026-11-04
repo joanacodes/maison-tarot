@@ -1,6 +1,6 @@
 ---
 title: "Le Guide du lecteur — gratuit, toujours"
-description: "Le Guide du lecteur de Maison Tarot : par où commencer devant une carte inconnue, sans mémoriser les 78. Gratuit, par email, avec les prochains événements en ligne."
+description: "Le Guide du lecteur de Maison Tarot : par où commencer devant une carte inconnue, sans mémoriser les 78. Gratuit, par email."
 translationKey: guide
 eyebrow: "gratuit"
 h1: "Devant une carte inconnue, <em>savoir par où commencer</em>."
@@ -15,7 +15,6 @@ navTitle: "Le Guide du lecteur"
 - Le cycle des nombres, de 1 à 10, avec des exemples que tout le monde connaît.
 - Les quatre éléments et les deux énergies, en une page chacune.
 - Un exercice : tirer une carte inconnue et la lire avec ces seules clés de lecture.
-- Les dates des prochaines lectures gratuites en ligne.
 
 ## Ce qu’il n’y a pas dedans
 

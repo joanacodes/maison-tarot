@@ -1,9 +1,9 @@
 ---
-title: "Learn to read tarot: a free course, the 78 cards, free events"
-description: "Maison Tarot: learn to read tarot in English, from Paris, without memorising 78 meanings. A free course, every card through its lenses, free events. 300 blind readings, numbers published."
+title: "Learn to read tarot: a free course and the 78 cards"
+description: "Maison Tarot: learn to read tarot in English, from Paris, without memorising 78 meanings. A free course and every card through its lenses. 300 blind readings, numbers published."
 translationKey: home
 h1: "Cards aren’t magic. <em>You</em> are."
-lede: "A house where you learn to read tarot — and then find out you never needed the cards. A free course, the whole deck, free events, from Paris. And I count my misses."
+lede: "A house where you learn to read tarot — and then find out you never needed the cards. A free course and the whole deck, from Paris. And I count my misses."
 ctaPrimary: { label: "Start the free course", ref: "/learn-tarot" }
 ctaSecondary: { label: "Open The Deck", ref: "/library/tarot-cards" }
 heroImage: "hero.jpg"
@@ -15,7 +15,7 @@ stepsText: "Practice comes first: you draw a card in the first ten minutes, and 
 steps:
   - { title: "You draw", text: "A card you’ve never seen, right away. No vocabulary, no meanings. Just what you see.", image: "step-1.jpg", alt: "A hand turning over a card" }
   - { title: "You read with a lens", text: "The colours, the number, the element. One at a time. The card starts talking without you having learned it.", image: "step-2.jpg", alt: "A card, a notebook, a note" }
-  - { title: "We check", text: "You read; I say what holds and what doesn’t, and why. The moment you think “I can actually do this” — that’s the point.", image: "step-3.jpg", alt: "Two people leaning over a spread" }
+  - { title: "You check", text: "Write down what you read, then see what held. The moment you think “I can actually do this” — that’s the point.", image: "step-3.jpg", alt: "A notebook open beside a card" }
 offers:
   - kicker: "free · the course"
     title: "Learn"
@@ -37,16 +37,6 @@ offers:
     details:
       - { q: "On a card page", a: "Its lens table, what the drawing shows, what I make of it, and an example of the card in a reading." }
       - { q: "The bonus", a: "Thirty symbols, the Tree of Life, the history of the cards and the people who changed them." }
-  - kicker: "free readings · online"
-    title: "Events"
-    text: "Free readings nights and webinars, online; workshops are announced there too. This is where the readings happen — and they aren’t for sale."
-    cta: "See events"
-    ref: "/events"
-    image: "event.jpg"
-    alt: "An online readings night"
-    details:
-      - { q: "How it works", a: "You register, a few people are drawn at random, each gets a reading in front of the others having told me nothing." }
-      - { q: "What I refuse", a: "Health, death, pregnancy, ongoing legal matters, money, curses. Even for free." }
 methodImage: "method.jpg"
 methodAlt: "The tally notebook of the 300 readings, open on a table"
 methodTitle: "Before every reading, I tell myself I’m about to talk <em>nonsense</em>."

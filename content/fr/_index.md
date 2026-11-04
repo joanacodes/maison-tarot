@@ -1,9 +1,9 @@
 ---
-title: "Apprendre à lire le tarot : un parcours gratuit, les 78 cartes, des soirées gratuites"
-description: "Maison Tarot : apprendre à lire le tarot en français, depuis Paris, sans retenir 78 significations. Un parcours gratuit, chaque carte par ses clés, des événements gratuits. 300 tirages à l’aveugle, chiffres publiés."
+title: "Apprendre à lire le tarot : un parcours gratuit et les 78 cartes"
+description: "Maison Tarot : apprendre à lire le tarot en français, depuis Paris, sans retenir 78 significations. Un parcours gratuit et chaque carte par ses clés. 300 tirages à l’aveugle, chiffres publiés."
 translationKey: home
 h1: "Les cartes ne sont pas magiques. <em>Vous</em>, si."
-lede: "Une maison où l’on apprend à lire le tarot — puis où l’on découvre qu’on n’avait pas besoin des cartes. Un parcours gratuit, le jeu entier, des événements gratuits, depuis Paris. Et je compte mes erreurs."
+lede: "Une maison où l’on apprend à lire le tarot — puis où l’on découvre qu’on n’avait pas besoin des cartes. Un parcours gratuit et le jeu entier, depuis Paris. Et je compte mes erreurs."
 ctaPrimary: { label: "Commencer le parcours gratuit", ref: "/apprendre-le-tarot" }
 ctaSecondary: { label: "Ouvrir le Jeu", ref: "/bibliotheque/cartes-tarot" }
 heroImage: "hero.jpg"
@@ -15,7 +15,7 @@ stepsText: "On commence par la pratique : vous tirez une carte dans les dix prem
 steps:
   - { title: "Vous tirez", text: "Une carte que vous n’avez jamais vue, tout de suite. Sans vocabulaire, sans significations. Juste ce que vous voyez.", image: "step-1.jpg", alt: "Une main retourne une carte" }
   - { title: "Vous lisez avec une clé de lecture", text: "Les couleurs, le nombre, l’élément. Une seule à la fois. La carte se met à parler sans que vous l’ayez apprise.", image: "step-2.jpg", alt: "Une carte, un carnet, une note" }
-  - { title: "On vérifie", text: "Vous lisez ; je vous dis ce qui tient et ce qui ne tient pas, et pourquoi. Le moment où vous vous dites « je sais faire ça » — c’est le but.", image: "step-3.jpg", alt: "Deux personnes penchées sur un tirage" }
+  - { title: "Vous vérifiez", text: "Notez ce que vous avez lu, puis regardez ce qui a tenu. Le moment où vous vous dites « je sais faire ça » — c’est le but.", image: "step-3.jpg", alt: "Un carnet ouvert à côté d’une carte" }
 offers:
   - kicker: "gratuit · le parcours"
     title: "Apprendre"
@@ -37,16 +37,6 @@ offers:
     details:
       - { q: "Sur une page de carte", a: "Son tableau de clés, ce que montre le dessin, ce que j’en lis, et un exemple de la carte dans un tirage." }
       - { q: "Le bonus", a: "Trente symboles, l’Arbre de vie, l’histoire du jeu et les personnes qui l’ont transformé." }
-  - kicker: "lectures gratuites · en ligne"
-    title: "Événements"
-    text: "Soirées de lectures gratuites et webinaires, en ligne ; les ateliers y sont annoncés aussi. C’est là que les lectures ont lieu — et elles ne se vendent pas."
-    cta: "Voir les événements"
-    ref: "/evenements"
-    image: "event.jpg"
-    alt: "Une soirée de lectures en ligne"
-    details:
-      - { q: "Comment ça marche", a: "Vous vous inscrivez, quelques personnes sont tirées au sort, chacune reçoit une lecture devant les autres sans rien m’avoir dit." }
-      - { q: "Ce que je refuse", a: "Santé, décès, grossesse, procédures en cours, argent, malédictions. Même gratuitement." }
 methodImage: "method.jpg"
 methodAlt: "Carnet de comptage des 300 tirages, ouvert sur une table"
 methodTitle: "Avant chaque tirage, je me dis que je vais dire <em>n’importe quoi</em>."

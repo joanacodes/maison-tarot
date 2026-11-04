@@ -23,7 +23,7 @@ En public, la règle du silence sert plus que partout ailleurs. La personne lue 
 
 ## Le consentement, deux fois {#consentement}
 
-Où que l’on soit, un oui passe avant la première carte. En public, le consentement se donne deux fois : pour être lu, et pour être lu devant les autres. [La note sur les événements](/fr/avertissements/#evenements) le dit clairement : une lecture devant d’autres est une lecture devant d’autres, alors ne venez que si ça vous convient.
+Où que l’on soit, un oui passe avant la première carte. En public, le consentement se donne deux fois : pour être lu, et pour être lu devant les autres. Une lecture devant d’autres est une lecture devant d’autres : vérifiez que la personne est à l’aise avec ça avant la première carte.
 
 Aux événements de Maison Tarot, les gens s’inscrivent et sont tirés au sort : ils ont donc choisi d’y être. Je vérifie quand même à la table, avec une phrase qui rend le « non » facile : « Ça vous va d’être lue ici, devant tout le monde ? Aucun souci si ce n’est pas le cas. »
 

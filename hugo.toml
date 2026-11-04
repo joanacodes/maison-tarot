@@ -159,10 +159,6 @@ enableGitInfo = true
     pageRef = "/blog"
     weight = 30
   [[languages.fr.menus.main]]
-    name = "Événements"
-    pageRef = "/evenements"
-    weight = 40
-  [[languages.fr.menus.main]]
     name = "À propos"
     pageRef = "/a-propos"
     weight = 50
@@ -183,10 +179,6 @@ enableGitInfo = true
     pageRef = "/mentions-legales"
     weight = 30
   [[languages.fr.menus.footer]]
-    name = "CGV"
-    pageRef = "/cgv"
-    weight = 40
-  [[languages.fr.menus.footer]]
     name = "Confidentialité"
     pageRef = "/confidentialite"
     weight = 50
@@ -204,10 +196,6 @@ enableGitInfo = true
     name = "Blog"
     pageRef = "/blog"
     weight = 30
-  [[languages.en.menus.main]]
-    name = "Events"
-    pageRef = "/events"
-    weight = 40
   [[languages.en.menus.main]]
     name = "About"
     pageRef = "/about"
@@ -228,10 +216,6 @@ enableGitInfo = true
     name = "Legal notice"
     pageRef = "/legal-notice"
     weight = 30
-  [[languages.en.menus.footer]]
-    name = "Terms"
-    pageRef = "/terms"
-    weight = 40
   [[languages.en.menus.footer]]
     name = "Privacy"
     pageRef = "/privacy"

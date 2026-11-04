@@ -1,4 +1,6 @@
 ---
+# Masquées (nov. 2026) : rien n'est vendu. Pour les remettre : draft: false, les remettre dans le menu du pied de page, et retirer /cgv/ des alias des mentions légales.
+draft: true
 title: "Conditions générales de vente"
 description: "CGV de Maison Tarot : nature des prestations, accès, prix, rétractation, annulation, refus, responsabilité, droit applicable."
 translationKey: terms

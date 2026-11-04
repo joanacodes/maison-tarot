@@ -10,7 +10,7 @@ lede: "On nous a fait remarquer qu’on avait l’air pédants. C’est vrai. Al
 ---
 ## Le divertissement {#divertissement}
 
-Tout ce que propose Maison Tarot — des cours en visio, seul ou en groupe, et des lectures — l’est **à titre de divertissement**, sans résultat promis, et jamais à la place d’un médecin, d’un avocat, d’un conseiller financier ou d’un thérapeute.
+Tout ce que publie Maison Tarot — le parcours, le Jeu, les articles — l’est **à titre de divertissement**, sans résultat promis, et jamais à la place d’un médecin, d’un avocat, d’un conseiller financier ou d’un thérapeute.
 
 C’est ce que la loi attend qu’on dise, et on le trouve juste. Pas parce qu’on prend le tarot à la légère — on a fait 300 tirages pour le vérifier — mais parce que **personne ne sait comment ça marche**, nous compris. Dire « divertissement », c’est promettre de ne pas prétendre.
 
@@ -47,10 +47,6 @@ Parfois c’est psychologique, parfois psychiatrique. Dans ces cas-là, la bonne
 
 « C’est parce que je suis Scorpion. » Non. Un thème astral décrit des tendances, pas des permissions. J’ai testé le mien case par case et je publie le résultat ; ça ne m’a jamais dispensée d’être responsable de ce que je fais.
 
-## Les événements {#evenements}
-
-Les lectures gratuites en événement suivent les mêmes règles que tout le reste : divertissement, majeurs, sujets refusés. Une lecture devant les autres, c’est une lecture devant les autres : venez seulement si ça vous va.
-
 ## Les données {#donnees}
 
-Ce qu’on collecte et pourquoi est dans la [politique de confidentialité](/fr/confidentialite/). Les conditions de vente sont dans les [CGV](/fr/cgv/). Les mentions légales sont [ici](/fr/mentions-legales/). Voilà, c’est fini. Vous pouvez retourner lire des cartes.
+Ce qu’on collecte et pourquoi est dans la [politique de confidentialité](/fr/confidentialite/). Les mentions légales sont [ici](/fr/mentions-legales/). Voilà, c’est fini. Vous pouvez retourner lire des cartes.

@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/cgv/"
 title: "Mentions légales"
 description: "Mentions légales de Maison Tarot : éditeur, hébergeur, propriété intellectuelle, nature des services."
 translationKey: legal
@@ -25,4 +27,4 @@ Les textes, données publiées et éléments graphiques de ce site sont la propr
 
 ## Nature des services
 
-Ce que sont les services, et ce qu’ils ne sont pas, est précisé dans les [CGV](/fr/cgv/), et en mots simples sur la page des [avertissements](/fr/avertissements/). Réservé aux personnes majeures. Données personnelles : la [politique de confidentialité](/fr/confidentialite/).
+Ce que propose le site, et ce qu’il ne propose pas, est précisé en mots simples sur la page des [avertissements](/fr/avertissements/). Réservé aux personnes majeures. Données personnelles : la [politique de confidentialité](/fr/confidentialite/).

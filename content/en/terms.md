@@ -1,4 +1,6 @@
 ---
+# Hidden (Nov 2026): nothing is sold. To bring it back: draft: false, add it back to the footer menu, and remove /terms/ from the legal notice's aliases.
+draft: true
 title: "Terms of sale"
 description: "Maison Tarot terms: nature of services, access, prices, withdrawal, cancellation, refusals, liability, governing law."
 translationKey: terms

@@ -1,4 +1,6 @@
 ---
+# Masquée (nov. 2026) : plus de cours ni d'événements, donc plus de page locale. Pour la remettre : draft: false, et retirer ses adresses des alias de la page Apprendre.
+draft: true
 title: "Learn tarot online, wherever you are: free to start, one to one by video"
 description: "Learn tarot online with Maison Tarot, in any time zone: a free course, the 78 cards and their lenses, free live events, and video lessons when you ask, alone or with others."
 translationKey: learn-online

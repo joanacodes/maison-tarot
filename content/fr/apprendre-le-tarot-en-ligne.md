@@ -1,4 +1,6 @@
 ---
+# Masquée (nov. 2026) : plus de cours ni d'événements, donc plus de page locale. Pour la remettre : draft: false, et retirer ses adresses des alias de la page Apprendre.
+draft: true
 title: "Apprendre le tarot en ligne, où que vous soyez : un parcours gratuit et des cours à votre heure"
 description: "Apprendre le tarot en ligne avec Maison Tarot : un parcours gratuit, des soirées gratuites en direct et des cours en visio, en tête-à-tête ou en groupe, sur demande. Comment ça marche depuis la Belgique, la Suisse, le Québec ou ailleurs."
 translationKey: learn-online

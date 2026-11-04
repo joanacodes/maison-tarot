@@ -1,4 +1,6 @@
 ---
+# Masqué (nov. 2026) avec la section Événements. Pour le remettre : draft: false.
+draft: true
 title: "Halloween 2027: a free online readings night"
 description: "Halloween night, online and free: six people drawn at random, one reading each, in front of the others. You tell me nothing beforehand."
 translationKey: ev-halloween-2027

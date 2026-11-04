@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/terms/"
 title: "Legal notice"
 description: "Maison Tarot legal notice: publisher, hosting provider, intellectual property, nature of the services."
 translationKey: legal
@@ -27,4 +29,4 @@ Texts, published data and graphic elements on this site belong to the publisher 
 
 ## Nature of the services
 
-What the services are, and what they aren’t, is set out in the [terms](/terms/), and in plain words on the [disclaimers page](/disclaimers/). Adults only. Personal data: the [privacy policy](/privacy/).
+What the site offers, and what it doesn’t, is set out in plain words on the [disclaimers page](/disclaimers/). Adults only. Personal data: the [privacy policy](/privacy/).

@@ -1,4 +1,6 @@
 ---
+# Masqué (nov. 2026) avec la section Événements. Pour le remettre : draft: false.
+draft: true
 title: "Samhain 2027: one hour on the Samhain spread"
 description: "A free online hour for Samhain: the three-card stocktake spread, read live on volunteers, with questions at the end."
 translationKey: ev-samhain-2027

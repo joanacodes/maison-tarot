@@ -1,4 +1,6 @@
 ---
+# Masquée (nov. 2026) : plus de cours ni d'événements, donc plus de page locale. Pour la remettre : draft: false, et retirer ses adresses des alias de la page Apprendre.
+draft: true
 title: "Le tarot à Paris : parcours gratuit, soirées en ligne et cours en visio"
 description: "Apprendre à lire le tarot à Paris avec Maison Tarot : un parcours gratuit, les 78 cartes du Jeu, des soirées gratuites en ligne à l’heure de Paris, et un cours particulier en visio si vous le demandez."
 type: metro

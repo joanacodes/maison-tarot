@@ -1,6 +1,6 @@
 ---
 title: "The Readers’ Guide — free, always"
-description: "The Maison Tarot Readers’ Guide: how to read a card you’ve never seen, without memorising all 78. Free, by email, with the next online events."
+description: "The Maison Tarot Readers’ Guide: how to read a card you’ve never seen, without memorising all 78. Free, by email."
 translationKey: guide
 eyebrow: "free"
 h1: "Read a card you’ve <em>never seen</em>."
@@ -15,7 +15,6 @@ navTitle: "The Readers’ Guide"
 - The number cycle, 1 to 10, with examples everybody knows.
 - The four elements and the two energies, one page each.
 - An exercise: draw an unknown card and read it with only these lenses.
-- The dates of the next free online readings.
 
 ## What isn’t in it
 

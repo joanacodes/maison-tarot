@@ -1,4 +1,6 @@
 ---
+# Masquée (nov. 2026) : plus de cours ni d'événements, donc plus de page locale. Pour la remettre : draft: false, et retirer ses adresses des alias de la page Apprendre.
+draft: true
 title: "Tarot in London: learn to read in English, online, an hour behind Paris"
 description: "Learn to read tarot from London with Maison Tarot: a free course and The Deck, free online events an hour behind Paris, and one-to-one video lessons in pounds."
 type: metro

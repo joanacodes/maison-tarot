@@ -2,9 +2,41 @@
 title: "Apprendre le tarot : la méthode complète pour lire les cartes sans les apprendre par cœur"
 description: "Apprendre à lire le tarot Rider-Waite-Smith avec cinq clés de lecture — couleurs, éléments, numérologie, énergies, modes — au lieu de 78 significations. Le parcours gratuit de Maison Tarot, dans l’ordre, avec un premier tirage à faire aujourd’hui."
 translationKey: learn
-# L'ancien index de la Bibliothèque redirige ici : c'est d'ici que partent les clés de lecture et le Jeu.
+# Mènent ici : l'ancien index de la Bibliothèque, et les pages de ville et « en ligne » masquées (nov. 2026), avec leurs anciennes adresses.
 aliases:
   - "/bibliotheque/"
+  - "/tarot-paris/"
+  - "/france/"
+  - "/france/tarot-paris/"
+  - "/apprendre-le-tarot-en-ligne/"
+  - "/france/tarot-bordeaux/"
+  - "/france/tarot-lille/"
+  - "/france/tarot-lyon/"
+  - "/france/tarot-marseille/"
+  - "/france/tarot-montpellier/"
+  - "/france/tarot-nantes/"
+  - "/france/tarot-nice/"
+  - "/france/tarot-rennes/"
+  - "/france/tarot-strasbourg/"
+  - "/france/tarot-toulouse/"
+  - "/belgique/"
+  - "/belgique/tarot-bruxelles/"
+  - "/belgique/tarot-charleroi/"
+  - "/belgique/tarot-liege/"
+  - "/belgique/tarot-namur/"
+  - "/suisse/"
+  - "/suisse/tarot-geneve/"
+  - "/suisse/tarot-lausanne/"
+  - "/quebec/"
+  - "/quebec/tarot-gatineau/"
+  - "/quebec/tarot-laval/"
+  - "/quebec/tarot-montreal/"
+  - "/quebec/tarot-quebec/"
+  - "/quebec/tarot-sherbrooke/"
+  - "/luxembourg/"
+  - "/luxembourg/tarot-luxembourg-ville/"
+  - "/monaco/"
+  - "/monaco/tarot-monaco/"
 navTitle: "Apprendre le tarot"
 eyebrow: "le parcours"
 h1: "Apprendre le tarot sans apprendre <em>78 cartes</em>."
@@ -58,6 +90,6 @@ Trois cents tirages gratuits, chaque fois sans connaître ni la question ni la v
 
 ## Quand vous voulez quelqu’un en face {#en-face}
 
-Lire seul apprend beaucoup ; lire devant quelqu’un qui vous dit ce qui tient apprend plus vite. C’est ce qu’est un cours, seul avec moi ou en groupe : [écrivez-moi](/fr/contact/). Les [événements](/fr/evenements/) sont gratuits, et c’est là que les lectures ont lieu, devant tout le monde.
+Lire seul apprend beaucoup ; lire pour quelqu’un d’autre, carnet ouvert pour noter ce qui a tenu, apprend plus vite. [Où trouver des volontaires](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) liste les endroits où j’ai trouvé les miens.
 
 Et si vous préférez d’abord lire tranquillement : [le Guide du lecteur](/fr/guide/) tient les cinq clés en quelques pages, gratuitement, pour toujours.

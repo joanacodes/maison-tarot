@@ -1,4 +1,6 @@
 ---
+# Masqué (nov. 2026) avec la section Événements. Pour le remettre : draft: false.
+draft: true
 title: "Samhain 2027 : une heure sur le tirage de Samhain"
 description: "Une heure gratuite en ligne pour Samhain : le tirage de l’inventaire en trois cartes, lu en direct sur des volontaires, avec les questions à la fin."
 translationKey: ev-samhain-2027
