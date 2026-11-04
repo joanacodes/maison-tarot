@@ -75,9 +75,12 @@
     <div class="s5">
       <p class="eyebrow">{{ if $fr }}Où{{ else }}Where{{ end }}</p>
       <h2 class="mt-0">{{ $p.whereTitle }}</h2>
+      {{- /* Les pages pays ont été fondues dans une page « en ligne » par langue (leurs adresses redirigent) :
+           la liste suit donc les pages de ville qui restent, puis la page en ligne, au lieu des pays des données. */ -}}
+      {{ $where := sort (where .Site.RegularPages "Type" "metro") "Params.city" "asc" }}
+      {{ with .Site.GetPage (cond $fr "/apprendre-le-tarot-en-ligne" "/learn-tarot-online") }}{{ $where = $where | append . }}{{ end }}
       <ul class="index-list">
-        {{ $mine := slice }}{{ range $key, $c := hugo.Data.countries }}{{ if eq $c.lang $lang }}{{ $mine = $mine | append (merge $c (dict "key" $key)) }}{{ end }}{{ end }}
-        {{ range sort $mine "weight" "asc" }}{{ $c := . }}{{ with $.Site.GetPage (printf "/%s" .key) }}<li><a href="{{ .RelPermalink }}"><span><span class="title">{{ $c.name }}</span>{{ with $c.note }}<span class="meta">{{ . }}</span>{{ end }}</span><span class="arrow">→</span></a></li>{{ end }}{{ end }}
+        {{ range $where }}<li><a href="{{ .RelPermalink }}"><span><span class="title">{{ .Params.city | default (.Params.navTitle | default .Title) }}</span><span class="meta">{{ with .Params.region }}{{ . }}{{ else }}{{ if $fr }}Où que vous soyez{{ else }}Wherever you are{{ end }}{{ end }}</span></span><span class="arrow">→</span></a></li>{{ end }}
       </ul>
     </div>
     <div class="s6 o7">{{ partial "guide-form.html" (dict "ctx" . "photo" "guide.jpg") }}</div>

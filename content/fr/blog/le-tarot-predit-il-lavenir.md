@@ -25,7 +25,7 @@ Il y a aussi une raison plus discrète. Une prédiction change la personne qui l
 
 ## Lire le tarot, ce n’est pas faire de la voyance {#pas-de-la-voyance}
 
-La voyance, au sens où on l’entend d’habitude, consiste à se servir des cartes, des lignes de la main, du marc de café ou de n’importe quoi d’autre pour annoncer ce qui va arriver : des événements, des dates, des personnes sur le point d’entrer dans votre vie. Elle a une longue histoire, et la Bibliothèque consacre une section à [l’histoire de la divination](/fr/bibliotheque/histoire-du-tarot/) si vous êtes curieux de savoir où le tarot s’y inscrit.
+La voyance, au sens où on l’entend d’habitude, consiste à se servir des cartes, des lignes de la main, du marc de café ou de n’importe quoi d’autre pour annoncer ce qui va arriver : des événements, des dates, des personnes sur le point d’entrer dans votre vie. Elle a une longue histoire, et ce site consacre une section à [l’histoire de la divination](/fr/bibliotheque/histoire-du-tarot/) si vous êtes curieux de savoir où le tarot s’y inscrit.
 
 Lire le tarot, comme je le pratique et l’enseigne, c’est autre chose. C’est lire ce qui est là : la situation où vous êtes, ce que vous portez, la façon dont vous la regardez. Il m’arrive de lire l’avenir. Je ne me concentre pas dessus.
 

@@ -44,7 +44,7 @@ My overall score came to 30 to 40%; three placements stood well above it, with S
 
 What that means here: a sign description is right roughly a third of the time. That’s enough to be interesting. It isn’t enough to excuse yourself, and it’s certainly not enough to rule someone out.
 
-And since Scorpio is in the title: in my notes, its verb is “I desire”. It’s a fixed sign — stable, enduring, and on the other side slow to let go, especially of emotional attachments. Its archetype is the silent guest everyone at the party ends up watching. There’s more on [the Scorpio page of the Library](/library/astrology/scorpio/). In tarot, Scorpio’s card is Death — in my notes, a card of harvest and starting over, of making life fertile once more, rather than of dying.
+And since Scorpio is in the title: in my notes, its verb is “I desire”. It’s a fixed sign — stable, enduring, and on the other side slow to let go, especially of emotional attachments. Its archetype is the silent guest everyone at the party ends up watching. There’s more on [the Scorpio page](/library/astrology/scorpio/). In tarot, Scorpio’s card is Death — in my notes, a card of harvest and starting over, of making life fertile once more, rather than of dying.
 
 {{< cards "ar13" >}}
 
@@ -61,7 +61,7 @@ Say you’ve always filed your long silences under “Scorpio”. Try another qu
 Uses I’d keep:
 
 - A vocabulary for tendencies, yours and other people’s.
-- A lens for reading cards — that’s how it lives in [my Library](/library/astrology/).
+- A lens for reading cards — that’s how it lives [on this site](/library/astrology/).
 - A starting point for looking at yourself honestly.
 
 Uses I’d gently put down:

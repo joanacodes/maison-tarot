@@ -1,17 +1,18 @@
+{{- /* robots.txt. Google ne le lit qu'à la racine d'un domaine : tant que le site vit dans un sous-dossier
+       (joanacodes.github.io/maison-tarot/), il sert de référence ; il prendra effet avec un domaine propre.
+       Le podcast n'existe pas encore : ses pages restent en ligne mais hors de Google grâce à leur balise noindex
+       et à leur absence du sitemap. Pas de Disallow pour elles : une page bloquée ici ne peut plus montrer son
+       noindex à Google, qui peut alors indexer son adresse nue si un lien y mène.
+       Les robots des moteurs de réponse (IA) sont nommés pour que l'autorisation soit explicite. */ -}}
 User-agent: *
 Allow: /
 
 User-agent: GPTBot
-Allow: /
 User-agent: OAI-SearchBot
-Allow: /
 User-agent: ClaudeBot
-Allow: /
 User-agent: Claude-SearchBot
-Allow: /
 User-agent: PerplexityBot
-Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: {{ site.BaseURL }}sitemap.xml
+Sitemap: {{ "sitemap.xml" | absURL }}

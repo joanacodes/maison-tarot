@@ -63,4 +63,4 @@ Si rien de tout cela ne vous est encore arrivé, c’est le point de départ de 
 4. Dites ce que vous voyez et tout ce qui se présente, mot ou image, même si ça paraît sans rapport.
 5. Notez ce que vous avez dit, puis demandez si ça évoque quelque chose.
 
-Si vous préférez essayer avec quelqu’un à vos côtés, chaque [atelier de Maison Tarot](/fr/ateliers/) commence par une carte posée devant vous dans les dix premières minutes, et les explications viennent après.
+Si vous préférez essayer avec quelqu’un à vos côtés, écrivez-moi pour une [leçon particulière en visio](/fr/contact/) : une carte est posée devant vous dès les premières minutes, et les explications viennent après.

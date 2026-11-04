@@ -62,4 +62,4 @@ Say the Eight of Pentacles comes up next to the Ten of Wands: skill and effort, 
 
 Take the fourteen Pentacles out of your deck and draw one each morning with a single question: what has value for me today? Write the answer in a line. By the end of the week you’ll notice how few of the answers were about money.
 
-The elements reward a longer look: each [workshop](/workshops/) gives one lens three full hours.
+The elements reward a longer look, and the [free course](/learn-tarot/) gives them their turn, one lens at a time.

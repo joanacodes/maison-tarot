@@ -21,7 +21,7 @@ It isn't a single day. Saturn moves slowly and, seen from Earth, appears to back
 
 To find yours, look up where Saturn sits in your [birth chart](/blog/what-is-a-birth-chart/), sign and degree, then check when Saturn reaches that degree again. Most chart sites have a transit tool that shows it.
 
-In a chart, Saturn is structure, responsibility, limits, and the work that takes years ([its Library page](/library/astrology/saturn/) has the detail). So its return is read as a review: Saturn comes back to check the foundations.
+In a chart, Saturn is structure, responsibility, limits, and the work that takes years ([its own page](/library/astrology/saturn/) has the detail). So its return is read as a review: Saturn comes back to check the foundations.
 
 ## What people report around 29 {#what-people-report}
 

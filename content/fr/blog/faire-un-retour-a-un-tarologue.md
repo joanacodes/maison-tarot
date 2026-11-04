@@ -53,7 +53,7 @@ Devant le même tirage, deux lecteurs racontent parfois deux histoires, chacun a
 
 Après, pas pendant. Pendant le tirage, gardez un visage tranquille et laissez parler ; réagir en cours de route donne des informations, et ensuite personne ne sait plus ce qui a vraiment été lu. C’est toute la logique de la règle du silence.
 
-Puis assez vite, tant qu’il peut encore le noter. En groupe — dans un [atelier](/fr/ateliers/), par exemple —, on parle du tirage, jamais de la personne. Quel que soit le cadre, cet ordre fonctionne :
+Puis assez vite, tant qu’il peut encore le noter. En groupe — pendant une [soirée de tirages en ligne](/fr/blog/soiree-tirage-gratuit/), par exemple —, on parle du tirage, jamais de la personne. Quel que soit le cadre, cet ordre fonctionne :
 
 1. « Ça, ça a résonné : » et sa phrase, mot pour mot.
 2. « Ça, non : » et le passage, sans détour.

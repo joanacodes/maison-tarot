@@ -13,7 +13,7 @@ related:
 - /library/four-elements/air
 - /library/feminine-masculine-energies
 notClaim:
-- Cups as Water is the convention of the 1909 deck every Library page uses, not a universal rule.
+- Cups as Water is the convention of the 1909 deck every page here uses, not a universal rule.
 - Water names the plane — feelings, bonds, what has been left to seep — and stops there. No Cup forecasts whether a love will last.
 categories:
 - Elements

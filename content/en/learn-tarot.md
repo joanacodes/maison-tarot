@@ -2,6 +2,9 @@
 title: "Learn tarot: the complete method for reading the cards without memorising them"
 description: "Learn to read the Rider-Waite-Smith tarot with five lenses — colours, elements, numerology, energies, modes — instead of 78 meanings. Maison Tarot’s free path, in order, with a first reading to do today."
 translationKey: learn
+# L'ancien index de la Bibliothèque redirige ici : c'est d'ici que partent les clés de lecture et le Jeu.
+aliases:
+  - "/library/"
 navTitle: "Learn tarot"
 eyebrow: "the path"
 h1: "Learn tarot without learning <em>78 cards</em>."
@@ -16,7 +19,7 @@ faq:
   - q: "Do you need a gift to read cards?"
     a: "No. Reading isn't reserved for a few people born with something extra. Over 300 free readings for strangers I kept a tally of hits and misses, and the method is published so you can learn it."
   - q: "Which tarot deck should a beginner choose?"
-    a: "The 1909 Rider-Waite-Smith. Its pictures show what’s happening even on the numbered cards, so the book is optional from day one — and the whole Library is built on that deck."
+    a: "The 1909 Rider-Waite-Smith. Its pictures show what’s happening even on the numbered cards, so the book is optional from day one — and every card page in The Deck is built on it."
   - q: "Should I read reversed cards?"
     a: "A choice, not a rule. Start upright; the lenses already say what the card is about, and the context says whether it's blocked or overflowing."
 ---
@@ -24,7 +27,14 @@ faq:
 
 A Rider-Waite-Smith card doesn't have *one* meaning. It has a number, a house, colours, a posture, sometimes an astrological sign — and the combination is what speaks. Learning "the Five of Cups means grief" is learning an answer without the question. Learning that *five* is conflict and *Water* is emotion means you can read the Five of Cups, the Five of Swords, the Five of Wands, the Five of Pentacles — and any five you've never seen.
 
-That's the principle of the whole [Library](/library/): lenses, not meanings.
+That's the principle of this course, and of every card page in [The Deck](/library/tarot-cards/): lenses, not meanings.
+
+## How the course goes {#course}
+
+1. [The method](/method/): how I read, why I ask for silence, and how I count.
+2. The five lenses, one at a time, below.
+3. Your first reading, today.
+4. [The Deck](/library/tarot-cards/): each of the 78 cards read through its lenses, for when you want to check yourself.
 
 ## The five lenses, in order {#the-five-lenses}
 
@@ -48,6 +58,6 @@ Three hundred strangers got a free reading from me, none of them saying a word a
 
 ## When you want someone in front of you {#in-front}
 
-Reading alone teaches a lot; reading in front of someone teaches faster. Each [workshop](/workshops/) works through a single lens with twelve people over three hours, and closes with each person reading an unfamiliar card to the group. The [sessions](/sessions/) do the same one-to-one. The [events](/events/) are free, and that's where the readings happen.
+Reading alone teaches a lot; reading in front of someone teaches faster. The [events](/events/) are free, and that's where the readings happen, in front of everyone. If you'd like an hour one-to-one by video, [write to me](/contact/).
 
 And if you'd rather read quietly first: [the Readers' Guide](/guide/) holds the five lenses in a few pages, free, always.

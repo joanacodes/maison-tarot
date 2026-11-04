@@ -3,6 +3,8 @@
 baseURL = "https://www.maisontarot.example/"
 title = "Maison Tarot"
 enableRobotsTXT = true
+# Dates « lastmod » exactes (sitemap, données structurées) tirées de l’historique git ; le déploiement récupère tout l’historique (fetch-depth: 0).
+enableGitInfo = true
 timeZone = "Europe/Paris"
 disableKinds = ["taxonomy", "term"]
 
@@ -50,6 +52,10 @@ defaultContentLanguageInSubdir = false
   formAction = ""
   # Formulaire d'inscription aux événements (vide = le dialogue affiche « bientôt » ; le lien de l'événement reste utilisable)
   eventFormAction = ""
+  # Vérification de propriété : coller ici le code « content » donné par Google Search Console (balise HTML)
+  # et par Bing Webmaster Tools. Vides = aucune balise.
+  googleSiteVerification = ""
+  bingSiteVerification = ""
   [params.podcast]
     spotify = ""     # URL de l'émission sur chaque plateforme (vide = bouton masqué)
     apple = ""
@@ -128,7 +134,7 @@ enableGitInfo = true
   priority = 0.5
 
 [outputs]
-  home = ["HTML", "SearchIndex"]
+  home = ["HTML", "SearchIndex", "llms"]
   section = ["HTML"]
   page = ["HTML"]
 
@@ -141,41 +147,25 @@ enableGitInfo = true
 # ——— Menus (un par langue ; l'ordre = l'ordre d'affichage) ———
 [languages.fr.menus]
   [[languages.fr.menus.main]]
-    name = "Sessions"
-    pageRef = "/sessions"
-    weight = 10
-  [[languages.fr.menus.main]]
-    name = "Ateliers"
-    pageRef = "/ateliers"
-    weight = 20
-  [[languages.fr.menus.main]]
-    name = "Événements"
-    pageRef = "/evenements"
-    weight = 30
-  [[languages.fr.menus.main]]
     name = "Apprendre"
     pageRef = "/apprendre-le-tarot"
-    weight = 35
+    weight = 10
   [[languages.fr.menus.main]]
-    name = "Méthode"
-    pageRef = "/methode"
-    weight = 40
-  [[languages.fr.menus.main]]
-    name = "Bibliothèque"
-    pageRef = "/bibliotheque"
-    weight = 50
+    name = "Le Jeu"
+    pageRef = "/bibliotheque/cartes-tarot"
+    weight = 20
   [[languages.fr.menus.main]]
     name = "Blog"
     pageRef = "/blog"
-    weight = 60
+    weight = 30
   [[languages.fr.menus.main]]
-    name = "Podcast"
-    pageRef = "/podcast"
-    weight = 65
+    name = "Événements"
+    pageRef = "/evenements"
+    weight = 40
   [[languages.fr.menus.main]]
     name = "À propos"
     pageRef = "/a-propos"
-    weight = 70
+    weight = 50
   [[languages.fr.menus.footer]]
     name = "Le Guide du lecteur"
     pageRef = "/guide"
@@ -203,41 +193,25 @@ enableGitInfo = true
 
 [languages.en.menus]
   [[languages.en.menus.main]]
-    name = "Sessions"
-    pageRef = "/sessions"
-    weight = 10
-  [[languages.en.menus.main]]
-    name = "Workshops"
-    pageRef = "/workshops"
-    weight = 20
-  [[languages.en.menus.main]]
-    name = "Events"
-    pageRef = "/events"
-    weight = 30
-  [[languages.en.menus.main]]
     name = "Learn"
     pageRef = "/learn-tarot"
-    weight = 35
+    weight = 10
   [[languages.en.menus.main]]
-    name = "Method"
-    pageRef = "/method"
-    weight = 40
-  [[languages.en.menus.main]]
-    name = "Library"
-    pageRef = "/library"
-    weight = 50
+    name = "The Deck"
+    pageRef = "/library/tarot-cards"
+    weight = 20
   [[languages.en.menus.main]]
     name = "Blog"
     pageRef = "/blog"
-    weight = 60
+    weight = 30
   [[languages.en.menus.main]]
-    name = "Podcast"
-    pageRef = "/podcast"
-    weight = 65
+    name = "Events"
+    pageRef = "/events"
+    weight = 40
   [[languages.en.menus.main]]
     name = "About"
     pageRef = "/about"
-    weight = 70
+    weight = 50
   [[languages.en.menus.footer]]
     name = "The Readers’ Guide"
     pageRef = "/guide"
@@ -267,5 +241,13 @@ enableGitInfo = true
 [outputFormats.SearchIndex]
   mediaType = "application/json"
   baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+# llms.txt : le résumé lu par les moteurs de réponse (IA). Généré plutôt que statique pour que ses liens
+# suivent le sous-dossier GitHub Pages aujourd'hui, et un domaine propre demain, sans retouche.
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
   isPlainText = true
   notAlternative = true

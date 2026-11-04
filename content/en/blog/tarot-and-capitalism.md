@@ -53,13 +53,13 @@ Free has its own traps. Plenty of sales start with a reading that costs nothing:
 
 Free can also wear out the reader, especially the generous ones who end up reading for hours for people who don’t think to ask how they are.
 
-And I’ll be honest about my own events. The readings there are free, but the events are also a way for people to meet me before booking a workshop, and I mention the workshops exactly once, at the end. A free reading at Maison Tarot is still part of a business; it’s a business that doesn’t sell readings.
+And I’ll be honest about my own events. The readings there are free, but the events are also a way for people to meet me before they ask for a lesson. A free reading at Maison Tarot is still part of a business; it’s a business that doesn’t sell readings.
 
 I can afford that because lessons pay. Not every reader has that option, and judging one who doesn’t would be unfair.
 
 ## My answer: lessons paid, readings free {#my-answer}
 
-What I sell is teaching: sixty-minute one-to-one sessions, and three-hour workshops for twelve people, one lens each. Readings happen at free events, drawn at random, in front of everyone.
+What I sell is teaching: one-to-one lessons by video, sixty minutes each, given on request. Readings happen at free events, drawn at random, in front of everyone.
 
 The reason is the incentive again. If readings paid my rent, I’d depend on people coming back for more of them. Lessons work the other way: they’ve done their job when a student needs me less. And at a free event, saying “that’s a miss” costs me nothing, so I say it every time.
 

@@ -21,7 +21,7 @@ Comme ouvrage de référence, elle est patiente et disponible à toute heure. De
 
 Trois usages me paraissent honnêtes :
 
-- Chercher des symboles et de l’histoire : ce qu’un objet dessiné a pu signifier au fil du temps, pourquoi un personnage tient ce qu’il tient. [Les symboles de la Bibliothèque](/fr/bibliotheque/symboles-tarot/) couvrent le même terrain, et ça vaut la peine de comparer les deux.
+- Chercher des symboles et de l’histoire : ce qu’un objet dessiné a pu signifier au fil du temps, pourquoi un personnage tient ce qu’il tient. [Les symboles du Jeu](/fr/bibliotheque/symboles-tarot/) couvrent le même terrain, et ça vaut la peine de comparer les deux.
 - S’entraîner à décrire. Décrivez une carte à voix haute, ses couleurs, son nombre, son élément, ce que fait le personnage, puis demandez ce que vous n’avez pas mentionné. Mettons que vous décriviez la Grande Prêtresse : une robe bleue qui tombe jusqu’au sol comme de l’eau, un croissant de lune à ses pieds, un rouleau à moitié caché sur ses genoux. Demandez ce qui vous a échappé, et on vous signalera peut-être les lettres B et J sur les deux colonnes à côté d’elle. C’est une bonne façon d’apprendre à regarder, à condition de décrire d’abord et de demander ensuite.
 - Réviser. Quel élément pour les Épées ? Que fait un 7 dans un cycle ? De la répétition, avec un partenaire qui ne se lasse jamais.
 

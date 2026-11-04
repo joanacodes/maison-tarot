@@ -63,4 +63,26 @@
   {{ end }}
   <div class="prose">{{ .Content }}</div>
 </section>
+{{/* Bonus du Jeu : les symboles en tête, puis l'Arbre de vie, l'histoire et les figures. Les pages restent sous
+     /library/ (adresses connues de Google) ; seul le chemin de lecture passe par ici, le menu ne montrant plus la Bibliothèque. */}}
+{{ with .Params.bonus }}
+<section class="wrap band" aria-labelledby="bonus" style="padding-top:0">
+  <div class="rule" style="padding-top:1.5rem">
+    <div class="grid" style="align-items:end;margin-bottom:1.5rem">
+      <div class="s8"><p class="eyebrow">{{ .eyebrow }}</p><h2 class="mt-0" id="bonus">{{ .title | safeHTML }}</h2></div>
+      <div class="s4"><p class="muted">{{ .text }}</p></div>
+    </div>
+    <div class="tiles">
+      {{ range $i, $ref := .pages }}{{ with $.Site.GetPage $ref }}{{ $n := len .RegularPages }}
+      <a class="tile{{ if eq $i 0 }} big{{ end }}" href="{{ .RelPermalink }}">
+        {{ if .Resources.Get "tile.jpg" }}<div class="tile-img">{{ partial "image.html" (dict "page" . "src" "tile.jpg" "alt" (.Params.tileAlt | default .Title) "ratio" "landscape" "sizes" "(min-width:1000px) 25vw, 50vw") }}</div>{{ end }}
+        <span class="c">{{ $n }} page{{ if gt $n 1 }}s{{ end }}</span>
+        <span class="t">{{ .Params.navTitle | default .Title }}</span>
+        <span class="d">{{ .Params.short | default (.Params.description | truncate 110) }}</span>
+      </a>
+      {{ end }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
 {{ end }}

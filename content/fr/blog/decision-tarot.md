@@ -62,4 +62,4 @@ Le but, c’est d’avoir de moins en moins besoin des cartes pour décider, pas
 - Ne tirez pas deux fois sur la même décision. Si vous vous surprenez à remélanger, ce n’est plus la question qui est ouverte, c’est le doute.
 - Gardez une trace. Les décisions dans une colonne, ce qu’elles ont donné dans l’autre. Au bout de quelques mois, vous vous ferez plus confiance qu’à n’importe quel tirage.
 
-Si vous voulez savoir ce qu’un tirage peut faire et ne pas faire avant de vous appuyer dessus, commencez par [quand se faire tirer les cartes](/fr/blog/quand-se-faire-tirer-les-cartes/). Et si vous préférez apprendre à poser une décision vous-même, c’est exactement le genre de chose qu’on travaille en [séance individuelle](/fr/sessions/).
+Si vous voulez savoir ce qu’un tirage peut faire et ne pas faire avant de vous appuyer dessus, commencez par [quand se faire tirer les cartes](/fr/blog/quand-se-faire-tirer-les-cartes/). Et si vous préférez apprendre à poser une décision vous-même, c’est exactement le genre de chose qu’on travaille en [leçon individuelle, en visio](/fr/contact/), si vous me la demandez.

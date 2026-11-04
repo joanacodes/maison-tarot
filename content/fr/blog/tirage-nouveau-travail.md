@@ -61,4 +61,4 @@ Posez-le à la fin de votre première semaine, quand vous avez des visages à me
 
 Dans un nouveau poste, mieux vaut ne pas tirer une carte chaque matin avant de partir au bureau. Votre premier mois a besoin de votre attention sur le travail, pas sur la table.
 
-Le dernier jour du mois, relisez vos cinq phrases et cochez ce qui a tenu. Si vous voulez apprendre les clés de lecture utilisées ici — le rang, l’élément, le nombre —, une [session individuelle](/fr/sessions/) les parcourt en une heure, avec vos propres cartes.
+Le dernier jour du mois, relisez vos cinq phrases et cochez ce qui a tenu. Si vous voulez apprendre les clés de lecture utilisées ici — le rang, l’élément, le nombre —, un [cours particulier en visio](/fr/contact/), sur demande, les parcourt en une heure, avec vos propres cartes.

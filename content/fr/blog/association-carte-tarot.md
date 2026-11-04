@@ -139,4 +139,4 @@ Ce que je ne fais pas, c’est tirer une troisième carte pour trancher. Une car
 
 Pendant une semaine, tirez deux cartes chaque matin au lieu d’une. Notez les cinq étapes sur une ligne — nombre, élément, couleurs, énergie, phrase — et la phrase que vous diriez. Le soir, regardez si la journée lui a donné raison.
 
-Si vous préférez vous entraîner avec d’autres, c’est exactement ce qu’on fait aux [ateliers](/fr/ateliers/), avec des inconnus qui ne vous disent rien.
+Si vous préférez apprendre entouré, venez regarder une [soirée de lectures gratuites en ligne](/fr/evenements/) : des inconnus qui ne me disent rien, et des cartes lues devant tout le monde.

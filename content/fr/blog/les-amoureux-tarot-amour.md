@@ -21,7 +21,7 @@ Le 6, dans mes notes, c’est « le 3 exalté » : la machine tourne, et elle to
 
 L’élément, c’est l’Air, la pensée. L’Air perçoit toute la situation à la fois ; c’est pourquoi, des quatre éléments, c’est lui qui tranche le mieux — le Feu part trop vite, l’Eau se noie dans le ressenti, la Terre refuse de bouger. Une carte d’Eau parlerait de sentiments. Celle-ci parle de choisir, les yeux ouverts. Son énergie féminine dit comment : réfléchir d’abord, et aborder les sujets délicats par un détour plutôt que de front.
 
-Suivez les regards : lui la regarde, elle regarde l’ange au-dessus d’eux, et aucun ne touche l’autre. **Ce n’est pas le portrait de deux personnes amoureuses ; c’est le portrait de deux personnes qui décident.** Le tarot de Marseille, qui l’appelle l’Amoureux, au singulier, le dessine plus franchement encore : un jeune homme debout entre deux femmes. Pour les Gémeaux et les autres clés, [la lame est détaillée dans la Bibliothèque](/fr/bibliotheque/cartes-tarot/les-amoureux/).
+Suivez les regards : lui la regarde, elle regarde l’ange au-dessus d’eux, et aucun ne touche l’autre. **Ce n’est pas le portrait de deux personnes amoureuses ; c’est le portrait de deux personnes qui décident.** Le tarot de Marseille, qui l’appelle l’Amoureux, au singulier, le dessine plus franchement encore : un jeune homme debout entre deux femmes. Pour les Gémeaux et les autres clés, [la lame est détaillée dans le Jeu](/fr/bibliotheque/cartes-tarot/les-amoureux/).
 
 ## Se parler jusqu’à deux heures du matin {#se-parler}
 

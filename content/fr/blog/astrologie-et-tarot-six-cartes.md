@@ -78,4 +78,4 @@ Le signe vient après le dessin, le nombre et les couleurs. S’il contredit ce 
 
 Et c’est une clé de lecture, pas une preuve. Quand j’ai mis [mon propre thème à l’épreuve, une affirmation à la fois](/fr/blog/j-ai-teste-mon-theme-astral/), le total plafonnait entre 30 et 40 % : assez pour être utile, pas assez pour décider de quoi que ce soit. Les associations entre signes et cartes, elles, ne faisaient pas partie de ce test. Si les signes sont nouveaux pour vous, commencez par [ce qu’est un thème astral](/fr/blog/quest-ce-quun-theme-astral/).
 
-Pour essayer : sortez une de ces six cartes de votre jeu. Lisez-la une fois sans le signe, une fois avec, et notez les deux. Puis cherchez le signe dans [le tableau des douze signes de la Bibliothèque](/fr/bibliotheque/astrologie/), et son mode parmi [les trois modes astrologiques](/fr/bibliotheque/modes-astrologiques/).
+Pour essayer : sortez une de ces six cartes de votre jeu. Lisez-la une fois sans le signe, une fois avec, et notez les deux. Puis cherchez le signe dans [le tableau des douze signes](/fr/bibliotheque/astrologie/), et son mode parmi [les trois modes astrologiques](/fr/bibliotheque/modes-astrologiques/).

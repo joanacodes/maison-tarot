@@ -61,4 +61,4 @@ Celle-ci, en revanche, vous rend la clé : « Laquelle de mes propres pensées m
 
 Tracez huit lignes sur une page, une par épée. Sur chacune, écrivez une pensée qui vous maintient là où vous en êtes en amour. Puis marquez chaque ligne : un fait, ou une histoire ? Vous trouverez en général plus d’histoires que de faits. Choisissez-en une, et faites cette semaine une petite chose qui la contredit.
 
-Si vous voulez apprendre à lire une carte comme celle-ci par son nombre et son élément, sans rien apprendre par cœur, c’est à ça que servent les [ateliers](/fr/ateliers/) : trois heures, douze personnes, une clé de lecture.
+Si vous voulez apprendre à lire une carte comme celle-ci par son nombre et son élément, sans rien apprendre par cœur, [le parcours gratuit](/fr/apprendre-le-tarot/) vous y mène, clé par clé.

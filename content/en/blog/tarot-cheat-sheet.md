@@ -29,7 +29,7 @@ Start with colour, because it asks for no knowledge at all. Look at the colour t
 | Grey | Neutrality, no particular will, stability |
 | Purple | Whoever a group elects to lead |
 
-Every colour is [written up in the Library](/library/tarot-colours/), with the cards where it dominates.
+Every colour has [its own page](/library/tarot-colours/), with the cards where it dominates.
 
 ## Question 2: what number is it? {#number}
 
@@ -73,7 +73,7 @@ The Three of Swords: three blades through one red heart, and rain falling from a
 
 ## Reading a card you've never seen {#unknown-card}
 
-This is the exercise that ends every [workshop](/workshops/): each person reads a card they don't know, in front of the others. Nearly everyone manages it. Here's how to do it at home.
+My [one-to-one lessons](/contact/), by video and on request, start here: within minutes, you read a card you don't know. Nearly everyone manages it. Here's how to do it at home.
 
 1. Go through the deck and put aside the cards you already feel you know.
 2. Draw one from what's left. Cover its name with your thumb.

@@ -67,4 +67,4 @@ Both are tiring, and both start to shift with the same question: who looks after
 
 Pick one thing this week that feeds you and nobody else: a meal you cook only for yourself, a long walk, an afternoon with no one to look after. Notice whether it comes naturally or takes effort. Either answer tells you something.
 
-Her lenses are easier to see when other people are looking too: [the workshops](/workshops/) take one lens at a time, with three hours and twelve people round a table.
+Her lenses are easier to see when other people are looking too: in the free webinars listed on [the events page](/events/), cards are read live through their lenses, and anyone watching can ask a question.

@@ -37,7 +37,7 @@ The Moon is the one I insist on. It says what you feel when nobody’s watching:
 
 Two people can share a Sun sign and need very different rooms. A Moon in Cancer wants people close, food on the table, a door left open to family. A Moon in Aquarius wants space, ideas, and a door that shuts when it needs to.
 
-**If you learn one placement beyond your Sun, make it your Moon.** It’s often the part people know least about themselves, or the part they recognise at once. The [Moon page of the Library](/library/astrology/moon/) goes further.
+**If you learn one placement beyond your Sun, make it your Moon.** It’s often the part people know least about themselves, or the part they recognise at once. The [page on the Moon](/library/astrology/moon/) goes further.
 
 ## The rising sign: the outside of the house {#rising}
 

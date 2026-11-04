@@ -2,6 +2,11 @@
 title: "La Bibliothèque — tout ce qu’il faut pour lire sans mémoriser"
 description: "La Bibliothèque de Maison Tarot, gratuite : éléments, énergies, nombres, astrologie, couleurs, modes, symboles, les 78 cartes du Rider-Waite-Smith, Kabbale, histoire, figures."
 translationKey: library
+# Le menu ne montre plus la Bibliothèque (Apprendre et le Jeu l'ont remplacée) : cet index n'est plus construit,
+# et son adresse redirige vers Apprendre, par l'alias posé sur cette page-là. Les pages en dessous gardent leurs adresses.
+build:
+  render: never
+noindex: true
 type: library
 eyebrow: "gratuit"
 h1: "Des clés de lecture, pas des <em>significations</em>."

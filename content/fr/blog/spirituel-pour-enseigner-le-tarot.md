@@ -45,7 +45,7 @@ Cela veut dire aussi qu’un professeur ne transmet rien de mystérieux. Pas d�
 
 Pour beaucoup de gens, le tarot fait partie d’une vie spirituelle : une conversation avec leurs guides, un rituel à la nouvelle lune, une façon de rejoindre quelque chose de plus grand qu’eux. C’est réel pour eux. Ce n’est pas à moi de le leur retirer, de le classer ou de l’expliquer à leur place.
 
-Imaginez deux personnes côte à côte dans un atelier, devant l’Étoile. L’une sent sa grand-mère dans la carte. L’autre voit une femme qui verse de l’eau, donc l’Eau, donc les émotions. Les deux lisent. Je leur demande la même chose : dites ce que vous voyez, vérifiez avec la personne, notez les ratés.
+Imaginez deux personnes à qui j’apprends à lire, chacune devant l’Étoile. L’une sent sa grand-mère dans la carte. L’autre voit une femme qui verse de l’eau, donc l’Eau, donc les émotions. Les deux lisent. Je leur demande la même chose : dites ce que vous voyez, vérifiez avec la personne, notez les ratés.
 
 Là où je pose une limite, c’est quand la spiritualité devient une échelle, avec le professeur en haut qui détient l’accès et les élèves en bas qui attendent qu’on les laisse monter. C’est un autre sujet, que je traite dans [construire sa pratique sans devenir un gourou](/fr/blog/pratique-sans-gourou/). Et pour les élèves qui craignent que le tarot heurte leur foi, j’ai écrit [le tarot est-il un péché ?](/fr/blog/le-tarot-est-il-un-peche/) avec tout le respect dont j’étais capable.
 
@@ -63,6 +63,6 @@ Rien dans cette liste ne demande ce que vous croyez. Elle demande comment vous t
 
 ## Par où commencer {#commencer}
 
-Un cours qui part des clés de lecture, ça se vit en [atelier](/fr/ateliers/) : douze participants, trois heures sur une seule clé, et une carte posée sur la table avant la moindre explication.
+Un cours qui part des clés de lecture, ça se vit : [je le donne en tête-à-tête et en visio](/fr/contact/), à la demande, avec une carte posée devant vous avant la moindre explication.
 
 Ou commencez demain, chez vous. Demandez à un ami de ne rien vous dire, tendez-lui une carte, et demandez-lui quelle couleur il voit en premier. Puis écoutez.

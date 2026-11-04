@@ -1,17 +1,17 @@
 ---
-title: "The first ten minutes of a tarot workshop: a card before any explanation"
-description: "Why a Maison Tarot workshop puts a card in your hands before any explanation, what those first ten minutes ask of you, and why nobody fails them."
+title: "The first ten minutes of a tarot lesson: a card before any explanation"
+description: "Why I put a card in your hands before any explanation when I teach tarot, what those first ten minutes ask of you, and why nobody fails them."
 translationKey: "post-first-ten-minutes-tarot-workshop"
 type: blog
 date: 2026-10-24
 categories: ["Learn"]
-tags: ["tarot workshop", "learn tarot", "tarot class", "tarot for beginners", "first tarot card", "reading tarot in a group"]
+tags: ["tarot lesson", "learn tarot", "first tarot lesson", "tarot for beginners", "first tarot card", "learn tarot without memorising"]
 image: "covers/first-ten-minutes-tarot-workshop.jpg"
 imageAlt: "People seated along a long wooden table, each with one tarot card face up in front of them"
 imagePrompt: "People seen from above seated along a long wooden table, each with a single tarot card face up in front of them and their hands resting on the wood. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "In a Maison Tarot workshop, you draw a card within the first ten minutes, before anything has been explained. No meanings to learn, no theory first: you look at the card and say what is on it, what you see in it and what comes to you. I do it in that order because what you feel at that moment can’t be described, only lived, and because an explanation given first turns into something to recite. The lens of the day — colours, numbers, or elements and energies — comes afterwards, and lands on something you have already noticed yourself."
+summary: "When I teach, you draw a card within the first ten minutes, before anything has been explained. No meanings to learn, no theory first: you look at the card and say what is on it, what you see in it and what comes to you. I do it in that order because what you feel at that moment can’t be described, only lived, and because an explanation given first turns into something to recite. The lens — colours, numbers, or elements and energies — comes afterwards, and lands on something you have already noticed yourself."
 ---
-A Maison Tarot workshop starts with a card in your hands, not with a talk. Within the first ten minutes you draw one, you look at it, and you say something about it — before I’ve explained a single thing. The explanation comes after, and it lands better for it.
+A lesson at Maison Tarot starts with a card in your hands, not with a talk. Within the first ten minutes you draw one, you look at it, and you say something about it — before I’ve explained a single thing. The explanation comes after, and it lands better for it.
 
 ## Why the card comes before the explanation {#why-first}
 
@@ -39,24 +39,24 @@ Something comes. You say it, a little surprised that you said it, without quite 
 
 Nothing comes. That happens too, and it’s usually pressure — you want to get it right, so the door stays shut. Describe what’s on the card instead: the colours, the figure, the background. That already counts, and we talk it through. I’ve written more about [what to do when you don’t feel anything](/blog/dont-feel-anything-reading-tarot/).
 
-Nobody is graded. You’ll get things wrong over the three hours, and we’ll look at why together, which is where most of the learning happens. When someone else reads, you’ll practise saying what landed for you — [feedback, given kindly](/blog/feedback-to-tarot-reader/), is part of the work.
+Nobody is graded. You’ll get things wrong during the hour, and we’ll look at why together, which is where most of the learning happens. Saying plainly what landed and what didn’t is part of the work too; [feedback, given kindly](/blog/feedback-to-tarot-reader/), is a skill of its own.
 
 ## Then the lens arrives {#then-the-lens}
 
-Once everyone has spoken, the explanation starts. Each workshop holds one lens for three hours: [colours](/library/tarot-colours/), numbers, or elements and energies. Three hours on one thing rather than thirty minutes on ten, turned over until it becomes a reflex.
+Once you’ve spoken, the explanation starts, one lens at a time: [colours](/library/tarot-colours/), numbers, or elements and energies. One thing turned over until it becomes a reflex, rather than ten skimmed at once.
 
 This is where starting with a card pays off. If you noticed the blue on your card ten minutes earlier, the explanation of blue doesn’t arrive in an empty space. It lands on something you’ve already seen, said and felt. You don’t learn “blue is emotion” as a rule; you recognise it.
 
-The workshop ends where it began, with a card. At the end, each of you reads an unfamiliar card blind, with the room watching. The first ten minutes and the last ones mirror each other. The difference is that by then you have a lens in your hands, and you know you can use it.
+Then look again at the card you drew first. It’s the same picture, and it isn’t the same card: this time you have a lens in your hands, and you know you can use it.
 
 ## The format, in practice {#format}
 
-A workshop lasts three hours, online or in person, with twelve people at most — small enough that everyone reads. Each one stands alone: no levels, no certificate, no compulsory order. Colours is the usual place to start, because it’s the fastest lens to see.
+A lesson lasts an hour, one to one, by video, and it’s given on request. No levels, no certificate either. Colours is the usual place to start, because it’s the fastest lens to see, and if you’d rather begin alone, the lenses are laid out in order in [the free course](/learn-tarot/).
 
-You’ll need a Rider-Waite-Smith deck — no deck yet? Mention it when you book. What you won’t do: memorise 78 meanings, cleanse your deck with sage, or learn to sell readings.
+You’ll need a Rider-Waite-Smith deck — no deck yet? Say so when you write to me. What you won’t do: memorise 78 meanings, cleanse your deck with sage, or learn to sell readings.
 
 ## Try the ten minutes tonight {#try-tonight}
 
-You can feel it at home before any workshop: draw one card tonight and take it through the three steps above, aloud. [How to read tarot cards for beginners](/blog/how-to-read-tarot-beginners/) gives you the one sentence to say before you start. If you’d rather watch before you try, the [free events](/events/) are where readings happen in front of people.
+You can feel it at home before any lesson: draw one card tonight and take it through the three steps above, aloud. [How to read tarot cards for beginners](/blog/how-to-read-tarot-beginners/) gives you the one sentence to say before you start. If you’d rather watch before you try, the [free events](/events/) are where readings happen in front of people.
 
-When you’re ready for the full three hours, the dates and formats are on the [workshops page](/workshops/). Bring a deck and your curiosity.
+When you’d like someone with you for the whole hour, [write to me and ask for a lesson](/contact/). Bring a deck and your curiosity.

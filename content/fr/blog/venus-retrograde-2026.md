@@ -33,7 +33,7 @@ Deux choses rendent celle-ci particulière. Mercure est rétrograde lui aussi, d
 
 ## Ce qu’on dit de Vénus rétrograde {#signification}
 
-En astrologie, Vénus décrit ce que vous aimez et votre façon d’aimer : les goûts, l’attirance, la manière de vous attacher, ce que vous trouvez beau — et, par le Taureau, ce à quoi vous accordez de la valeur, argent compris ([Vénus dans la Bibliothèque](/fr/bibliotheque/astrologie/venus/)). Quand elle semble reculer, la lecture habituelle veut qu’on revoie ces sujets plutôt qu’on ne les commence. Les anciennes histoires refont surface, les nouvelles gagnent à attendre, les gros achats et les coupes de cheveux radicales aussi.
+En astrologie, Vénus décrit ce que vous aimez et votre façon d’aimer : les goûts, l’attirance, la manière de vous attacher, ce que vous trouvez beau — et, par le Taureau, ce à quoi vous accordez de la valeur, argent compris ([plus de détails sur Vénus](/fr/bibliotheque/astrologie/venus/)). Quand elle semble reculer, la lecture habituelle veut qu’on revoie ces sujets plutôt qu’on ne les commence. Les anciennes histoires refont surface, les nouvelles gagnent à attendre, les gros achats et les coupes de cheveux radicales aussi.
 
 Celle-ci commence en Scorpion — l’intimité, la confiance, ce qu’on partage et ce qu’on cache — et finit en Balance, le signe du couple et de l’équité. Le récit astrologique de l’automne 2026 va donc de « qu’est-ce que j’attends vraiment de la proximité ? » à « cette relation est-elle juste ? ».
 

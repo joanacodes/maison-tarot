@@ -69,6 +69,6 @@ Mercure dit comment on pense et comment on parle : la vitesse de l’esprit, le 
 
 ## Ce que le test a montré {#test}
 
-[Un tiers de juste](/fr/bibliotheque/astrologie/#le-test). La Maison l’utilise pour une chose précise : savoir si la personne lit une carte avec les mots ou avec les yeux. Un Mercure en Air commente ; un Mercure en Terre vérifie. C’est utile en atelier, pas dans une lecture.
+[Un tiers de juste](/fr/bibliotheque/astrologie/#le-test). La Maison l’utilise pour une chose précise : savoir si la personne lit une carte avec les mots ou avec les yeux. Un Mercure en Air commente ; un Mercure en Terre vérifie. C’est utile quand j’enseigne, pas pendant une lecture.
 
 {{% six %}}

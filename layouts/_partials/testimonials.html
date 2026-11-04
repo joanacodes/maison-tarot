@@ -8,7 +8,7 @@
     <div data-reveal>{{ partial "image.html" (dict "page" $ctx "src" $photo "alt" "" "ratio" "landscape") }}</div>
     <div data-reveal="2">
       <p class="eyebrow">{{ i18n "testimonialsTitle" }}</p>
-      <h2 class="mt-0">{{ if $fr }}Ils ont lu une carte qu’ils n’avaient <em>jamais vue</em>.{{ else }}They read a card they had <em>never seen</em>.{{ end }}</h2>
+      <h2 class="mt-0">{{ if $fr }}Ce qu’on en dit après une <em>lecture</em>.{{ else }}What people said after a <em>reading</em>.{{ end }}</h2>
       {{ range first 2 $items }}
       <div class="testimonial">
         <div class="who">{{ with .photo }}{{ partial "image.html" (dict "page" $ctx "src" . "alt" $.name "ratio" "square") }}{{ end }}</div>

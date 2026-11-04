@@ -62,4 +62,4 @@ Imaginons que le Huit de Pentacles sorte à côté du Dix de Bâtons : le savoir
 
 Sortez les quatorze Pentacles de votre jeu et tirez-en un chaque matin avec une seule question : qu’est-ce qui a de la valeur pour moi aujourd’hui ? Notez la réponse en une ligne. À la fin de la semaine, vous remarquerez combien peu de réponses parlaient d’argent.
 
-Pour aller plus loin avec les éléments, les [ateliers](/fr/ateliers/) consacrent trois heures entières à une seule clé de lecture.
+Pour aller plus loin avec les éléments, [le parcours gratuit](/fr/apprendre-le-tarot/) leur réserve une étape entière, à suivre chez vous.

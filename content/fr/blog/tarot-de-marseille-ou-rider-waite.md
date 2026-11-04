@@ -65,7 +65,7 @@ Et le XIII porte un numéro mais, au Marseille, pas de nom : un squelette qui fa
 
 Le Marseille, si les personnes qui vous transmettront le tarot le lisent, si les nombres vous parlent, ou si vous aimez lire avec les seuls majeurs, comme le font beaucoup de tarologues français — [ce qu’on gagne et ce qu’on perd avec les 22 majeurs seuls](/fr/blog/22-arcanes-majeurs-seulement/) est une question à part entière. C’est un modèle ancien, avec une longue lignée de lecteurs derrière lui.
 
-Le Rider-Waite-Smith, si vous voulez lire sans livre dès la première carte. C’est le jeu avec lequel je lis et j’enseigne, et celui sur lequel toute la Bibliothèque de la Maison est construite, parce que chaque carte est une scène.
+Le Rider-Waite-Smith, si vous voulez lire sans livre dès la première carte. C’est le jeu avec lequel je lis et j’enseigne, et celui sur lequel tout ce site est construit, parce que chaque carte est une scène.
 
 Ma limite, honnêtement : le carnet où je compte mes réussites et mes ratés, je l’ai tenu avec le Rider-Waite-Smith. Je n’ai donc rien à dire sur le jeu qui « marcherait mieux », et je me méfierais de quiconque prétend le savoir.
 

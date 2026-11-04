@@ -68,4 +68,4 @@ L’empathie aide — ressentir et comprendre les émotions de l’autre — à 
 
 Sept matins, une carte chaque fois. Trois lignes : le dessin, ce que votre œil y retient, ce qui vous traverse. Le huitième jour, trouvez une personne qui ne vous dira rien, tirez pour elle, et remplissez les deux colonnes.
 
-Si vous préférez être accompagné pour la première fois, chaque [atelier](/fr/ateliers/) vous fait lire une carte avant de vous apprendre quoi que ce soit.
+Si vous préférez être accompagné pour la première fois, un [cours particulier en visio](/fr/contact/), sur simple demande, vous fait lire une carte avant de vous apprendre quoi que ce soit.

@@ -61,4 +61,4 @@ Turn the question round instead: “Which of my own thoughts is keeping me here,
 
 Draw eight lines on a page, one per sword. On each, write a thought that keeps you where you are in love. Then mark each line: a fact, or a story? You’ll usually find more stories than facts. Pick one story and do one small thing this week that contradicts it.
 
-Reading a card like this through its number and its element, without memorising anything, is what the [workshops](/workshops/) teach: three hours, twelve people, one lens.
+Reading a card like this through its number and its element, without memorising anything, is what [my free course](/learn-tarot/) teaches, a lens at a time.

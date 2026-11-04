@@ -66,4 +66,4 @@ As I see it, the way to look after the year ahead is to stand squarely in today.
 
 ## Start your own year-ahead reading {#start}
 
-Draw your twelve cards this winter, read them together once, then open the notebook on the first of each month. If you’d like to learn the lenses properly before you begin, a [workshop](/workshops/) takes one lens and spends three hours on it, with twelve people around the table.
+Draw your twelve cards this winter, read them together once, then open the notebook on the first of each month. If you’d like to learn the lenses properly before you begin, the [free course](/learn-tarot/) works through them one by one.

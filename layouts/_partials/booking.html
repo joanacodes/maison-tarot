@@ -5,12 +5,14 @@
     <div data-cal-embed data-cal-link="{{ . }}" style="min-height:560px"></div>
     <p class="small muted">{{ i18n "bookTz" }}</p>
   {{ else }}
+    {{- /* Sans agenda en ligne, une leçon se demande par le contact : plus de sessions ni d'ateliers à réserver. */ -}}
     <div class="over-photo">
       <div class="photo">{{ partial "image.html" (dict "page" $ctx "src" ($photo | default "booking.jpg") "alt" "" "ratio" "landscape") }}</div>
       <div class="glass">
-        <p class="eyebrow">{{ i18n "book" }}</p>
-        <h3 class="mt-0">{{ i18n "bookSoon" }}</h3>
-        <p class="muted">{{ i18n "bookSoonHint" }} {{ i18n "bookTz" }}</p>
+        <p class="eyebrow">{{ i18n "lessonEyebrow" }}</p>
+        <h3 class="mt-0">{{ i18n "lessonTitle" }}</h3>
+        <p class="muted">{{ i18n "lessonText" }}</p>
+        <p><a class="btn btn-solid btn-arrow" href="{{ ($ctx.Site.GetPage "/contact").RelPermalink }}">{{ i18n "lessonCta" }}</a></p>
         <p class="small mb-0">{{ i18n "disclaimer" }} {{ partial "see-disclaimers.html" (dict "ctx" $ctx) }}</p>
       </div>
     </div>

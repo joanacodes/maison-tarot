@@ -32,6 +32,6 @@ Texte. **Une chose à retenir par section, en gras.** Au moins une donnée chiff
 
 ## Deuxième question
 
-Au moins deux liens internes — [la méthode](/fr/methode/), [les ateliers](/fr/ateliers/) — et un lien externe vers une source sérieuse.
+Au moins deux liens internes — [la méthode](/fr/methode/), [le parcours](/fr/apprendre-le-tarot/) — et un lien externe vers une source sérieuse.
 
 {{< quote by="Maison Tarot" >}}Les cartes ne sont pas magiques. Vous, si.{{< /quote >}}

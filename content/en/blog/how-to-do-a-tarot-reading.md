@@ -49,7 +49,7 @@ Ask yourself one question: what colour is everywhere? Not the detail, the wash. 
 
 A card drowning in yellow is about clarity, exposure, things brought into the light whether you want them there or not. A grey sky with a small figure in red is a different story from a green field with the same figure. Blue water at the bottom of the frame says the matter lives in feeling, not in plans.
 
-You don't have to know the codes yet. Notice what the colour does to you and say that. "It's cold." "There's one warm thing in the middle of a lot of grey." Those are readings. The full [colour lens](/library/tarot-colours/) is in the Library; on your first pull the point is to prove to yourself that you already see something.
+You don't have to know the codes yet. Notice what the colour does to you and say that. "It's cold." "There's one warm thing in the middle of a lot of grey." Those are readings. The full [colour lens](/library/tarot-colours/) has its own page; on your first pull the point is to prove to yourself that you already see something.
 
 ## Step four: number and element {#number-element}
 

@@ -13,7 +13,7 @@ summary: "When I tested my birth chart one placement at a time, most of it held 
 ---
 When I tested my birth chart box by box, most placements held 30 to 40% of the time. Three held far more often — 75 to 90%, first in my own chart and then in everyone else's I checked: Saturn, Lilith and Chiron. All three describe a difficulty: the hardest lesson, the thing you learned to hide, the wound you keep circling.
 
-The Library gives each of them a page. This one puts them side by side: what each is, plainly, what “held” means, and how to check yours. In tarot I read them with three cards: the World for Saturn, the Devil for Lilith, the Hermit for Chiron.
+Each of them has a page of its own. This one puts them side by side: what each is, plainly, what “held” means, and how to check yours. In tarot I read them with three cards: the World for Saturn, the Devil for Lilith, the Hermit for Chiron.
 
 {{< cards "ar21 ar15 ar09" >}}
 
@@ -29,7 +29,7 @@ Then I did the same for family, friends and strangers, with their permission and
 
 ## Saturn: the lesson that takes years {#saturn}
 
-Saturn is structure, responsibility and limits: in a chart, the hardest lesson, and the place where you slowly become solid because it was hard. [Saturn's Library page](/library/astrology/saturn/) has the full definition and the cards that carry it.
+Saturn is structure, responsibility and limits: in a chart, the hardest lesson, and the place where you slowly become solid because it was hard. [Saturn's page](/library/astrology/saturn/) has the full definition and the cards that carry it.
 
 It's slow: about 29 years to go round the zodiac, two and a half in each sign. So people born within a couple of years of each other share a Saturn sign; the house it sits in, which depends on your birth time, is what makes it yours. Say someone has Saturn in the tenth house, the house of career and public life. An astrologer would read a working life that started slowly and became the most solid thing they have.
 
@@ -37,7 +37,7 @@ Why does Saturn tell the truth when the Sun doesn't? In my test the Sun scored a
 
 ## Lilith: what you learned to hide {#lilith}
 
-Lilith, the Black Moon of modern astrology, isn't a planet but a calculated point on the Moon's orbit, the spot where the Moon is farthest from the Earth. In a chart it shows what you learned to hide in order to be accepted. [Lilith's Library page](/library/astrology/lilith/) goes through it, and through why I read it with the Devil, whose chains are loose enough to lift off.
+Lilith, the Black Moon of modern astrology, isn't a planet but a calculated point on the Moon's orbit, the spot where the Moon is farthest from the Earth. In a chart it shows what you learned to hide in order to be accepted. [Lilith's page](/library/astrology/lilith/) goes through it, and through why I read it with the Devil, whose chains are loose enough to lift off.
 
 Say someone's Lilith sits in the seventh house, the house of partners. An astrologer would read a part of themselves they learned to leave outside their relationships: an anger, say, or wanting more than they ask for. Of the three, it's the placement people recognise and never say out loud.
 
@@ -45,7 +45,7 @@ Say someone's Lilith sits in the seventh house, the house of partners. An astrol
 
 ## Chiron: the wound you circle {#chiron}
 
-Chiron is a small body between Saturn and Uranus, named after the centaur of Greek myth, a healer who could cure every wound but his own. In a chart it shows the wound you keep coming back to, and what you become able to help others with because of it. [Chiron's Library page](/library/astrology/chiron/) has the rest, including why I read it with the Hermit, who makes a lantern of his own night.
+Chiron is a small body between Saturn and Uranus, named after the centaur of Greek myth, a healer who could cure every wound but his own. In a chart it shows the wound you keep coming back to, and what you become able to help others with because of it. [Chiron's page](/library/astrology/chiron/) has the rest, including why I read it with the Hermit, who makes a lantern of his own night.
 
 Say someone's Chiron sits in the third house, the house of speech and siblings. An astrologer would read a wound around being heard — and, often, a person who grows into the friend everyone calls when they need to talk something through. The wound and the skill sit on the same spot.
 
@@ -63,7 +63,7 @@ Five steps and one printed page.
 
 1. Print your chart, with your birth date, time and place.
 2. Find Saturn, Lilith and Chiron: the sign, and the house if you know your birth time.
-3. Read one plain description of each. The three Library pages are a start.
+3. Read one plain description of each. The three pages linked above are a start.
 4. Tick or cross, judging your own ticks as strictly as you'd judge a stranger's.
 5. Do the same for your Sun, and compare.
 

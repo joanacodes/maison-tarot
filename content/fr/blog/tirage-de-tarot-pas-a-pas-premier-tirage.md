@@ -49,7 +49,7 @@ Posez-vous une seule question : quelle couleur est partout ? Pas le détail, la 
 
 Une carte noyée dans le jaune parle de clarté, d'exposition, de choses mises en lumière que vous le vouliez ou non. Un ciel gris avec un petit personnage en rouge raconte autre chose qu'un champ vert avec le même personnage. De l'eau bleue en bas de l'image dit que l'affaire se joue dans le ressenti, pas dans les plans.
 
-Vous n'avez pas à connaître les codes pour l'instant. Remarquez ce que la couleur vous fait et dites-le. « C'est froid. » « Il y a une seule chose chaude au milieu de beaucoup de gris. » Ce sont des lectures. La [clé de lecture des couleurs](/fr/bibliotheque/couleurs-tarot/) complète est dans la Bibliothèque ; pour un premier tirage, l'enjeu est de vous prouver que vous voyez déjà quelque chose.
+Vous n'avez pas à connaître les codes pour l'instant. Remarquez ce que la couleur vous fait et dites-le. « C'est froid. » « Il y a une seule chose chaude au milieu de beaucoup de gris. » Ce sont des lectures. La [clé de lecture des couleurs](/fr/bibliotheque/couleurs-tarot/) complète a sa propre page ; pour un premier tirage, l'enjeu est de vous prouver que vous voyez déjà quelque chose.
 
 ## Quatrième étape : le chiffre et l'élément {#chiffre-element}
 

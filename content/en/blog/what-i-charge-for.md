@@ -1,27 +1,27 @@
 ---
 title: "What I charge for (lessons) and what I give away (readings)"
-description: "What I charge for as a tarot teacher — one-hour sessions, three-hour workshops — and why readings stay free at events. Plus: should tarot readers charge at all?"
+description: "What I charge for as a tarot teacher — an hour’s one-to-one lesson by video — and why readings stay free at events. Plus: should tarot readers charge at all?"
 translationKey: "post-what-i-charge-for"
 type: blog
 date: 2026-10-24
 categories: ["Ideas we refuse"]
-tags: ["should tarot readers charge", "paid tarot reading", "free tarot reading", "tarot lessons", "tarot workshop", "tarot ethics", "tarot and money"]
+tags: ["should tarot readers charge", "paid tarot reading", "free tarot reading", "tarot lessons", "tarot lesson price", "tarot ethics", "tarot and money"]
 image: "covers/what-i-charge-for.jpg"
 imageAlt: "A long wooden table with empty chairs pulled in, a deck of cards and a notebook laid at each place"
 imagePrompt: "A long wooden table with empty chairs pulled in, a deck of cards and an open notebook laid at each place, ready for a class. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "I charge for lessons and give readings away. A session is one hour by video, one-to-one; a workshop is three hours for up to twelve people, one lens at a time; prices are on the sessions and workshops pages. Readings happen free at events, drawn at random, and I have never sold one. That isn’t a judgement on readers who charge: reading is work, and an honest price is fair. It’s a choice about incentives. A practice that lives on readings needs you to come back; one that lives on teaching needs you to need it less."
+summary: "I charge for lessons and give readings away. A lesson is one hour by video, one-to-one, given on request; its price is on the contact page. Readings happen free at events, drawn at random, and I have never sold one. That isn’t a judgement on readers who charge: reading is work, and an honest price is fair. It’s a choice about incentives. A practice that lives on readings needs you to come back; one that lives on teaching needs you to need it less."
 ---
-I charge for lessons, and I give readings away. A session or a workshop costs money; a reading at one of my events doesn’t, and I have never sold one. Here’s exactly what sits on each side of that line, why I drew it there, and what I think of readers who draw it somewhere else.
+I charge for lessons, and I give readings away. A lesson costs money; a reading at one of my events doesn’t, and I have never sold one. Here’s exactly what sits on each side of that line, why I drew it there, and what I think of readers who draw it somewhere else.
 
 ## What I charge for {#what-i-charge-for}
 
-Two things, both of them teaching.
+One thing: teaching, one-to-one.
 
-A session is one hour by video, one-to-one, in your time zone. You tell me nothing, we draw, you read first, I read after you, and we compare. When it doesn’t fit, we look at why. You leave with the lenses we used, in writing, and with no subscription or follow-up you’re obliged to book.
+A lesson is one hour by video, in your time zone, and it happens on request, whenever you write to ask for one. You tell me nothing, we draw, you read first, I read after you, and we compare. When it doesn’t fit, we look at why. You leave with the lenses we used, in writing, and with no subscription or follow-up you’re obliged to take.
 
-Each workshop takes one lens — colours, numbers, or elements and energies — and stays with it for three hours, never with more than twelve people. Cards come out in the first minutes, before I’ve explained a thing, and you finish by reading a card you’ve never studied, out loud, for the others. There are no levels and no certificate.
+What I teach is the lenses, a way into any card that doesn’t start from seventy-eight memorised meanings, and you put them to work straight away: within the first minutes you’re reading a card you’ve never studied. There are no levels and no certificate.
 
-Prices, tax included, are on [the sessions page](/sessions/) and [the workshops page](/workshops/). I’d rather you read them there than in an article that might go out of date.
+Its price, tax included, is on the contact page. I’d rather you read it there than in an article that might go out of date. Nothing else here has a price.
 
 ## What I give away {#what-i-give-away}
 
@@ -41,7 +41,7 @@ Then there’s the person in front of me. When someone brings the same question 
 
 I’ve also tried selling the objects around tarot: sage, candles and “channelled” cards, in 2021. I stopped, for reasons I give in [do you need to cleanse your deck](/blog/cleanse-tarot-deck/).
 
-A lesson works the other way round. Its job is to make you need me less. If you leave a workshop reading a card you’d never seen, it worked. Getting you to that point is something I’m comfortable charging for.
+A lesson works the other way round. Its job is to make you need me less. If you leave the hour reading a card you’d never seen, it worked. Getting you to that point is something I’m comfortable charging for.
 
 ## Should tarot readers charge money? {#should-readers-charge}
 
@@ -53,7 +53,7 @@ So my choice is mine, not a rule for everyone. I sell lessons because that’s t
 
 ## Should tarot be free? {#should-tarot-be-free}
 
-Much of it already is, here. The Library, with the colours, numbers, elements, energies and every card, costs nothing. So does every article on this blog, my method and my numbers included. You can learn to read without paying me anything.
+Much of it already is, here. The course and The Deck, with the colours, numbers, elements, energies and every card, cost nothing. So does every article on this blog, my method and my numbers included. You can learn to read without paying me anything.
 
 Free isn’t automatically clean, though. A free reading can be the bait at the top of a funnel, and what matters is what comes after it. At my events, what comes after is nothing: the reading ends, and you go home with it.
 
@@ -61,4 +61,4 @@ What I charge for is my time, live, with you. That seems a fair line to me. The 
 
 ## Where to start {#where-to-start}
 
-For a reading, the [free events](/events/) are the place: you tell me nothing, and you see how I work before you ever spend anything. If you’d rather learn, pick whichever lens draws you and book a workshop, or a session if you prefer to work one-to-one.
+For a reading, the [free events](/events/) are the place: you tell me nothing, and you see how I work before you ever spend anything. If you’d rather learn, start with the [free course](/learn-tarot/), lens by lens, and [ask me for a lesson](/contact/) when you’d like to work one-to-one.

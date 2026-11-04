@@ -31,7 +31,7 @@ Commencez par la couleur, parce qu’elle ne demande aucune connaissance. Regard
 | Gris | Neutralité, absence de volonté particulière, stabilité |
 | Violet | Celui que les autres ont choisi |
 
-Chaque couleur a [sa page dans la Bibliothèque](/fr/bibliotheque/couleurs-tarot/), avec les cartes où elle domine.
+Chaque couleur a [sa propre page](/fr/bibliotheque/couleurs-tarot/), avec les cartes où elle domine.
 
 ## Question 2 : quel est son nombre ? {#le-nombre}
 
@@ -75,7 +75,7 @@ Le Trois d’Épées : un cœur rouge transpercé par trois épées, et derrièr
 
 ## Lire une carte que vous n’avez jamais vue {#carte-inconnue}
 
-C’est l’exercice qui clôt chaque [atelier](/fr/ateliers/) : chacun lit, devant les autres, une carte qu’il ne connaît pas. Ça marche presque toujours. Voici comment le faire chez vous.
+Quand j’enseigne, c’est par là qu’on commence : dès les premières minutes, l’élève lit une carte qu’il n’a jamais étudiée, et [le parcours gratuit](/fr/apprendre-le-tarot/) part du même principe. Ça marche presque toujours. Voici comment le faire chez vous.
 
 1. Parcourez le jeu et mettez de côté les cartes que vous avez l’impression de connaître.
 2. Tirez-en une parmi celles qui restent. Cachez son nom avec le pouce.

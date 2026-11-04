@@ -5,11 +5,11 @@ translationKey: terms
 type: legal
 noindex: true
 ---
-> Sessions, workshops and readings offered by Maison Tarot are for entertainment purposes only. No outcome is guaranteed. They are not a substitute for medical, legal, financial or psychological advice. 18+ only.
+> One-to-one video lessons and readings offered by Maison Tarot are for entertainment purposes only. No outcome is guaranteed. They are not a substitute for medical, legal, financial or psychological advice. 18+ only.
 
 ## 1. Nature of the services
 
-One-to-one sessions and group workshops for learning to read tarot, online or in person, for entertainment purposes. These are dated services: a session or a workshop takes place at the booked date and time. Readings are not sold; they are given at free events, or serve as teaching material during a session.
+One-to-one lessons by video, arranged on request, for learning to read tarot, for entertainment purposes. These are dated services: a lesson takes place at the booked date and time. Readings are not sold; they are given at free events, or serve as teaching material during a lesson.
 
 ## 2. Access
 
@@ -33,7 +33,7 @@ Under French consumer law you have 14 days to withdraw from a distance purchase.
 
 ## 7. Liability
 
-A reading is an interpretation, not a prediction or advice. You remain solely responsible for the decisions you make. The publisher guarantees no outcome and cannot be held liable for the consequences of a decision taken following a session, a workshop or a reading.
+A reading is an interpretation, not a prediction or advice. You remain solely responsible for the decisions you make. The publisher guarantees no outcome and cannot be held liable for the consequences of a decision taken following a lesson or a reading.
 
 ## 8. Personal data
 

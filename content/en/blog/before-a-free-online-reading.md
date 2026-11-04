@@ -19,7 +19,7 @@ You register. On the evening, a few people are drawn at random — six, usually.
 
 Then you tell me whether it landed. If it did, good. If it didn't, I say "that's a miss", it goes in the notebook, and we move to the next person. Everyone else watches, asks questions, and learns — that's the point of doing it in public. It's a reading, but it's also a lesson.
 
-Nobody is sold anything. There is no "book a private reading to go deeper", because Maison Tarot doesn't sell readings at all — it sells [lessons](/workshops/), and I'll mention them exactly once, at the end, after spending the evening telling strangers where I got it wrong.
+Nobody is sold anything. There is no "book a private reading to go deeper", because Maison Tarot doesn't sell readings at all — it sells [lessons, one to one and by video](/contact/), on request, and I'll mention them exactly once, at the end, after spending the evening telling strangers where I got it wrong.
 
 ## What's refused, even for free {#refused}
 

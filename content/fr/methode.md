@@ -57,4 +57,4 @@ C’est sur la page des avertissements, avec tout le reste, pour ne pas le rép�
 
 ## Et maintenant ?
 
-Envie de voir ce que ça donne, en direct : [les événements gratuits](/fr/evenements/). Envie d’apprendre : [les ateliers](/fr/ateliers/) ou [une session](/fr/sessions/). Besoin de vérifier d’abord : [la Bibliothèque](/fr/bibliotheque/) est gratuite, et le [blog](/fr/blog/) publie les chiffres au fur et à mesure.
+Envie de voir ce que ça donne, en direct : [les événements gratuits](/fr/evenements/). Envie d’apprendre : [le parcours gratuit](/fr/apprendre-le-tarot/), clé par clé, ou [un cours particulier d’une heure, en visio](/fr/contact/). Besoin de vérifier d’abord : [le Jeu](/fr/bibliotheque/cartes-tarot/) est gratuit, et le [blog](/fr/blog/) publie les chiffres au fur et à mesure.

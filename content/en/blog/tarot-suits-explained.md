@@ -34,7 +34,7 @@ The Aces show the four objects at their plainest: one object, offered from a clo
 
 ## How to recognise each suit, and one card to start with {#the-four-suits}
 
-The element pages in the Library give each element its full portrait: keywords, flip side, archetype, a worked reading. Here I stay with the suits themselves: what to look for on the card, and one card I’d start with.
+The element pages give each element its full portrait: keywords, flip side, archetype, a worked reading. Here I stay with the suits themselves: what to look for on the card, and one card I’d start with.
 
 ### Wands: Fire {#wands}
 
@@ -76,4 +76,4 @@ To take one number across the four suits — the four Fives, the four Eights —
 
 Take the four Aces out of your deck and lay them in a row. For each one, say out loud what the hand is holding and what you’d do with it today: light something, pour something, cut something, keep something. Then shuffle the deck and sort it by the object alone, without reading anything: four piles for the suits, and a fifth for the major arcana, which belong to none. That’s the four suits, learned in an evening, and you’ll recognise them in every other card.
 
-When you want each element in depth, the [four elements](/library/four-elements/) are laid out in the Library, one page each.
+When you want each element in depth, the [four elements](/library/four-elements/) are laid out one page each.

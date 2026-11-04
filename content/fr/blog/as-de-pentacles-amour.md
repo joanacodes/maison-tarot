@@ -21,7 +21,7 @@ Deux clés de lecture font l’essentiel du travail. La première, c’est le no
 
 La seconde, c’est l’élément : la Terre, que je définis comme ce que vous jugez précieux, que ça se chiffre ou non, avec une énergie surtout féminine — protectrice, stable, mère de toute croissance. Entre deux personnes, la pièce, c’est du temps, de l’attention, un double des clés, un dimanche qu’on garde libre : des choses qui se comptent, et des choses qui tiennent.
 
-Mettez les deux ensemble, et la carte dit qu’on vous tend quelque chose de petit, de réel, qui vaut la peine d’être gardé. Du dessin, l’amour ne garde qu’une chose : le chemin du jardin est vide. Au tarot de Marseille, l’As de Deniers n’a d’ailleurs ni jardin ni chemin. Le reste du dessin, couleurs comprises, se lit [dans la Bibliothèque, avec l’As de Pentacles](/fr/bibliotheque/cartes-tarot/as-de-pentacles/).
+Mettez les deux ensemble, et la carte dit qu’on vous tend quelque chose de petit, de réel, qui vaut la peine d’être gardé. Du dessin, l’amour ne garde qu’une chose : le chemin du jardin est vide. Au tarot de Marseille, l’As de Deniers n’a d’ailleurs ni jardin ni chemin. Le reste du dessin, couleurs comprises, se lit [sur la page de l’As de Pentacles](/fr/bibliotheque/cartes-tarot/as-de-pentacles/).
 
 **La pièce est offerte et le chemin est vide : le début est réel, et la marche vous revient.**
 

@@ -15,7 +15,7 @@ Tapez « tarot » dans une recherche, et l’algorithme vous montrera des bougie
 
 ## Ce qu’est le tarot {#le-tarot}
 
-Soixante-dix-huit cartes, apparues dans l’Italie du XVe siècle comme un jeu — en France, on y joue encore, avec l’Excuse et le Petit. La lecture occulte des cartes est venue bien plus tard, en France, à la fin du XVIIIe siècle. Le jeu de Maison Tarot, le plus répandu dans le monde anglophone, a été dessiné en 1909 en Angleterre par Pamela Colman Smith ; ici, beaucoup lisent aussi le tarot de Marseille. Lire les cartes, c’est regarder les images et dire ce qu’elles montrent d’une personne ou d’une situation. C’est toute la pratique. [L’histoire, sources à l’appui, est dans la Bibliothèque](/fr/bibliotheque/histoire-du-tarot/).
+Soixante-dix-huit cartes, apparues dans l’Italie du XVe siècle comme un jeu — en France, on y joue encore, avec l’Excuse et le Petit. La lecture occulte des cartes est venue bien plus tard, en France, à la fin du XVIIIe siècle. Le jeu de Maison Tarot, le plus répandu dans le monde anglophone, a été dessiné en 1909 en Angleterre par Pamela Colman Smith ; ici, beaucoup lisent aussi le tarot de Marseille. Lire les cartes, c’est regarder les images et dire ce qu’elles montrent d’une personne ou d’une situation. C’est toute la pratique. [L’histoire, sources à l’appui, a ses propres pages](/fr/bibliotheque/histoire-du-tarot/).
 
 Rien là-dedans n’exige une croyance. Vous pouvez lire en psychologue, en conteur, en sceptique qui vérifie, ou en mystique. Les cartes s’en moquent.
 

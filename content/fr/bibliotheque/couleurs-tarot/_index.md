@@ -40,7 +40,7 @@ Le Mat marche sous un ciel jaune avec un chien blanc : la joie et l’innocence,
 
 ## Pourquoi commencer par là {#pourquoi}
 
-Parce que c’est la seule clé qui ne demande *aucune* connaissance. Le [nombre](/fr/bibliotheque/numerologie/) suppose de connaître le cycle ; l’[élément](/fr/bibliotheque/quatre-elements/) suppose de reconnaître la famille. La couleur, vous la voyez à trois ans. C’est pour ça que le premier [atelier](/fr/ateliers/) de la Maison est celui des couleurs, et que [le parcours](/fr/apprendre-le-tarot/) commence ici.
+Parce que c’est la seule clé qui ne demande *aucune* connaissance. Le [nombre](/fr/bibliotheque/numerologie/) suppose de connaître le cycle ; l’[élément](/fr/bibliotheque/quatre-elements/) suppose de reconnaître la famille. La couleur, vous la voyez à trois ans. C’est pour ça que je l’enseigne en premier, et que [le parcours](/fr/apprendre-le-tarot/) commence ici.
 
 ## Ce que cette clé ne fait pas {#limites}
 

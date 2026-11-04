@@ -1,4 +1,9 @@
 ---
+# Le podcast n’existe pas encore : la section reste en ligne mais hors du menu, des liens et de Google.
+# Pour la rouvrir : supprimer ces lignes, remettre l’entrée dans les menus (hugo.toml) et retirer les Disallow de layouts/robots.txt.
+noindex: true
+cascade:
+  noindex: true
 title: "Le podcast Maison Tarot — des lecteurs qui parlent aux lecteurs"
 description: "Des conversations avec des gens qui lisent, enseignent et testent le tarot. Pas de gourou, pas de résultat garanti : la méthode, les erreurs comprises. Sur Spotify, Apple Podcasts, Deezer et YouTube."
 translationKey: podcast

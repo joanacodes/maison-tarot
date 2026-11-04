@@ -1,11 +1,11 @@
 ---
-title: "Apprendre à lire le tarot — sessions, ateliers, événements"
-description: "Maison Tarot : une maison où l’on apprend à lire les cartes, en français, depuis Paris. Sessions, ateliers, événements gratuits. Une méthode documentée : 300 tirages à l’aveugle, chiffres publiés."
+title: "Apprendre à lire le tarot : un parcours gratuit, les 78 cartes, des soirées gratuites"
+description: "Maison Tarot : apprendre à lire le tarot en français, depuis Paris, sans retenir 78 significations. Un parcours gratuit, chaque carte par ses clés, des événements gratuits. 300 tirages à l’aveugle, chiffres publiés."
 translationKey: home
 h1: "Les cartes ne sont pas magiques. <em>Vous</em>, si."
-lede: "Une maison où l’on apprend à lire le tarot — puis où l’on découvre qu’on n’avait pas besoin des cartes. Sessions, ateliers, événements gratuits, depuis Paris. Et je compte mes erreurs."
-ctaPrimary: { label: "Voir les ateliers", ref: "/ateliers" }
-ctaSecondary: { label: "Lire la méthode", ref: "/methode" }
+lede: "Une maison où l’on apprend à lire le tarot — puis où l’on découvre qu’on n’avait pas besoin des cartes. Un parcours gratuit, le jeu entier, des événements gratuits, depuis Paris. Et je compte mes erreurs."
+ctaPrimary: { label: "Commencer le parcours gratuit", ref: "/apprendre-le-tarot" }
+ctaSecondary: { label: "Ouvrir le Jeu", ref: "/bibliotheque/cartes-tarot" }
 heroImage: "hero.jpg"
 heroAlt: "Une tarologue, cartes en main, dans une pièce boisée"
 ticker: ["Les cartes ne sont pas magiques. Vous, si.", "Ne vous forcez pas.", "Demystify mysticism."]
@@ -17,28 +17,26 @@ steps:
   - { title: "Vous lisez avec une clé de lecture", text: "Les couleurs, le nombre, l’élément. Une seule à la fois. La carte se met à parler sans que vous l’ayez apprise.", image: "step-2.jpg", alt: "Une carte, un carnet, une note" }
   - { title: "On compare", text: "Vous lisez, je lis, on regarde ce qui colle et ce qui ne colle pas. Le moment où vous vous dites « je sais faire ça » — c’est le but.", image: "step-3.jpg", alt: "Deux personnes penchées sur un tirage" }
 offers:
-  - kicker: "en tête-à-tête avec moi · 60 min · visio"
-    title: "Sessions"
-    text: "Une heure, dans votre fuseau. Vous payez la leçon ; une lecture peut y servir de matière — jamais d’oracle."
-    cta: "Voir les sessions"
-    ref: "/sessions"
-    image: "session.jpg"
-    alt: "Un ordinateur, une carte, une main"
+  - kicker: "gratuit · le parcours"
+    title: "Apprendre"
+    text: "Cinq clés de lecture, l’une après l’autre : couleurs, éléments, nombres, énergies, modes. Vous lisez une carte inconnue avant d’en connaître le moindre sens par cœur."
+    cta: "Commencer le parcours"
+    ref: "/apprendre-le-tarot"
+    image: "learn.jpg"
+    alt: "Cinq cartes alignées, une main qui en désigne une"
     details:
-      - { q: "Ce qui est inclus", a: "Une heure en visio, un tirage lu à deux, les clés de lecture utilisées envoyées par écrit après. Aucun abonnement." }
-      - { q: "Déroulé", a: "Vous ne me dites rien. Une carte tombe, vous la lisez la première, puis moi, et on met les deux lectures côte à côte." }
-      - { q: "Prix", a: "60 € l’heure, TTC. Une session s’offre." }
-  - kicker: "en groupe · 3 h · 12 personnes"
-    title: "Ateliers"
-    text: "Une clé de lecture par atelier : les couleurs, les nombres, les éléments et les énergies. Pour finir, chacun lit devant le groupe une carte qu’il découvre."
-    cta: "Voir les ateliers"
-    ref: "/ateliers"
-    image: "workshop.jpg"
-    alt: "Une table longue, des cartes étalées"
+      - { q: "Ce qu’il contient", a: "La méthode d’abord, puis une page par clé de lecture, puis un tirage à faire le jour même." }
+      - { q: "Prix", a: "Rien, et aucune inscription." }
+  - kicker: "78 cartes · en bonus : les symboles"
+    title: "Le Jeu"
+    text: "Chaque carte du Rider-Waite-Smith sur sa propre page, lue par ses clés, avec le dessin de Pamela Colman Smith en entier et en couleur."
+    cta: "Ouvrir le Jeu"
+    ref: "/bibliotheque/cartes-tarot"
+    image: "deck.jpg"
+    alt: "Les 78 cartes disposées en cinq rangées"
     details:
-      - { q: "Ce qui est inclus", a: "Trois heures, douze personnes au plus, la grille de la clé de lecture par écrit, un exercice de lecture à l’aveugle." }
-      - { q: "Déroulé", a: "On essaie dans les dix premières minutes. Puis on tourne la clé de lecture dans tous les sens jusqu’à ce qu’elle devienne un réflexe." }
-      - { q: "Prix", a: "46 € par personne, ou 39,99 € chacun à partir de sept. Pas de niveaux, pas de certificat." }
+      - { q: "Sur une page de carte", a: "Son tableau de clés, ce que montre le dessin, ce que j’en lis, et un exemple de la carte dans un tirage." }
+      - { q: "Le bonus", a: "Trente symboles, l’Arbre de vie, l’histoire des cartes et celles et ceux qui les ont transformées." }
   - kicker: "gratuit · en ligne et en personne"
     title: "Événements"
     text: "Lectures gratuites en ligne, rencontres en personne, webinaires. C’est là que les lectures ont lieu — et elles ne se vendent pas."

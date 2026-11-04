@@ -25,7 +25,7 @@ Every planet does it, seen from Earth. With Mars, Jupiter or Saturn it's the mir
 
 ## What astrology says Mercury rules {#what-astrology-says}
 
-In astrology, Mercury governs thought and speech: how quickly your mind moves, how much you enjoy words, how you take things in ([Mercury's Library page](/library/astrology/mercury/) goes further). By extension it rules messages, contracts, trade and short journeys, and the two signs of the mind, Gemini and Virgo.
+In astrology, Mercury governs thought and speech: how quickly your mind moves, how much you enjoy words, how you take things in ([Mercury's own page](/library/astrology/mercury/) goes further). By extension it rules messages, contracts, trade and short journeys, and the two signs of the mind, Gemini and Virgo.
 
 So when Mercury appears to walk backwards, astrologers read three weeks of words starting with “re-”: review, revise, reread, reply, return. The usual advice follows from that. Read a contract twice before signing. Back up your phone. Check the train times. Expect old subjects, and sometimes old contacts, to come back up.
 

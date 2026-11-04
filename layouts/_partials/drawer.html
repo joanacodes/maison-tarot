@@ -8,12 +8,11 @@
     <div class="search-inline"><input type="search" data-search-open placeholder="{{ if eq .Language.Lang "fr" }}Rechercher…{{ else }}Search…{{ end }}" aria-label="{{ if eq .Language.Lang "fr" }}Rechercher{{ else }}Search{{ end }}" readonly></div>
     <nav>
       {{ range .Site.Menus.main }}<a href="{{ .URL }}"{{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
-      {{ range first 2 .Site.Menus.footer }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
     </nav>
     {{ partial "socials.html" (slice "instagram" "youtube" "tiktok" "facebook" "threads") }}
     <div class="foot">
       {{ partial "theme-toggle.html" . }}
-      {{ range after 2 .Site.Menus.footer }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+      {{ range .Site.Menus.footer }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
     </div>
   </div>
 </div>

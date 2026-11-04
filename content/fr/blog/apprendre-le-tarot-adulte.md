@@ -59,6 +59,6 @@ Vous savez aussi, souvent, quelles questions relèvent d’ailleurs. Santé, dé
 
 ## Par où commencer {#commencer}
 
-Choisissez le rythme qui vous convient. Un [atelier](/fr/ateliers/), c’est trois heures, douze personnes et une clé de lecture, avec une carte en main dès les dix premières minutes. Une [session individuelle](/fr/sessions/), c’est soixante minutes à votre vitesse, avec de la place pour toutes les questions que vous n’oseriez pas poser en groupe.
+Choisissez le rythme qui vous convient. [Le parcours gratuit](/fr/apprendre-le-tarot/) se suit seul, chez vous, une clé de lecture après l’autre, sans horaire à tenir. Si vous préférez avoir quelqu’un en face, je donne aussi des [leçons particulières en visio](/fr/contact/), à la demande : soixante minutes à votre vitesse, avec de la place pour toutes les questions que vous n’oseriez pas poser devant d’autres.
 
 Dans les deux cas, le premier pas est le même : une carte, quelqu’un dont vous ignorez la question, et le courage de dire ce que vous voyez.

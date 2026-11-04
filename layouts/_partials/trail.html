@@ -1,0 +1,37 @@
+{{- /*
+  Fil d'Ariane d'une page, sans la page elle-même : une liste de dict (name, page).
+  Le menu ne montre plus la Bibliothèque : les cartes, les symboles, l'Arbre de vie, l'histoire et les figures
+  vivent sous « Le Jeu » ; les clés de lecture (nombres, éléments, couleurs, astrologie, modes, énergies) et la
+  Méthode vivent sous « Apprendre ». Les adresses ne changent pas (ce que Google connaît déjà reste valable) :
+  seul le chemin affiché suit le menu. Le même fil sert à l'écran et au balisage BreadcrumbList.
+*/ -}}
+{{- $fr := eq .Language.Lang "fr" -}}
+{{- $trail := slice (dict "name" site.Params.brand "page" .Site.Home) -}}
+{{- $deck := .Site.GetPage (cond $fr "/bibliotheque/cartes-tarot" "/library/tarot-cards") -}}
+{{- $learn := .Site.GetPage (cond $fr "/apprendre-le-tarot" "/learn-tarot") -}}
+{{- $deckSubs := slice "tarot-cards" "tarot-symbols" "kabbalah" "tarot-history" "tarot-figures" "cartes-tarot" "symboles-tarot" "kabbale" "histoire-du-tarot" "figures-du-tarot" -}}
+{{- $learnSubs := slice "numerology" "four-elements" "tarot-colours" "astrology" "astrological-modes" "feminine-masculine-energies" "numerologie" "quatre-elements" "couleurs-tarot" "astrologie" "modes-astrologiques" "energies-feminine-masculine" -}}
+{{- $parts := split (strings.Trim (strings.TrimPrefix .Site.Home.RelPermalink .RelPermalink) "/") "/" -}}
+{{- $top := index $parts 0 -}}
+{{- if and (in (slice "library" "bibliotheque") $top) (gt (len $parts) 1) -}}
+  {{- $sub := index $parts 1 -}}
+  {{- $hub := .Site.GetPage (printf "/%s/%s" $top $sub) -}}
+  {{- if in $deckSubs $sub -}}
+    {{- if and $deck (ne .RelPermalink $deck.RelPermalink) -}}
+      {{- $trail = $trail | append (dict "name" (i18n "nav_deck") "page" $deck) -}}
+    {{- end -}}
+    {{- if and $hub (gt (len $parts) 2) (ne $hub.RelPermalink $deck.RelPermalink) -}}
+      {{- $trail = $trail | append (dict "name" ($hub.Params.navTitle | default $hub.Title) "page" $hub) -}}
+    {{- end -}}
+  {{- else if in $learnSubs $sub -}}
+    {{- with $learn }}{{ $trail = $trail | append (dict "name" (i18n "nav_learn") "page" .) }}{{ end -}}
+    {{- if and $hub (gt (len $parts) 2) -}}
+      {{- $trail = $trail | append (dict "name" ($hub.Params.navTitle | default $hub.Title) "page" $hub) -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if in (slice "method" "methode") $top -}}
+  {{- with $learn }}{{ $trail = $trail | append (dict "name" (i18n "nav_learn") "page" .) }}{{ end -}}
+{{- else -}}
+  {{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ $trail = $trail | append (dict "name" (.Params.navTitle | default .Title) "page" .) }}{{ end }}{{ end -}}
+{{- end -}}
+{{- return $trail -}}

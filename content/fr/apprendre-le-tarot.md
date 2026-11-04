@@ -2,6 +2,9 @@
 title: "Apprendre le tarot : la méthode complète pour lire les cartes sans les apprendre par cœur"
 description: "Apprendre à lire le tarot Rider-Waite-Smith avec cinq clés de lecture — couleurs, éléments, numérologie, énergies, modes — au lieu de 78 significations. Le parcours gratuit de Maison Tarot, dans l’ordre, avec un premier tirage à faire aujourd’hui."
 translationKey: learn
+# L'ancien index de la Bibliothèque redirige ici : c'est d'ici que partent les clés de lecture et le Jeu.
+aliases:
+  - "/bibliotheque/"
 navTitle: "Apprendre le tarot"
 eyebrow: "le parcours"
 h1: "Apprendre le tarot sans apprendre <em>78 cartes</em>."
@@ -16,7 +19,7 @@ faq:
   - q: "Faut-il un don pour lire les cartes ?"
     a: "Non : ce n’est pas un don réservé à quelques-uns. Sur 300 tirages gratuits pour des inconnus, j’ai noté ce qui se confirmait et ce qui ratait ; la méthode est publiée, et elle s’apprend."
   - q: "Quel jeu de tarot choisir pour débuter ?"
-    a: "Celui de 1909, le Rider-Waite-Smith : une scène par carte, qu’on lit sans manuel, et toute la Bibliothèque est bâtie sur lui."
+    a: "Celui de 1909, le Rider-Waite-Smith : une scène par carte, qu’on lit sans manuel, et chaque carte du Jeu est bâtie sur lui."
   - q: "Faut-il lire les cartes renversées ?"
     a: "C’est un choix, pas une règle. Commencez à l’endroit ; les clés disent déjà de quoi la carte parle, et le contexte dit si ça bloque ou si ça déborde."
 ---
@@ -24,7 +27,14 @@ faq:
 
 Une carte du Rider-Waite-Smith n’a pas *une* signification. Elle a un nombre, une famille, des couleurs, une posture, parfois un signe astrologique — et c’est la combinaison qui parle. Apprendre « le Cinq de Coupes veut dire le deuil », c’est apprendre une réponse sans la question. Apprendre que *cinq* est le conflit et que l’*Eau* est l’émotion, c’est pouvoir lire le Cinq de Coupes, le Cinq d’Épées, le Cinq de Bâtons et le Cinq de Pentacles — et n’importe quel cinq que vous n’avez jamais vu.
 
-C’est le principe de toute la [Bibliothèque](/fr/bibliotheque/) : des clés, pas des significations.
+C’est le principe de ce parcours, et de chaque carte du [Jeu](/fr/bibliotheque/cartes-tarot/) : des clés, pas des significations.
+
+## Le parcours {#parcours}
+
+1. [La Méthode](/fr/methode/) : comment je lis, pourquoi je demande le silence, et comment je compte.
+2. Les cinq clés, une à une, ci-dessous.
+3. Votre premier tirage, aujourd’hui.
+4. [Le Jeu](/fr/bibliotheque/cartes-tarot/) : chacune des 78 cartes lue par ses clés, pour le jour où vous voulez vous vérifier.
 
 ## Les cinq clés, dans l’ordre {#les-cinq-cles}
 
@@ -48,6 +58,6 @@ Trois cents tirages gratuits, chaque fois sans connaître ni la question ni la v
 
 ## Quand vous voulez quelqu’un en face {#en-face}
 
-Lire seul apprend beaucoup ; lire devant quelqu’un apprend plus vite. Un [atelier](/fr/ateliers/), c’est une seule clé travaillée pendant trois heures à douze, jusqu’à une lecture à l’aveugle devant le groupe. Les [sessions](/fr/sessions/) font la même chose à deux. Les [événements](/fr/evenements/) sont gratuits, et c’est là que les lectures ont lieu.
+Lire seul apprend beaucoup ; lire devant quelqu’un apprend plus vite. Les [événements](/fr/evenements/) sont gratuits, et c’est là que les lectures ont lieu, devant tout le monde. Pour une heure en tête-à-tête, en visio, [écrivez-moi](/fr/contact/).
 
 Et si vous préférez d’abord lire tranquillement : [le Guide du lecteur](/fr/guide/) tient les cinq clés en quelques pages, gratuitement, pour toujours.

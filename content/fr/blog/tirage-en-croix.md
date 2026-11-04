@@ -68,4 +68,4 @@ Sa forme « pour et contre » rend aussi la croix tentante pour un procès ou un
 
 ## Pour aller plus loin {#pour-aller-plus-loin}
 
-Essayez la croix sur quelqu’un qui ne vous dit rien, et notez ce qui tombe juste. Si la forme vous plaît et que vous voulez plus de positions, la [croix celtique, expliquée position par position](/fr/blog/croix-celtique-tirage/), est un autre tirage : dix cartes, une colonne à côté de la croix, et rien à additionner. Vos premiers tirages peuvent aussi se poser en compagnie : en [atelier](/fr/ateliers/), la table se couvre de cartes pendant trois heures, et vous êtes douze autour.
+Essayez la croix sur quelqu’un qui ne vous dit rien, et notez ce qui tombe juste. Si la forme vous plaît et que vous voulez plus de positions, la [croix celtique, expliquée position par position](/fr/blog/croix-celtique-tirage/), est un autre tirage : dix cartes, une colonne à côté de la croix, et rien à additionner. Vos premiers tirages peuvent aussi se poser à deux, pendant une [heure de cours particulier en visio](/fr/contact/), sur demande : vous lisez d’abord, et je lis après vous.

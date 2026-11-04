@@ -37,7 +37,7 @@ Les nombres maîtres sont 11, 22 et 33. Si vous tombez sur l’un d’eux en rou
 
 ## Ce que dit chaque nombre dans le cycle de 1 à 10 {#significations}
 
-La Bibliothèque raconte le cycle de la [numérologie](/fr/bibliotheque/numerologie/) à travers l’histoire d’Instagram, du premier prototype à une plateforme que plus personne ne reconnaît. En voici la version courte, transformée en questions :
+Ce site raconte le cycle de la [numérologie](/fr/bibliotheque/numerologie/) à travers l’histoire d’Instagram, du premier prototype à une plateforme que plus personne ne reconnaît. En voici la version courte, transformée en questions :
 
 | Chemin de vie | L’étape | La question qu’il vous pose | Le revers |
 | --- | --- | --- | --- |
@@ -75,4 +75,4 @@ Et je le tiens avec légèreté. J’ai compté mes tirages de tarot et vérifi�
 
 ## Essayez sur trois personnes {#a-essayer}
 
-Calculez votre chemin de vie, puis celui de deux proches que vous connaissez bien. Lisez la ligne du tableau pour chacun, et cochez ou barrez : la question colle-t-elle à ce que vous voyez de leur vie ? Trois coches ou trois croix vous en apprendront plus qu’un livre. Les dix étapes du cycle se travaillent aussi en groupe : les nombres ont droit à un [atelier](/fr/ateliers/) entier.
+Calculez votre chemin de vie, puis celui de deux proches que vous connaissez bien. Lisez la ligne du tableau pour chacun, et cochez ou barrez : la question colle-t-elle à ce que vous voyez de leur vie ? Trois coches ou trois croix vous en apprendront plus qu’un livre. Les dix étapes du cycle ont aussi leur place dans [le parcours d’apprentissage gratuit](/fr/apprendre-le-tarot/), où les nombres forment une clé de lecture à part entière.

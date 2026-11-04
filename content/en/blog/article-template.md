@@ -32,6 +32,6 @@ Text. **One thing to remember per section, in bold.** At least one number or con
 
 ## Second question
 
-At least two internal links — [the method](/method/), [the workshops](/workshops/) — and one external link to a serious source.
+At least two internal links — [the method](/method/), [the course](/learn-tarot/) — and one external link to a serious source.
 
 {{< quote by="Maison Tarot" >}}Cards aren’t magic. You are.{{< /quote >}}

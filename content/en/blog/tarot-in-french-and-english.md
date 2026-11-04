@@ -15,7 +15,7 @@ A Rider-Waite-Smith card looks exactly the same in Paris and in London. What cha
 
 ## Two languages, two home decks {#two-decks}
 
-In France, the traditional deck is the Tarot de Marseille, a pattern printed by French cardmakers for centuries ([its history is in the Library](/library/tarot-history/tarot-de-marseille-history/)). In English-speaking tarot, most people meet the Rider-Waite-Smith first. So when a French reader names a card, they often use its Marseille name, and an English reader uses the name printed on the 1909 cards.
+In France, the traditional deck is the Tarot de Marseille, a pattern printed by French cardmakers for centuries ([its history has a page of its own](/library/tarot-history/tarot-de-marseille-history/)). In English-speaking tarot, most people meet the Rider-Waite-Smith first. So when a French reader names a card, they often use its Marseille name, and an English reader uses the name printed on the 1909 cards.
 
 One more surprise for English speakers: in France, *le tarot* is also a card game, played around kitchen tables with a 78-card pack, twenty-one trumps and a card called l'Excuse. "On se fait un tarot ?" means "fancy a game?", not "will you read my cards?".
 
@@ -78,4 +78,4 @@ So when you read for someone in their second language, describe the picture befo
 
 ## Try it with one card {#try-it}
 
-Draw a card. Name it in English, then in French, then describe it without using its name at all. Notice which of the three sentences tells you most; it's often the third. Every card in the [Library's 78 card pages](/library/tarot-cards/) has its French twin, so you can check the names and compare what each language adds.
+Draw a card. Name it in English, then in French, then describe it without using its name at all. Notice which of the three sentences tells you most; it's often the third. Every card in [The Deck's 78 pages](/library/tarot-cards/) has its French twin, so you can check the names and compare what each language adds.

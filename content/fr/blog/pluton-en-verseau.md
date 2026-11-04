@@ -29,7 +29,7 @@ Pluton est entré en Verseau en trois fois, parce que, vu depuis la Terre, il se
 
 [La page de Cafe Astrology consacrée à ce transit](https://cafeastrology.com/pluto-aquarius-transit.html) donne toutes les dates, et [un bulletin d’Astrodienst en français](https://www.astro.com/news/nl_news2303_f.htm?nhor=81) rappelle que Pluton ne quittera vraiment le Verseau qu’en 2044.
 
-Pourquoi si long ? Pluton met environ 248 ans à faire le tour du Soleil, sur une orbite si étirée qu’il passe entre une douzaine et plus de trente ans dans un signe. Le Verseau en a vingt. La dernière fois, c’était de la fin des années 1770 à 1798. En 2006, les astronomes l’ont reclassé parmi les planètes naines ; les astrologues l’ont gardé, et [la page de la Bibliothèque sur Pluton](/fr/bibliotheque/astrologie/pluton/) aussi, parce qu’il figure dans chaque thème que vous imprimerez.
+Pourquoi si long ? Pluton met environ 248 ans à faire le tour du Soleil, sur une orbite si étirée qu’il passe entre une douzaine et plus de trente ans dans un signe. Le Verseau en a vingt. La dernière fois, c’était de la fin des années 1770 à 1798. En 2006, les astronomes l’ont reclassé parmi les planètes naines ; les astrologues l’ont gardé, et [la page de ce site sur Pluton](/fr/bibliotheque/astrologie/pluton/) aussi, parce qu’il figure dans chaque thème que vous imprimerez.
 
 ## Ce que les astrologues y lisent {#signification}
 

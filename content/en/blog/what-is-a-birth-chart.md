@@ -48,7 +48,7 @@ The zodiac is a band of sky that the Sun appears to travel through over a year, 
 
 Each sign has an element (Fire, Earth, Air or Water) and a mode: cardinal signs start things, fixed signs hold, mutable signs adapt. The [three astrological modes](/library/astrological-modes/) are one of the lenses I teach. In my notes, each sign also has a verb: Aries “I am”, Taurus “I have”, Gemini “I think”, Cancer “I feel”, Leo “I will”, Virgo “I analyse”, Libra “I balance”, Scorpio “I desire”, Sagittarius “I see, I try”, Capricorn “I use”, Aquarius “I know”, Pisces “I believe”.
 
-So Mercury in Gemini thinks out loud and fast; Mercury in Virgo analyses before it speaks. When people say “my sign”, they mean their Sun sign: one placement among many. The Library has [the twelve signs in one table](/library/astrology/).
+So Mercury in Gemini thinks out loud and fast; Mercury in Virgo analyses before it speaks. When people say “my sign”, they mean their Sun sign: one placement among many. The astrology page has [the twelve signs in one table](/library/astrology/).
 
 ## The houses: where {#houses}
 

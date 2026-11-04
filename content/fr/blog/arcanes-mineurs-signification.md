@@ -59,7 +59,7 @@ Les Huit fonctionnent de la même façon. Huit, c’est le quatre exalté : le c
 
 Les Dix ferment le cycle. Dix, c’est le couloir entre deux pièces : un passage, la liberté, parfois de courte durée. Garder l’énergie créative sans se surcharger (Bâtons) ; le bonheur et la famille (Coupes) ; toucher le fond avec l’aube derrière (Épées) ; l’abondance complète au foyer, qui sera toujours là si vous quittez le cocon (Pentacles). Ma note sur le 10 le résume le mieux : là où l’on croit voir quelqu’un à terre, le papillon a déjà quitté sa chrysalide.
 
-Toutes les autres lignes se lisent de la même façon, et chaque nombre a sa page dans la Bibliothèque, avec ses cinq cartes, le majeur compris.
+Toutes les autres lignes se lisent de la même façon, et chaque nombre a sa propre page, avec ses cinq cartes, le majeur compris.
 
 ## Lire une colonne : une famille, une histoire {#en-colonne}
 
@@ -100,4 +100,4 @@ Commencez par les quatre As : une graine par élément, et la façon la plus dir
 
 Chaque jour, avant de chercher quoi que ce soit, décrivez ce qu’il y a sur la carte, ce que vous voyez et ce que vous recevez. Puis vérifiez sur sa page.
 
-Si vous préférez apprendre avec d’autres, les [ateliers](/fr/ateliers/) avancent de la même manière : chaque séance de trois heures réunit douze personnes autour d’une seule clé.
+Si vous préférez apprendre avec d’autres, les [webinaires gratuits](/fr/evenements/) avancent de la même manière : une heure en ligne sur une seule clé de lecture, et le temps des questions.

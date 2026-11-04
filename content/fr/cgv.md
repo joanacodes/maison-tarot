@@ -5,11 +5,11 @@ translationKey: terms
 type: legal
 noindex: true
 ---
-> Les sessions, ateliers et lectures proposés par Maison Tarot le sont à des fins de divertissement uniquement. Aucun résultat n’est garanti. Ils ne remplacent en aucun cas un avis médical, juridique, financier ou psychologique. Réservé aux personnes majeures.
+> Les cours particuliers et les lectures proposés par Maison Tarot le sont à des fins de divertissement uniquement. Aucun résultat n’est garanti. Ils ne remplacent en aucun cas un avis médical, juridique, financier ou psychologique. Réservé aux personnes majeures.
 
 ## 1. Nature des prestations
 
-Sessions individuelles et ateliers de groupe d’apprentissage de la lecture du tarot, en ligne ou en personne, à des fins de divertissement. Ce sont des prestations datées : une session ou un atelier a lieu à la date et à l’heure réservées. Les lectures ne sont pas vendues ; elles sont offertes lors d’événements gratuits, ou servent de matière pédagogique pendant une session.
+Cours particuliers d’apprentissage de la lecture du tarot, d’une heure, en visio, donnés sur demande, à des fins de divertissement. Ce sont des prestations datées : un cours a lieu à la date et à l’heure réservées. Les lectures ne sont pas vendues ; elles sont offertes lors d’événements gratuits, ou servent de matière pédagogique pendant un cours.
 
 ## 2. Accès
 
@@ -33,7 +33,7 @@ Conformément au Code de la consommation, vous disposez d’un délai de 14 jour
 
 ## 7. Responsabilité
 
-Une lecture est une interprétation, pas une prédiction ni un conseil. Le client reste seul responsable des décisions qu’il prend. L’éditeur ne garantit aucun résultat et ne saurait être tenu responsable des conséquences d’une décision prise à la suite d’une session, d’un atelier ou d’une lecture.
+Une lecture est une interprétation, pas une prédiction ni un conseil. Le client reste seul responsable des décisions qu’il prend. L’éditeur ne garantit aucun résultat et ne saurait être tenu responsable des conséquences d’une décision prise à la suite d’un cours ou d’une lecture.
 
 ## 8. Données personnelles
 

@@ -98,4 +98,4 @@ La carte 10 se lit en dernier, et légèrement. C’est une direction, pas une p
 
 Le tarot ne commande rien : ce que vous ressentez pèse plus lourd que la carte posée en dixième position. Et un grand tirage n’ouvre pas la porte à ce que je laisse hors des lectures : maladie, décès, grossesse, affaires en justice, choix financiers, personnes absentes. [Mes refus et leurs raisons](/fr/avertissements/#refus) valent pour dix cartes comme pour une.
 
-Votre première croix celtique peut aussi se poser en groupe : un [atelier](/fr/ateliers/) réunit douze personnes pendant trois heures, et la table disparaît vite sous les cartes.
+Pour lire chacune des dix cartes sans manuel ouvert, [le parcours gratuit](/fr/apprendre-le-tarot/) vous apprend à regarder sa couleur, son élément et son nombre.

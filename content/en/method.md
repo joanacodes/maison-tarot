@@ -57,4 +57,4 @@ It’s on the disclaimers page, with everything else, so it isn’t repeated acr
 
 ## What now?
 
-If you want to see what it gives: [the free events](/events/). If you want to learn it: [the workshops](/workshops/) or [a session](/sessions/). If you’d rather check first: [the Library](/library/) is free, and the [blog](/blog/) publishes the numbers as they come.
+If you want to see what it gives: [the free events](/events/). If you want to learn it: [the free course](/learn-tarot/), lens by lens, or [an hour one-to-one by video](/contact/). If you’d rather check first: [The Deck](/library/tarot-cards/) is free, and the [blog](/blog/) publishes the numbers as they come.

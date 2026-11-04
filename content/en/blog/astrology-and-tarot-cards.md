@@ -78,4 +78,4 @@ The sign comes after the drawing, the number and the colours. If it contradicts 
 
 And it’s a lens, not proof. [Checking my own chart against my life](/blog/i-tested-my-birth-chart/), I found that 30 to 40% of it held: enough to be useful, not enough to decide anything. The sign–card pairings themselves weren't part of that test. If you’re new to signs, start with [what a birth chart is](/blog/what-is-a-birth-chart/).
 
-To try it: take one of these six cards out of your deck. Read it once without the sign and once with it, and write both down. Then look up the sign in [the Library’s table of the twelve signs](/library/astrology/), and its mode among [the three astrological modes](/library/astrological-modes/).
+To try it: take one of these six cards out of your deck. Read it once without the sign and once with it, and write both down. Then look up the sign in [the astrology table](/library/astrology/), and its mode among [the three astrological modes](/library/astrological-modes/).

@@ -63,7 +63,7 @@ And XIII has a number but, in the Marseille, no name: a skeleton mowing a field.
 
 The Marseille, if the people who'll teach you read it, if numbers speak to you, or if reading with the majors alone appeals to you, as it does to plenty of Marseille readers — [what you gain and lose with only the 22 majors](/blog/major-arcana-only/) is worth weighing first. It's an old pattern with a long line of readers behind it.
 
-The Rider-Waite-Smith, if you want to read without a book from the first card. It's the deck I read and teach with, and the one the whole Maison Tarot Library is built on, because every card is a scene.
+The Rider-Waite-Smith, if you want to read without a book from the first card. It's the deck I read and teach with, and the one this whole site is built on, because every card is a scene.
 
 My honest limit: every reading I've tallied, hit or miss, was done with the Rider-Waite-Smith, so I have nothing to say about which deck “works better”, and I'd distrust anyone who says they can tell.
 

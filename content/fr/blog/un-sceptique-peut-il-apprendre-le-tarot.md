@@ -66,4 +66,4 @@ Aucune croyance, aucun don, aucune identité spirituelle, aucune liste de course
 
 La limite honnête : si vous essayez loyalement, dix lectures ou plus avec des personnes qui ne vous ont rien dit, et que votre carnet dit que ça ne marche pas pour vous, c’est un résultat. Je préfère l’entendre que le contester.
 
-Si vous voulez essayer avec quelqu’un à côté de vous, un [atelier](/fr/ateliers/) vous fait tirer une carte avant même que dix minutes se soient écoulées, n’explique qu’ensuite, et se termine avec chacun lisant une carte qu’il n’a jamais vue.
+Si vous voulez essayer avec quelqu’un en face de vous, le [cours particulier que je donne en visio](/fr/contact/), à la demande, vous fait lire dès les premières minutes une carte que vous n’avez jamais vue, et n’explique qu’ensuite.

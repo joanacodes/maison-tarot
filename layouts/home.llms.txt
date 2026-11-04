@@ -1,0 +1,20 @@
+{{- $en := site.Sites.Default -}}
+{{- $fr := index (where site.Sites "Language.Lang" "fr") 0 -}}
+{{- define "partials/llms-link.html" -}}{{ with .site.GetPage .ref }}[{{ $.label }}]({{ .Permalink }}){{ end }}{{- end -}}
+# Maison Tarot
+> Demystify mysticism. A bilingual (English/French) site, online from Paris, where you learn to read Rider-Waite-Smith tarot without memorising 78 meanings: a free course built on five lenses (colours, elements, numbers, energies, astrological modes), a page for each of the 78 cards, and free events. Built on a documented method: 300 blind readings for strangers, hit rate published (about 90% by the author's own count, not audited), misses included. No "gift", no guaranteed outcome. Entertainment framing. Adults only.
+
+## Key pages
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/learn-tarot" "label" "Learn tarot") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/apprendre-le-tarot" "label" "Apprendre le tarot") }}: the free course, in order — the method, then each lens, then a first reading
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/method" "label" "Method") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/methode" "label" "Méthode") }}: how the author reads and counts, the numbers, and what she does not claim
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/library/tarot-cards" "label" "The Deck") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/bibliotheque/cartes-tarot" "label" "Le Jeu") }}: the 78 cards, one page each, read through their lenses; bonus sections on symbols, Kabbalah (the Tree of Life), the history of the cards and historical figures
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/events" "label" "Events") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/evenements" "label" "Événements") }}: free online readings nights and webinars, and occasional meetups in Paris
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/blog" "label" "Blog") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/blog" "label" "Blog (FR)") }}: articles
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/contact" "label" "Contact") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/contact" "label" "Contact (FR)") }}: one-to-one tarot lessons by video, on request (one hour, £60 on the English site, 60 € on the French site, tax included)
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/guide" "label" "The Readers' Guide") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/guide" "label" "Le Guide du lecteur") }}: a free PDF
+
+## Positioning
+Cards aren't magic, you are. Anyone can learn to read; the systems (numbers, elements, astrology) are lenses, so you never memorise 78 meanings. The author gives readings away at free events and does not sell them. She refuses readings on health, death, pregnancy, ongoing legal matters, investments and "curses". No hierarchy, no dependency, no cult.
+
+## Markets
+French: France, Belgium, Switzerland (Romandie), Luxembourg, Monaco, Québec. English: United States (no Pennsylvania), Canada, United Kingdom, Australia.

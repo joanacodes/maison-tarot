@@ -1,6 +1,6 @@
 ---
-title: "Tarot in Paris, in English: workshops and one-to-one sessions"
-description: "Learn to read tarot in Paris, in English, with Maison Tarot: one-to-one sessions and small workshops, by video or around a table in Paris, and free readings at events."
+title: "Tarot in Paris, in English: the free course, free events and video lessons"
+description: "Learn to read tarot in Paris, in English, with Maison Tarot: the free course, The Deck, free online events on Paris time, and one-to-one lessons by video on request."
 type: metro
 city: Paris
 region: Île-de-France
@@ -20,12 +20,12 @@ tags:
 - tarot class Paris
 - learn tarot in Paris
 faq:
-- q: Are the workshops in English?
-  a: They can be. I teach in both languages, so a session or a workshop runs in whichever one the group shares.
+- q: Are the lessons in English?
+  a: They can be. I teach in both languages, so a one-to-one lesson runs in whichever one you choose.
 - q: Do you meet in person in Paris?
-  a: Yes, when a table fills up. Dates go on the events page first; the rest of the time, lessons run by video.
+  a: "For lessons, no: they run by video, on request, Parisians included. The free events run online too, apart from an occasional meetup in Paris, which the events page lists."
 - q: Can I get a reading while I'm in Paris?
-  a: "No: I give readings away rather than sell them, in Paris as everywhere. They happen at the free events, most of which run online."
+  a: "No: I give readings away rather than sell them, in Paris as everywhere. They happen at the free events, online or at a meetup."
 local:
   shops: []
   events: []
@@ -34,11 +34,11 @@ translationKey: metro-france-paris
 ---
 ## In English, in Paris {#in-english}
 
-[Sessions](/sessions/) are one-to-one; [workshops](/workshops/) take twelve people at most. Both run by video most of the time, and around a real table in Paris when enough people ask for one. English or French: the group decides.
+The [free course](/learn-tarot/), [the method](/method/) behind it and [The Deck](/library/tarot-cards/) are all written in English as well as in French. Reading with me means a [one-to-one lesson](/contact/), by video, arranged when you ask. English or French: you decide.
 
-## Meeting in Paris {#in-person}
+## On Paris time {#in-person}
 
-In-person dates go on the [events page](/events/) first. If you're a few English speakers in Paris and want a workshop together, [write to me](/contact/).
+Living here puts you on my clock. The [free events](/events/), readings nights and webinars, are set in Paris time and run online, so you can join from home without converting anything. Now and then a meetup takes place here in person.
 
 ## Readings {#readings}
 

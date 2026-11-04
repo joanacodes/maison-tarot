@@ -10,7 +10,7 @@ lede: "On nous a fait remarquer qu’on avait l’air pédants. C’est vrai. Al
 ---
 ## Le divertissement {#divertissement}
 
-Tout ce que propose Maison Tarot — sessions, ateliers, lectures — l’est **à titre de divertissement**, sans résultat promis, et jamais à la place d’un médecin, d’un avocat, d’un conseiller financier ou d’un thérapeute.
+Tout ce que propose Maison Tarot — cours particuliers en visio, lectures — l’est **à titre de divertissement**, sans résultat promis, et jamais à la place d’un médecin, d’un avocat, d’un conseiller financier ou d’un thérapeute.
 
 C’est ce que la loi attend qu’on dise, et on le trouve juste. Pas parce qu’on prend le tarot à la légère — on a fait 300 tirages pour le vérifier — mais parce que **personne ne sait comment ça marche**, nous compris. Dire « divertissement », c’est promettre de ne pas prétendre.
 

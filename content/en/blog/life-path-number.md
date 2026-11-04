@@ -37,7 +37,7 @@ Master numbers are 11, 22 and 33. If you land on one of them along the way, many
 
 ## What each number says in the 1–10 cycle {#meanings}
 
-The Library tells the cycle of [numerology](/library/numerology/) through the story of Instagram, from the first prototype to a platform nobody recognises. Here is the short version, turned into questions:
+This site tells the cycle of [numerology](/library/numerology/) through the story of Instagram, from the first prototype to a platform nobody recognises. Here is the short version, turned into questions:
 
 | Life path | The step | The question it asks you | The flip side |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ The Library tells the cycle of [numerology](/library/numerology/) through the st
 
 There’s no life path 10: it becomes 1 + 0 = 1, the cycle starting again.
 
-**A life path number is a question you carry, not a sentence you serve.** The example above, the 7, matches the stage in Instagram’s history when its model changes and advertising becomes the core: patience, negotiation, harvest. Its advice is my favourite in the table: no situation, good or bad, stays put. More on [number 7](/library/numerology/number-7/) in the Library.
+**A life path number is a question you carry, not a sentence you serve.** The example above, the 7, matches the stage in Instagram’s history when its model changes and advertising becomes the core: patience, negotiation, harvest. Its advice is my favourite in the table: no situation, good or bad, stays put. [Number 7](/library/numerology/number-7/) has its own page.
 
 ## Your life path in the tarot {#tarot}
 
@@ -75,4 +75,4 @@ And I hold it lightly. I counted my tarot readings and tested my birth chart box
 
 ## Try it on three people {#try-it}
 
-Calculate your life path, then the life paths of two people you know well. Read the row of the table for each, and tick or cross: does the question fit what you see of their life? Three ticks or three crosses will tell you more than any book. And if you’d like to work through the whole cycle with other people, numbers have their own [workshop](/workshops/).
+Calculate your life path, then the life paths of two people you know well. Read the row of the table for each, and tick or cross: does the question fit what you see of their life? Three ticks or three crosses will tell you more than any book. And if you’d like to work through the whole cycle on the cards themselves, numbers have their own lens in [the free course](/learn-tarot/).

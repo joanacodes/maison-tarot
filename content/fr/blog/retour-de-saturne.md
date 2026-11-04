@@ -21,7 +21,7 @@ Ce n’est pas un jour précis. Saturne avance lentement et, vu de la Terre, sem
 
 Pour trouver le vôtre, cherchez où se trouve Saturne dans votre [thème astral](/fr/blog/quest-ce-quun-theme-astral/), signe et degré, puis regardez quand Saturne revient à ce degré. La plupart des sites de thème astral ont un outil de transits qui l’indique.
 
-Dans un thème, Saturne, c’est la structure, la responsabilité, les limites, et le travail qui prend des années ([sa page dans la Bibliothèque](/fr/bibliotheque/astrologie/saturne/) détaille tout ça). Son retour se lit donc comme une révision : Saturne revient vérifier les fondations.
+Dans un thème, Saturne, c’est la structure, la responsabilité, les limites, et le travail qui prend des années ([sa page](/fr/bibliotheque/astrologie/saturne/) détaille tout ça). Son retour se lit donc comme une révision : Saturne revient vérifier les fondations.
 
 ## Ce que les gens racontent vers 29 ans {#ce-quon-raconte}
 

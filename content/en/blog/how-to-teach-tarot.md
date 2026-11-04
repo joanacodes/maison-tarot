@@ -5,7 +5,7 @@ translationKey: "post-how-to-teach-tarot"
 type: blog
 date: 2026-10-24
 categories: ["For readers"]
-tags: ["how to teach tarot", "teaching tarot to beginners", "tarot lessons", "teach a friend tarot", "tarot workshop", "learn tarot without memorising"]
+tags: ["how to teach tarot", "teaching tarot to beginners", "tarot lessons", "teach a friend tarot", "tarot teacher", "learn tarot without memorising"]
 image: "covers/how-to-teach-tarot.jpg"
 imageAlt: "Two people at a kitchen table seen from behind, one holding up a single card while the other points at it"
 imagePrompt: "Two people at a kitchen table seen from behind over their shoulders, one holding up a single tarot card while the other points at a detail on it. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
@@ -27,7 +27,7 @@ Start with one card, not with the history of tarot or the 78 meanings. Put it fa
 
 Then let them talk, and don’t correct. Say they look at the Three of Cups and tell you it’s friends celebrating something that’s already over. That’s a reading. You can add context later; you can’t give back the confidence you took by correcting the first sentence.
 
-My [workshops open the same way: cards on the table first](/blog/first-ten-minutes-tarot-workshop/), theory second. People who learn the meaning first tend to recite it. People who look first tend to read.
+My [lessons open the same way: cards on the table first](/blog/first-ten-minutes-tarot-workshop/), theory second. People who learn the meaning first tend to recite it. People who look first tend to read.
 
 Then build in steps: one card each day to begin with, three-card spreads once that feels comfortable, and more after that. Tell them early that two readers can find different things in one card, and so can one reader on two different days. It saves them a lot of worrying about whether they’ve got it “right”.
 
@@ -68,4 +68,4 @@ Teach these before reading becomes a habit, because they’re harder to add late
 
 If you’re teaching a friend this weekend, start with one card and the three questions above, and give it three tries before anyone decides anything. When your learners need people to practise on, you can [host a free reading night online](/blog/free-tarot-event-online/) together.
 
-To watch my own teaching from the inside, there are [workshops](/workshops/), where twelve people spend three hours on a single lens, and [sessions](/sessions/), sixty minutes one to one, by video.
+To watch my own teaching from the inside, [ask me for a lesson](/contact/): sixty minutes, one to one, by video. To see the method used in public, the [free online events](/events/) are open to anyone.

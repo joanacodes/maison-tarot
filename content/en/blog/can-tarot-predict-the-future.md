@@ -25,7 +25,7 @@ There’s a quieter reason too. A prediction changes the person who hears it. Te
 
 ## Tarot reading is not fortune telling {#not-fortune-telling}
 
-Fortune telling means using cards, palms, tea leaves or anything else to announce what will happen: events, dates, people who are about to arrive. It has a long history, and the Library has a section on [the history of fortune-telling](/library/tarot-history/) if you’re curious where tarot fits in it.
+Fortune telling means using cards, palms, tea leaves or anything else to announce what will happen: events, dates, people who are about to arrive. It has a long history, and this site has a section on [the history of fortune-telling](/library/tarot-history/) if you’re curious where tarot fits in it.
 
 Tarot reading, the way I practise and teach it, is something else. It’s reading what’s here: the situation you’re in, what you’re carrying, the way you’re looking at it. I do read the future sometimes. I don’t focus on it.
 

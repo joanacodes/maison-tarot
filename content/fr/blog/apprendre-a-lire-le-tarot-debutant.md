@@ -66,7 +66,7 @@ Quatre choses, aucune n’est magique.
 5. Dites-le à voix haute, en mots simples, à la personne. Pas « le Trois de Coupes signifie la célébration » — « trois personnes, des coupes levées, beaucoup de jaune : quelque chose s’est terminé et on le fête. Ça vous parle ? »
 6. Laissez-la répondre. Si ça ne colle pas, dites-le, et ne sauvez pas la lecture. Notez-la comme ratée.
 
-C’est tout. La première fois est étrange, et l’étrangeté est le but. C’est pour ça que chaque [atelier](/fr/ateliers/) de la Maison commence par une carte dans les dix premières minutes, et l’explication après.
+C’est tout. La première fois est étrange, et l’étrangeté est le but. C’est pour ça que, dans mes cours, une carte arrive dès les premières minutes, et l’explication après.
 
 ## Ce qu’il ne faut pas faire {#ne-pas-faire}
 

@@ -63,4 +63,4 @@ You can’t be told what it’s like. You can only try.
 4. Say what you see and whatever turns up, word or image, even if it seems random.
 5. Write down what you said, then ask whether it meant anything.
 
-If you’d rather not try it alone, a [Maison Tarot workshop](/workshops/) puts a card before you almost at once and saves the explaining for later.
+If you’d rather not try it alone, [ask me to teach you](/contact/), one to one and by video: there’s a card in front of you almost at once.

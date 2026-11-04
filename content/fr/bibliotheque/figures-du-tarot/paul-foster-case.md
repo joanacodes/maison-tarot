@@ -30,7 +30,7 @@ faq:
 - q: "Qui a dessiné le tarot du B.O.T.A. ?"
   a: "Jessie Burns Parke, pour Case. Comme pour Waite et Smith, ou Crowley et Harris, l’homme qui a conçu le système et l’artiste qui a dessiné les cartes sont deux personnes différentes."
 - q: "Peut-on apprendre le tarot par correspondance ?"
-  a: "On peut en apprendre beaucoup : les symboles, les nombres, la structure, une pratique quotidienne. Ce qu’un cours à distance ne peut pas faire, c’est vous regarder lire et vous dire où vous vous êtes trompé ; associez-le à un carnet ou à quelqu’un qui vous accompagne."
+  a: "On peut en apprendre beaucoup : les symboles, les nombres, la structure, une pratique quotidienne. Ce qu’un cours par correspondance ne peut pas faire, c’est vous regarder lire et vous dire où vous vous êtes trompé ; associez-le à un carnet ou à quelqu’un qui vous accompagne."
 gallery: []
 ---
 ## Qui il était {#qui}
@@ -59,13 +59,13 @@ Il n’a pas dessiné son jeu : c’est Jessie Burns Parke. On retrouve le même
 
 « Correspondance » ne désigne pas ici les tables de correspondances des occultistes, ces listes qui relient chaque carte à une lettre, une planète ou un signe. Le mot veut dire courrier : des lettres, des leçons, des enveloppes. Les deux sens se croisent dans ses cours, mais le titre de cette page parle du second.
 
-Et l’enseignement par courrier n’a pas fait de son tarot un tarot au rabais. Une leçon lue chez soi ne vaut pas moins qu’une leçon entendue dans une loge. La vraie limite d’un cours à distance est ailleurs, et je préfère la nommer clairement : personne n’est là pour vous regarder lire.
+Et l’enseignement par courrier n’a pas fait de son tarot un tarot au rabais. Une leçon lue chez soi ne vaut pas moins qu’une leçon entendue dans une loge. La vraie limite d’un cours par correspondance est ailleurs, et je préfère la nommer clairement : personne n’est là pour vous regarder lire.
 
 ## Pourquoi ça compte pour vous aujourd’hui {#aujourdhui}
 
 Tous les cours de tarot qu’on peut suivre de chez soi reposent sur l’idée dont Case a fait une école : les cartes s’apprennent, pas à pas, par quiconque fait le travail. C’est aussi ma position. Personne n’est choisi d’avance ; il y a des gens qui pratiquent.
 
-La limite qu’il rencontrait reste celle à surveiller. Des leçons peuvent vous donner les symboles, les [nombres](/fr/bibliotheque/numerologie/) et la structure. Elles ne peuvent pas vous dire quand vous avez mal lu une carte. C’est pour ça que je vous suggère de tenir un carnet, ce que vous avez dit d’un côté, ce qui a été confirmé de l’autre, et que j’enseigne en [ateliers](/fr/ateliers/), avec des gens dans la pièce.
+La limite qu’il rencontrait reste celle à surveiller. Des leçons peuvent vous donner les symboles, les [nombres](/fr/bibliotheque/numerologie/) et la structure. Elles ne peuvent pas vous dire quand vous avez mal lu une carte. C’est pour ça que je vous suggère de tenir un carnet, ce que vous avez dit d’un côté, ce qui a été confirmé de l’autre, et que je donne, sur demande, des [cours particuliers en visio](/fr/contact/) : en direct, je vous regarde lire.
 
 Si vous voulez commencer comme les élèves de Case, un sujet à la fois et dans l’ordre, [le parcours d’apprentissage](/fr/apprendre-le-tarot/) est construit ainsi. Les ordres et les écoles qui ont façonné le tarot moderne sont sur [la page de la Golden Dawn](/fr/bibliotheque/histoire-du-tarot/golden-dawn-tarot/), et [le tarot au XXe siècle](/fr/bibliotheque/histoire-du-tarot/le-tarot-au-xxe-siecle/) prend la suite, avec le siècle de jeux et de cours qui a suivi.
 

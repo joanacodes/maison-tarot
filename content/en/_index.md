@@ -1,11 +1,11 @@
 ---
-title: "Learn to read tarot — sessions, workshops, events"
-description: "Maison Tarot: a house where you learn to read the cards, in English, from Paris. Sessions, workshops, free events. A documented method: 300 blind readings, numbers published."
+title: "Learn to read tarot: a free course, the 78 cards, free events"
+description: "Maison Tarot: learn to read tarot in English, from Paris, without memorising 78 meanings. A free course, every card through its lenses, free events. 300 blind readings, numbers published."
 translationKey: home
 h1: "Cards aren’t magic. <em>You</em> are."
-lede: "A house where you learn to read tarot — and then find out you never needed the cards. Sessions, workshops, free events, from Paris. And I count my misses."
-ctaPrimary: { label: "See the workshops", ref: "/workshops" }
-ctaSecondary: { label: "Read the method", ref: "/method" }
+lede: "A house where you learn to read tarot — and then find out you never needed the cards. A free course, the whole deck, free events, from Paris. And I count my misses."
+ctaPrimary: { label: "Start the free course", ref: "/learn-tarot" }
+ctaSecondary: { label: "Open The Deck", ref: "/library/tarot-cards" }
 heroImage: "hero.jpg"
 heroAlt: "A tarot reader, cards in hand, in a wood-panelled room"
 ticker: ["Cards aren’t magic. You are.", "Don’t force yourself.", "Demystify mysticism."]
@@ -17,28 +17,26 @@ steps:
   - { title: "You read with a lens", text: "The colours, the number, the element. One at a time. The card starts talking without you having learned it.", image: "step-2.jpg", alt: "A card, a notebook, a note" }
   - { title: "We compare", text: "You read, I read, we look at what fits and what doesn’t. The moment you think “I can actually do this” — that’s the point.", image: "step-3.jpg", alt: "Two people leaning over a spread" }
 offers:
-  - kicker: "one-to-one · 60 min · video"
-    title: "Sessions"
-    text: "One hour, in your time zone. You pay for the lesson; a reading may be the material — never an oracle."
-    cta: "See sessions"
-    ref: "/sessions"
-    image: "session.jpg"
-    alt: "A laptop, a card, a hand"
+  - kicker: "free · the course"
+    title: "Learn"
+    text: "Five lenses, one after the other: colours, elements, numbers, energies, modes. You read a card you’ve never seen before you know a single meaning by heart."
+    cta: "Start the course"
+    ref: "/learn-tarot"
+    image: "learn.jpg"
+    alt: "Five cards in a row, a hand pointing at one"
     details:
-      - { q: "What’s included", a: "One hour by video, one spread read by both of us, the lenses we used sent in writing afterwards. No subscription." }
-      - { q: "How it goes", a: "You tell me nothing. We draw, you read first, I read after, we compare." }
-      - { q: "Price", a: "One hour costs £60, taxes included. A session makes a good gift." }
-  - kicker: "in a group · 3 h · 12 people"
-    title: "Workshops"
-    text: "One lens per workshop: colours, numbers, elements and energies. At the end you read an unknown card in front of the others."
-    cta: "See workshops"
-    ref: "/workshops"
-    image: "workshop.jpg"
-    alt: "A long table, cards spread out"
+      - { q: "What’s in it", a: "The method first, then each lens on a page of its own, then a reading to try the same day." }
+      - { q: "Price", a: "Nothing, and nothing to sign up for." }
+  - kicker: "78 cards · bonus: the symbols"
+    title: "The Deck"
+    text: "Each Rider-Waite-Smith card on a page of its own, read through its lenses, with Pamela Colman Smith’s drawing whole and in colour."
+    cta: "Open The Deck"
+    ref: "/library/tarot-cards"
+    image: "deck.jpg"
+    alt: "The 78 cards laid out in five rows"
     details:
-      - { q: "What’s included", a: "Three hours, twelve people at most, the lens grid in writing, a blind reading exercise." }
-      - { q: "How it goes", a: "We try in the first ten minutes. Then we turn the lens over until it becomes a reflex." }
-      - { q: "Price", a: "£45 per person, or £39.99 each from seven people. No levels, no certificate." }
+      - { q: "On a card page", a: "Its lens table, what the drawing shows, what I make of it, and an example of the card in a reading." }
+      - { q: "The bonus", a: "Thirty symbols, the Tree of Life, the history of the cards and the people who changed them." }
   - kicker: "free · online and in person"
     title: "Events"
     text: "Free online readings, in-person meetups, webinars. This is where the readings happen — and they aren’t for sale."

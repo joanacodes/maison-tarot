@@ -73,4 +73,4 @@ Quand je dis quelque chose de précis à quelqu’un, j’avance une affirmation
 
 ## Essayez-le comme un art {#essayer}
 
-La meilleure façon de savoir quel genre de lecteur vous êtes, c’est de poser une carte devant vous, quelqu’un en face, et de voir ce qui vient. C’est comme ça que s’ouvre chaque [atelier](/fr/ateliers/) de Maison Tarot : on tire d’abord, on explique ensuite.
+La meilleure façon de savoir quel genre de lecteur vous êtes, c’est de poser une carte devant vous, quelqu’un en face, et de voir ce qui vient. C’est comme ça que commencent les [cours particuliers que je donne en visio](/fr/contact/), quand on me les demande : on tire d’abord, on explique ensuite.

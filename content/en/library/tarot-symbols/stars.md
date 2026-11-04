@@ -71,7 +71,7 @@ And on every Pentacle card, the suit sign is a five-pointed star inside a coin. 
 
 {{< zoom "stars" "rest" >}}
 
-Both the Star card and its Golden Dawn sign, [Aquarius](/library/astrology/aquarius/), are read elsewhere in the Library; here the subject is the stars as Smith drew them.
+Both the Star card and its Golden Dawn sign, [Aquarius](/library/astrology/aquarius/), are read on their own pages; here the subject is the stars as Smith drew them.
 
 ## How to read it {#reading}
 

@@ -25,7 +25,7 @@ Intensity is the first thing to know about Scorpio, and its strength sits in the
 
 Its archetype, in my notes, is the guest who stays silent at a party and still has the whole room looking their way. Picture them in the armchair at the edge of the room, watching, saying one sentence all evening — the one everyone remembers.
 
-As a fixed sign, Scorpio holds on, and what it holds on to is emotional attachment. Its Water is the slow kind. In my element notes, fire destroys at once, while water left alone seeps in and does its damage deeper and over longer, like damp eating the foundations of a house. **Scorpio season asks what you’ve been letting seep in, and what you’ve been holding on to past its time.** The [Scorpio page of the Library](/library/astrology/scorpio/) has the rest.
+As a fixed sign, Scorpio holds on, and what it holds on to is emotional attachment. Its Water is the slow kind. In my element notes, fire destroys at once, while water left alone seeps in and does its damage deeper and over longer, like damp eating the foundations of a house. **Scorpio season asks what you’ve been letting seep in, and what you’ve been holding on to past its time.** The [Scorpio page](/library/astrology/scorpio/) has the rest.
 
 ## Its card: Death, and three Cups {#death-and-cups}
 

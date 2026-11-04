@@ -66,4 +66,4 @@ D’abord, je lis des personnes, une à la fois, sans rien savoir d’elles à l
 
 ## Faire votre propre tirage de l’année {#commencer}
 
-On a jusqu’à fin janvier pour souhaiter la bonne année ; c’est aussi un bon délai pour tirer vos douze cartes. Lisez-les ensemble une fois, puis rouvrez le carnet le premier de chaque mois. Pour découvrir les clés de lecture avant de vous lancer, un [atelier](/fr/ateliers/) prend une clé et y consacre trois heures, à douze autour de la table.
+On a jusqu’à fin janvier pour souhaiter la bonne année ; c’est aussi un bon délai pour tirer vos douze cartes. Lisez-les ensemble une fois, puis rouvrez le carnet le premier de chaque mois. Pour découvrir les clés de lecture avant de vous lancer, [le parcours gratuit en ligne](/fr/apprendre-le-tarot/) les présente une à une, dans l’ordre.

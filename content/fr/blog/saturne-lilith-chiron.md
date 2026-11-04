@@ -13,7 +13,7 @@ summary: "Le jour où j’ai noté chaque position de mon thème d’une croix o
 ---
 Quand j’ai passé mon propre thème au crible, case après case, la plupart des positions tenaient 30 à 40 % du temps. Trois tenaient bien plus souvent — 75 à 90 %, chez moi comme chez les autres : Saturne, Lilith et Chiron. Toutes les trois décrivent une difficulté : une leçon qui coûte, ce qu’on a dû dissimuler, une blessure autour de laquelle on gravite.
 
-Chacune a sa page dans la Bibliothèque ; celle-ci les pose côte à côte, avec ce qu’est chacune, en clair, ce que veut dire « tenir » et comment vérifier les vôtres. Au tarot, je les lis avec trois cartes : le Monde pour Saturne, le Diable pour Lilith, l’Ermite pour Chiron.
+Chacune a sa propre page ; celle-ci les pose côte à côte, avec ce qu’est chacune, en clair, ce que veut dire « tenir » et comment vérifier les vôtres. Au tarot, je les lis avec trois cartes : le Monde pour Saturne, le Diable pour Lilith, l’Ermite pour Chiron.
 
 {{< cards "ar21 ar15 ar09" >}}
 
@@ -29,7 +29,7 @@ Puis pareil pour ma famille, mes amis et des inconnus, toujours avec leur permis
 
 ## Saturne : la leçon qui prend des années {#saturne}
 
-Saturne, c’est la structure, la responsabilité et les limites : dans un thème, ce qui s’apprend le plus durement, et l’endroit où l’on devient solide, lentement, parce que c’était difficile. [La page de Saturne dans la Bibliothèque](/fr/bibliotheque/astrologie/saturne/) donne la définition complète et les cartes qui le portent.
+Saturne, c’est la structure, la responsabilité et les limites : dans un thème, ce qui s’apprend le plus durement, et l’endroit où l’on devient solide, lentement, parce que c’était difficile. [La page de Saturne](/fr/bibliotheque/astrologie/saturne/) donne la définition complète et les cartes qui le portent.
 
 Il est lent : environ 29 ans pour faire le tour du zodiaque, deux ans et demi par signe. Des personnes nées à un an d’écart ont donc souvent le même signe de Saturne ; c’est la maison, liée à l’heure de naissance, qui le rend vôtre. Prenons quelqu’un avec Saturne en maison X, celle de la carrière et de la vie publique. Un astrologue y lirait une carrière lente à démarrer, devenue ce que la personne a de plus solide.
 
@@ -37,7 +37,7 @@ Pourquoi Saturne dit-il vrai quand le Soleil ne le fait pas ? Dans mon test, le 
 
 ## Lilith : ce qu’on a appris à cacher {#lilith}
 
-Lilith, la Lune noire de l’astrologie moderne, n’est pas une planète mais un point calculé sur l’orbite de la Lune : l’endroit où la Lune est le plus loin de la Terre. Dans un thème, elle montre ce qu’on a appris à cacher pour être accepté. [La page de Lilith dans la Bibliothèque](/fr/bibliotheque/astrologie/lilith/) la détaille, et dit pourquoi je la lis avec le Diable, dont les chaînes, trop lâches pour vraiment retenir, pourraient s’ôter d’un geste.
+Lilith, la Lune noire de l’astrologie moderne, n’est pas une planète mais un point calculé sur l’orbite de la Lune : l’endroit où la Lune est le plus loin de la Terre. Dans un thème, elle montre ce qu’on a appris à cacher pour être accepté. [La page de Lilith](/fr/bibliotheque/astrologie/lilith/) la détaille, et dit pourquoi je la lis avec le Diable, dont les chaînes, trop lâches pour vraiment retenir, pourraient s’ôter d’un geste.
 
 Prenons quelqu’un dont la Lilith se trouve en maison VII, celle des partenaires. Un astrologue y lirait une part de soi que la personne a appris à laisser hors de ses relations : une colère, par exemple, ou le fait de vouloir plus que ce qu’elle demande. Des trois, c’est la position que les gens reconnaissent et ne disent jamais à voix haute.
 
@@ -45,7 +45,7 @@ Prenons quelqu’un dont la Lilith se trouve en maison VII, celle des partenaire
 
 ## Chiron : la blessure autour de laquelle on tourne {#chiron}
 
-Chiron est un petit corps entre Saturne et Uranus, nommé d’après le centaure de la mythologie grecque qui soignait chez les autres une blessure qu’il ne pouvait soigner en lui-même. Dans un thème, il montre la blessure à laquelle on revient sans cesse, et ce qu’elle vous rend capable d’apporter aux autres. Tout le reste est sur [la page de Chiron dans la Bibliothèque](/fr/bibliotheque/astrologie/chiron/), notamment pourquoi je le lis avec l’Ermite, qui fait une lanterne de sa propre nuit.
+Chiron est un petit corps entre Saturne et Uranus, nommé d’après le centaure de la mythologie grecque qui soignait chez les autres une blessure qu’il ne pouvait soigner en lui-même. Dans un thème, il montre la blessure à laquelle on revient sans cesse, et ce qu’elle vous rend capable d’apporter aux autres. Tout le reste est sur [la page de Chiron](/fr/bibliotheque/astrologie/chiron/), notamment pourquoi je le lis avec l’Ermite, qui fait une lanterne de sa propre nuit.
 
 Prenons quelqu’un avec Chiron en maison III, celle de la parole et de la fratrie. Un astrologue y lirait une blessure autour du fait d’être entendu — et, souvent, une personne qui devient l’amie qu’on appelle quand on a besoin de parler. La blessure et le savoir-faire sont au même endroit.
 
@@ -63,7 +63,7 @@ Cinq étapes et une page imprimée.
 
 1. Imprimez votre thème (date, heure et lieu de naissance).
 2. Trouvez Saturne, Lilith et Chiron : le signe, et la maison si vous connaissez votre heure.
-3. Lisez une description claire de chacun ; les pages de la Bibliothèque sont un début.
+3. Lisez une description claire de chacun ; les trois pages citées plus haut sont un début.
 4. Coche ou croix, aussi sévère avec les coches qu’avec un inconnu.
 5. Faites la même chose pour votre Soleil, et comparez.
 

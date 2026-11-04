@@ -69,6 +69,6 @@ Mercury says how you think and how you speak: the speed of the mind, the taste f
 
 ## What the test showed {#test}
 
-[A third accurate](/library/astrology/#the-test). I use it for one precise thing: knowing whether a person reads a card with words or with eyes. A Mercury in Air comments; a Mercury in Earth checks. Useful in a workshop, not in a reading.
+[A third accurate](/library/astrology/#the-test). I use it for one precise thing: knowing whether a person reads a card with words or with eyes. A Mercury in Air comments; a Mercury in Earth checks. Useful in a lesson, not in a reading.
 
 {{% six %}}

@@ -15,7 +15,7 @@ Une carte du Rider-Waite-Smith est exactement la même à Paris et à Londres. C
 
 ## Deux langues, deux jeux de référence {#deux-jeux}
 
-En France, le jeu traditionnel est le tarot de Marseille, un modèle imprimé par les cartiers français pendant des siècles ([son histoire est dans la Bibliothèque](/fr/bibliotheque/histoire-du-tarot/histoire-du-tarot-de-marseille/)). Dans le tarot anglophone, la plupart des gens commencent avec le Rider-Waite-Smith. Quand une vidéo en anglais parle de *the Magician*, elle parle donc du Rider-Waite-Smith ; et si vous avez appris sur le Marseille, ce Magicien-là, c’est votre Bateleur.
+En France, le jeu traditionnel est le tarot de Marseille, un modèle imprimé par les cartiers français pendant des siècles ([son histoire a sa propre page](/fr/bibliotheque/histoire-du-tarot/histoire-du-tarot-de-marseille/)). Dans le tarot anglophone, la plupart des gens commencent avec le Rider-Waite-Smith. Quand une vidéo en anglais parle de *the Magician*, elle parle donc du Rider-Waite-Smith ; et si vous avez appris sur le Marseille, ce Magicien-là, c’est votre Bateleur.
 
 Petit décalage culturel au passage : chez nous, le tarot est aussi un jeu de cartes — vingt et un atouts plus l’Excuse — qu’on sort en famille ou entre amis. Un anglophone qui entend « tarot » pense rarement à une partie de cartes.
 
@@ -78,4 +78,4 @@ Quand vous lisez pour quelqu’un dans sa deuxième langue, décrivez donc l’i
 
 ## Essayez avec une carte {#essayer}
 
-Tirez une carte. Nommez-la en français, puis en anglais, puis décrivez-la sans prononcer son nom. Regardez laquelle des trois phrases vous en dit le plus ; c’est souvent la troisième. Chacune des [78 cartes de la Bibliothèque](/fr/bibliotheque/cartes-tarot/) a sa page jumelle en anglais : de quoi vérifier les noms et comparer ce que chaque langue ajoute.
+Tirez une carte. Nommez-la en français, puis en anglais, puis décrivez-la sans prononcer son nom. Regardez laquelle des trois phrases vous en dit le plus ; c’est souvent la troisième. Chacune des [78 cartes du Jeu](/fr/bibliotheque/cartes-tarot/) a sa page jumelle en anglais : de quoi vérifier les noms et comparer ce que chaque langue ajoute.

@@ -48,7 +48,7 @@ Le zodiaque est la bande de ciel que le Soleil semble parcourir en un an, décou
 
 Chaque signe a un élément (Feu, Terre, Air ou Eau) et un mode : les signes cardinaux lancent, les fixes tiennent, les mutables s’adaptent. Les [trois modes astrologiques](/fr/bibliotheque/modes-astrologiques/) font partie des clés de lecture que j’enseigne. Dans mes notes, chaque signe a aussi un verbe : Bélier « je suis », Taureau « j’ai », Gémeaux « je pense », Cancer « je ressens », Lion « je veux », Vierge « j’analyse », Balance « j’équilibre », Scorpion « je désire », Sagittaire « je vois, j’essaie », Capricorne « j’utilise », Verseau « je sais », Poissons « je crois ».
 
-Mercure en Gémeaux pense donc vite et à voix haute ; Mercure en Vierge analyse avant de parler. Quand on dit « mon signe », on parle de son signe solaire : une position parmi beaucoup d’autres. La Bibliothèque réunit [les douze signes dans un seul tableau](/fr/bibliotheque/astrologie/).
+Mercure en Gémeaux pense donc vite et à voix haute ; Mercure en Vierge analyse avant de parler. Quand on dit « mon signe », on parle de son signe solaire : une position parmi beaucoup d’autres. La page d’astrologie réunit [les douze signes dans un seul tableau](/fr/bibliotheque/astrologie/).
 
 ## Les maisons : le où {#maisons}
 

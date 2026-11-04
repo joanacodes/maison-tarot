@@ -4,19 +4,19 @@
 {{- $key := .Params.countryKey | default (path.Base .File.Dir) -}}
 {{- $c := index hugo.Data.countries $key -}}
 {{- $cur := .Params.currency | default $c.currency -}}
-{{- $workshops := .Site.GetPage (cond $fr "/ateliers" "/workshops") -}}
+{{- $learn := .Site.GetPage (cond $fr "/apprendre-le-tarot" "/learn-tarot") -}}
 {{- $events := .Site.GetPage (cond $fr "/evenements" "/events") -}}
 <article class="wrap page-top">
   {{ partial "breadcrumb.html" . }}
   <div class="grid" style="align-items:end">
     <div class="s7"><p class="eyebrow">{{ $p.city }}{{ with $p.region }} · {{ . }}{{ end }} · {{ $cur }}</p><h1 class="mt-0">{{ $p.h1 | default .Title | safeHTML }}</h1></div>
-    <div class="s5"><p class="lede" style="font-size:var(--t-0)">{{ $p.intro }}</p><p class="mono muted">{{ i18n "priceIn" }} {{ $cur }} · {{ i18n "slotsIn" }} {{ $p.timezoneLabel }}.</p></div>
+    <div class="s5"><p class="lede" style="font-size:var(--t-0)">{{ $p.intro }}</p><p class="mono muted">{{ i18n "priceIn" }} {{ $cur }}.</p></div>
   </div>
 </article>
 <div class="wrap trio" style="margin-top:2rem">
-  <a href="{{ $workshops.RelPermalink }}">{{ i18n "seeWorkshops" }}</a>
-  <a href="{{ (.Site.GetPage "/sessions").RelPermalink }}">{{ i18n "seeSessions" }}</a>
+  <a href="{{ $learn.RelPermalink }}">{{ i18n "seeCourse" }}</a>
   <a href="{{ $events.RelPermalink }}">{{ i18n "seeEvents" }}</a>
+  <a href="{{ (.Site.GetPage "/contact").RelPermalink }}">{{ i18n "seeLesson" }}</a>
 </div>
 <section class="wrap band"><div class="grid" style="align-items:start">
   <div class="s7">

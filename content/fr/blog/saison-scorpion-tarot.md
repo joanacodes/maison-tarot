@@ -25,7 +25,7 @@ Le Scorpion est un signe d’une grande intensité, et tout son pouvoir est dans
 
 Son archétype, dans mes notes, c’est la personne qui ne dit rien en soirée et attire tous les regards sans le chercher. Imaginez-la dans le fauteuil au bord du salon, qui observe et ne prononce qu’une phrase de la soirée — celle dont tout le monde se souvient.
 
-Signe fixe, le Scorpion tient bon, et ce à quoi il tient, c’est l’attachement affectif. Son Eau est de l’espèce lente. Dans mes notes sur les éléments, le feu ravage tout en un instant, mais l’eau laissée à elle-même s’infiltre et abîme plus profond, plus longtemps, comme l’humidité qui ronge les fondations d’une maison. **La saison du Scorpion demande ce que vous laissez s’infiltrer, et ce que vous retenez au-delà de son temps.** La [page Scorpion de la Bibliothèque](/fr/bibliotheque/astrologie/scorpion/) dit le reste.
+Signe fixe, le Scorpion tient bon, et ce à quoi il tient, c’est l’attachement affectif. Son Eau est de l’espèce lente. Dans mes notes sur les éléments, le feu ravage tout en un instant, mais l’eau laissée à elle-même s’infiltre et abîme plus profond, plus longtemps, comme l’humidité qui ronge les fondations d’une maison. **La saison du Scorpion demande ce que vous laissez s’infiltrer, et ce que vous retenez au-delà de son temps.** La [page du Scorpion](/fr/bibliotheque/astrologie/scorpion/) dit le reste.
 
 ## Sa carte : la Mort, et trois Coupes {#la-mort-et-les-coupes}
 

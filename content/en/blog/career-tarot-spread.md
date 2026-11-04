@@ -67,4 +67,4 @@ This row is all minor cards. When one of the big majors lands in one of the five
 
 Write the decision down next to the spread, with the date. In three months, reread both: the cards, and what you did. That’s how you learn what your readings are worth — not by whether the cards “were right”, but by whether they helped you see.
 
-If you chose to go, [a five-card spread for your first month](/blog/new-job-tarot-spread/) picks up where this one stops. And if you’d like a second pair of eyes on a career spread of your own, a [one-to-one session](/sessions/) takes an hour.
+If you chose to go, [a five-card spread for your first month](/blog/new-job-tarot-spread/) picks up where this one stops. And if you’d like a second pair of eyes while you learn to read a career spread of your own, [ask me for an hour’s lesson, one to one, by video](/contact/).

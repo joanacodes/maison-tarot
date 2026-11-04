@@ -31,4 +31,4 @@ Et parce qu’une partie de ce qu’on apporte aux cartes n’est pas pour les c
 
 ## Me contacter
 
-Pour une session ou un atelier, passez par la [réservation](/fr/sessions/). Pour tout le reste, la page [contact](/fr/contact/), ou écrivez à {{< lang-email >}}.
+Les cours particuliers en visio se demandent par la page [contact](/fr/contact/), comme tout le reste ; vous pouvez aussi écrire à {{< lang-email >}}.

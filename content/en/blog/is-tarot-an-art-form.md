@@ -73,4 +73,4 @@ When I tell someone something specific, I’m making a claim that can be checked
 
 ## Try it as an art {#try-it}
 
-The best way to find out what kind of reader you are is to put a card in front of you and someone across the table, and see what comes. That’s how every [workshop](/workshops/) at Maison Tarot begins: a card in the first ten minutes, the explanation after.
+The best way to find out what kind of reader you are is to put a card in front of you and someone across the table, and see what comes. That’s how a [one-to-one lesson with me](/contact/) begins, by video and on request: a card in the first ten minutes, the explanation after.

@@ -40,7 +40,7 @@ The Fool walks under a yellow sky with a white dog: joy and innocence, before yo
 
 ## Why start here {#why}
 
-Because it's the only lens that needs *no* knowledge at all. The [number](/library/numerology/) assumes you know the cycle; the [element](/library/four-elements/) assumes you recognise the house. Colour, you could see at three years old. That's why the first [workshop](/workshops/) at Maison Tarot is the colours one, and why [the path](/learn-tarot/) starts here.
+Because it's the only lens that needs *no* knowledge at all. The [number](/library/numerology/) assumes you know the cycle; the [element](/library/four-elements/) assumes you recognise the house. Colour, you could see at three years old. That's why it's the first lens I teach, and why [the path](/learn-tarot/) starts here.
 
 ## What this lens doesn't do {#limits}
 

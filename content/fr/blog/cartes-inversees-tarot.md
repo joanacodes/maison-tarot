@@ -44,7 +44,7 @@ Freinée, l’énergie est là mais bloquée, retardée, tournée vers l’inté
 | Deux de Coupes | deux personnes qui se rencontrent, un lien scellé | la conversation repoussée | deux coupes versées dans une seule, jusqu’à perdre la sienne |
 | Le Chariot | avancer, les rênes en main | à l’arrêt, les deux sphinx qui tirent chacun de leur côté | forcer, foncer tête baissée |
 
-Lequel des deux ? La personne en face de vous le sait en général en une seconde. Si vous lisez pour vous, regardez les voisines : une carte inversée entourée de cartes lourdes et immobiles penche vers le blocage ; entourée de Bâtons, elle penche vers l’excès. La [page de l’Impératrice](/fr/bibliotheque/cartes-tarot/l-imperatrice/) montre jusqu’où une seule carte peut aller dans les deux sens, et chaque page de carte de la Bibliothèque consacre quelques lignes à son versant inversé.
+Lequel des deux ? La personne en face de vous le sait en général en une seconde. Si vous lisez pour vous, regardez les voisines : une carte inversée entourée de cartes lourdes et immobiles penche vers le blocage ; entourée de Bâtons, elle penche vers l’excès. La [page de l’Impératrice](/fr/bibliotheque/cartes-tarot/l-imperatrice/) montre jusqu’où une seule carte peut aller dans les deux sens, et chaque page de carte du Jeu consacre quelques lignes à son versant inversé.
 
 ## Pourquoi je n’apprends pas les sens inversés par cœur {#pas-par-coeur}
 

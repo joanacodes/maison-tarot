@@ -40,7 +40,7 @@ Selon l’édition, le petit livret fourni est en anglais ou en plusieurs langue
 
 **Toute édition qui garde les dessins de Smith se lit de la même façon ; choisissez celle que vous voyez bien et que vous aimez mélanger.**
 
-Un point d’attention avec les éditions recolorées : la couleur est l’une des clés de lecture que j’enseigne, et une nouvelle coloration peut adoucir ou aviver les tons mêmes que vous lisez. Une fois votre jeu en main, posez [la grille des couleurs](/fr/bibliotheque/couleurs-tarot/) à côté de quelques cartes et regardez ce que fait votre édition. La femme derrière chacun de ces jeux, [Pamela Colman Smith](/fr/bibliotheque/figures-du-tarot/pamela-colman-smith/), se découvre dans la Bibliothèque.
+Un point d’attention avec les éditions recolorées : la couleur est l’une des clés de lecture que j’enseigne, et une nouvelle coloration peut adoucir ou aviver les tons mêmes que vous lisez. Une fois votre jeu en main, posez [la grille des couleurs](/fr/bibliotheque/couleurs-tarot/) à côté de quelques cartes et regardez ce que fait votre édition. La femme derrière chacun de ces jeux, [Pamela Colman Smith](/fr/bibliotheque/figures-du-tarot/pamela-colman-smith/), a sa propre page.
 
 ## Un tarot de Marseille, pour plus tard {#marseille}
 

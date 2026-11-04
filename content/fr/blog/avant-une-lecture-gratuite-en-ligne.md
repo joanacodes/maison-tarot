@@ -19,7 +19,7 @@ Vous vous inscrivez. Le soir, quelques personnes sont tirées au sort — six, e
 
 Puis vous me dites si ça a pris. Si oui, tant mieux. Sinon, je dis « celle-là est ratée », ça va dans le carnet, et on passe à la personne suivante. Les autres regardent, posent des questions, apprennent — c’est le but de le faire en public. C’est une lecture, mais c’est aussi une leçon.
 
-Personne ne se voit rien vendre. Il n’y a pas de « réservez une lecture privée pour aller plus loin », parce que la Maison ne vend pas de lectures du tout — elle vend des [leçons](/fr/ateliers/), et vous en entendrez parler exactement une fois, à la fin, par la personne qui a passé la soirée à dire à des inconnus où elle s’est trompée.
+Personne ne se voit rien vendre. Il n’y a pas de « réservez une lecture privée pour aller plus loin », parce que la Maison ne vend pas de lectures du tout — elle vend des [leçons particulières, en visio et sur demande](/fr/contact/), et vous en entendrez parler exactement une fois, à la fin, par la personne qui a passé la soirée à dire à des inconnus où elle s’est trompée.
 
 ## Ce qui est refusé, même gratuitement {#refuse}
 

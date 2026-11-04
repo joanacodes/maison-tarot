@@ -59,7 +59,7 @@ The Eights work the same way. Eight is four raised a level: control, mastery, a 
 
 The Tens close the cycle. Ten is the corridor between two rooms: a transition, freedom, sometimes short-lived. Keep the creative energy without overloading (Wands); happiness and family (Cups); rock bottom with the dawn behind (Swords); complete wealth at home, still standing after you step out of the cocoon (Pentacles). My note on 10 says it best: people looking on may think you’ve been flattened, when the butterfly has long since left its chrysalis and flown.
 
-Every other row reads the same way, and the Library gives each number a page showing its five cards, the major included.
+Every other row reads the same way, and each number has a page of its own showing its five cards, the major included.
 
 ## Reading down a column: one suit, one story {#down}
 
@@ -100,4 +100,4 @@ Start with the four Aces: one seed per element, and the easiest way to feel the 
 
 Each day, before you look anything up, describe the picture, then your impression of it, then whatever else comes to you. Then check its page.
 
-If you’d rather learn it with other people, the [workshops](/workshops/) work the same way: three hours, twelve people, one lens.
+If you’d rather learn it in company, the [free online events](/events/) are the place to watch suits and numbers at work in real readings.

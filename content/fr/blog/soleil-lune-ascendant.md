@@ -37,7 +37,7 @@ La Lune, c’est celle sur laquelle j’insiste. Elle dit ce que vous ressentez 
 
 Deux personnes peuvent avoir le même signe solaire et avoir besoin de chambres très différentes. Une Lune en Cancer veut du monde autour d’elle, un repas sur la table, une porte ouverte à la famille. Une Lune en Verseau veut de l’espace, des idées, et une porte qui se ferme quand il le faut.
 
-**Si vous n’apprenez qu’une position après votre Soleil, que ce soit votre Lune.** C’est souvent la part de soi qu’on connaît le moins, ou celle qu’on reconnaît tout de suite. La [page de la Lune dans la Bibliothèque](/fr/bibliotheque/astrologie/lune/) va plus loin.
+**Si vous n’apprenez qu’une position après votre Soleil, que ce soit votre Lune.** C’est souvent la part de soi qu’on connaît le moins, ou celle qu’on reconnaît tout de suite. La [page de la Lune](/fr/bibliotheque/astrologie/lune/) va plus loin.
 
 ## L’ascendant : l’extérieur de la maison {#ascendant}
 

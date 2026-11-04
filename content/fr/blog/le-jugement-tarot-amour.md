@@ -63,4 +63,4 @@ Et à côté du Deux de Coupes, le second regard ramène deux personnes à la m�
 
 Prenez une feuille et tracez deux colonnes, comme dans mon carnet de tirages : ce qui a été dit, et ce qui s’est passé. Remplissez-la pour la relation que vous êtes en train de revoir, avec des faits seulement. Puis laissez reposer une journée avant d’agir.
 
-Si vous voulez de l’aide pour lire ce qui sort de vos propres cartes, c’est à cela que sert une [session individuelle](/fr/sessions/) — une heure pendant laquelle vous apprenez à lire, et non une heure pendant laquelle je lis pour vous.
+Si vous voulez de l’aide pour lire ce qui sort de vos propres cartes, c’est à cela que sert un [cours particulier en visio](/fr/contact/), que je donne sur demande — une heure pendant laquelle vous apprenez à lire, et non une heure pendant laquelle je lis pour vous.

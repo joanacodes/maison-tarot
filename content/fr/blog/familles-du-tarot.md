@@ -34,7 +34,7 @@ Ce sont les As qui montrent les quatre objets le plus nettement : une main sort 
 
 ## Reconnaître chaque famille, et une carte pour commencer {#les-quatre-familles}
 
-Les pages des éléments, dans la Bibliothèque, font le portrait complet de chacun : mots-clés, revers, archétype, une lecture en exemple. Ici, je m’en tiens aux familles elles-mêmes : ce qu’il faut regarder sur la carte, et la carte par laquelle je commencerais.
+Les pages des éléments font le portrait complet de chacun : mots-clés, revers, archétype, une lecture en exemple. Ici, je m’en tiens aux familles elles-mêmes : ce qu’il faut regarder sur la carte, et la carte par laquelle je commencerais.
 
 ### Bâtons : le Feu {#batons}
 
@@ -76,4 +76,4 @@ Pour suivre un même nombre dans les quatre familles — les quatre Cinq, les qu
 
 Sortez les quatre As de votre jeu et alignez-les. Pour chacun, dites à voix haute ce que tient la main et ce que vous en feriez aujourd’hui : allumer quelque chose, verser quelque chose, trancher quelque chose, garder quelque chose. Puis mélangez le jeu et triez-le d’après l’objet seulement, sans rien lire : quatre tas pour les familles, et un cinquième pour les arcanes majeurs, qui n’appartiennent à aucune. Voilà les quatre familles apprises en une soirée, et vous les reconnaîtrez dans toutes les autres cartes.
 
-Quand vous voudrez approfondir chaque élément, les [quatre éléments](/fr/bibliotheque/quatre-elements/) sont détaillés dans la Bibliothèque, une page pour chacun.
+Quand vous voudrez approfondir chaque élément, les [quatre éléments](/fr/bibliotheque/quatre-elements/) sont détaillés à raison d’une page pour chacun.

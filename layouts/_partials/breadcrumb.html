@@ -1,1 +1,4 @@
-<p class="crumbs">{{ range .Ancestors.Reverse }}<a href="{{ .RelPermalink }}">{{ cond .IsHome site.Params.brand (.Params.navTitle | default .Title) }}</a><span>›</span>{{ end }}{{ .Params.navTitle | default .Title }}</p>
+{{- $trail := partial "trail.html" . -}}
+{{- if gt (len $trail) 1 -}}
+<p class="crumbs">{{ range $trail }}<a href="{{ .page.RelPermalink }}">{{ .name }}</a><span>›</span>{{ end }}{{ .Params.navTitle | default .Title }}</p>
+{{- end -}}

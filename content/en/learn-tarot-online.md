@@ -1,10 +1,10 @@
 ---
-title: "Learn tarot online, wherever you are: live lessons in your time zone"
-description: "Maison Tarot teaches tarot live by video: one-to-one sessions and small workshops, at your local time, priced in pounds. How it works from anywhere, and what's free."
+title: "Learn tarot online, wherever you are: free to start, one to one by video"
+description: "Learn tarot online with Maison Tarot, in any time zone: a free course, the 78 cards and their lenses, free live events, and one-to-one video lessons on request."
 translationKey: learn-online
 eyebrow: "online, from anywhere"
 h1: "Learn tarot <em>online</em>, wherever you are."
-lede: "Everything I teach happens live, by video, at an hour that suits you. In person, it's Paris and London; everywhere else, the table is a screen."
+lede: "The course is free and keeps no hours. The events are free, live and online. Lessons with me are one to one, by video, and on request. Wherever you are, the table is a screen."
 navTitle: "Online lessons"
 aliases:
   - "/usa/"
@@ -62,22 +62,24 @@ aliases:
 ---
 ## How it works from where you are {#how}
 
-[Sessions](/sessions/) are one-to-one and last an hour. [Workshops](/workshops/) last three hours, for twelve people at most. Both run live, by video, and when you book, every slot shows in your own time zone.
+The [free course](/learn-tarot/) runs on your clock: you follow it at your own pace, one lens at a time, and [the method](/method/) behind it is published in full. [The Deck](/library/tarot-cards/) never closes either: one page per card, all 78, each laid out lens by lens.
 
-I teach from Paris. A workshop at 7 pm in Paris starts at 6 pm in London and, for most of the year, at 1 pm in New York and 10 am in Los Angeles.
+I teach from Paris, so my free readings nights and webinars keep Paris time. An event at 8 pm in Paris starts at 7 pm in London and, for most of the year, at 2 pm in New York and 11 am in Los Angeles.
+
+When you'd like me on the other side of the screen, [write to me for a lesson](/contact/). It's one to one, by video, arranged on request at an hour that works where you are.
 
 ## What it costs {#price}
 
-A one-hour session is £60. A workshop is £45 per person, or £39.99 each when you come seven or more, which makes it a good evening with friends. Prices are in pounds on this site and in euros on the French one.
+The course, The Deck and the events cost nothing. The one thing you pay for is a one-to-one lesson by video: £60 for the hour, tax included. Prices are in pounds on this site and in euros on the French one.
 
 ## Readings are free, and online {#readings}
 
 Readings aren't for sale. They happen at [free online events](/events/): a few people drawn at random, each read in front of the others, with nothing said to me beforehand.
 
-## In person: Paris and London {#in-person}
+## Paris and London {#in-person}
 
-When we meet around a real table, it's in [Paris](/tarot-paris/), where I live, or in [London](/tarot-london/), where I used to. Anywhere else, the screen is the table, and it works: most of the three hundred readings I counted happened online.
+[Paris](/tarot-paris/), where I live, and [London](/tarot-london/), where I used to, each have their own page. There too, the screen is the table, and it works: most of the three hundred readings I counted happened online.
 
-## Before you book {#before}
+## Before you start {#before}
 
 Keep your own Rider-Waite-Smith deck at hand; [which edition to get](/blog/best-tarot-deck-for-beginners/) matters less than people think. Everything here is for adults, and some subjects stay off the table wherever you are: [what I don't read on](/disclaimers/#refusals).

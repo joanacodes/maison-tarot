@@ -1,10 +1,10 @@
 ---
-title: "Apprendre le tarot en ligne, où que vous soyez : des cours en direct, à votre heure"
-description: "Maison Tarot enseigne le tarot en direct, en visio : sessions en tête-à-tête et petits ateliers, à votre heure, en euros. Comment ça marche depuis la Belgique, la Suisse, le Québec ou ailleurs."
+title: "Apprendre le tarot en ligne, où que vous soyez : un parcours gratuit et des cours à votre heure"
+description: "Apprendre le tarot en ligne avec Maison Tarot : un parcours gratuit, des soirées gratuites en direct et des cours particuliers en visio, sur demande. Comment ça marche depuis la Belgique, la Suisse, le Québec ou ailleurs."
 translationKey: learn-online
 eyebrow: "en ligne, d’où vous voulez"
 h1: "Apprendre le tarot <em>en ligne</em>, où que vous soyez."
-lede: "Tout ce que j’enseigne se passe en direct, en visio, à une heure qui vous va. En personne, c’est à Paris ; ailleurs, la table est un écran."
+lede: "Tout ce que j’enseigne se passe en ligne : le parcours à votre rythme, les événements en direct, et un cours particulier en visio à une heure qui vous va. À Paris comme à Montréal, la table est un écran."
 navTitle: "Cours en ligne"
 aliases:
   - "/france/tarot-bordeaux/"
@@ -38,22 +38,24 @@ aliases:
 ---
 ## Comment ça marche, d’où que vous soyez {#comment}
 
-Les [sessions](/fr/sessions/) se font en tête-à-tête et durent une heure. Les [ateliers](/fr/ateliers/) durent trois heures, à douze personnes au plus. Les deux ont lieu en direct, en visio, et à la réservation chaque créneau s’affiche dans votre fuseau horaire.
+Tout commence par [le parcours](/fr/apprendre-le-tarot/), gratuit : les cinq clés de lecture l’une après l’autre, à votre rythme. Il n’a pas d’horaire, donc pas de fuseau. [Le Jeu](/fr/bibliotheque/cartes-tarot/) prend le relais : les 78 cartes lues par leurs clés, avec les symboles, l’Arbre de Vie, l’histoire et les figures du tarot.
 
-J’enseigne depuis Paris. Bruxelles, Genève, Luxembourg et Monaco sont à la même heure ; à Montréal, un atelier de 19 h à Paris commence à 13 h.
+Si vous voulez qu’on regarde ensemble votre façon de lire, je donne des cours particuliers d’une heure en visio, sur demande. [Écrivez-moi](/fr/contact/), et on cherche une heure qui tombe bien des deux côtés de l’écran.
+
+J’enseigne depuis Paris. Bruxelles, Genève, Luxembourg et Monaco sont à la même heure ; à Montréal, une soirée de lectures prévue à 20 h à Paris commence à 14 h.
 
 ## Ce que ça coûte {#prix}
 
-Une session d’une heure coûte 60 €. Un atelier coûte 46 € par personne, ou 39,99 € chacun à partir de sept, de quoi en faire une soirée entre amis. Les prix sont en euros sur le site français et en livres sur le site anglais.
+Le parcours, le Jeu et les événements ne coûtent rien. Ce qui se paie, c’est le cours particulier : une heure en visio, 60 € TTC. Le prix est en euros sur le site français et en livres sur le site anglais.
 
 ## Les lectures sont gratuites, et en ligne {#lectures}
 
-Les lectures ne sont pas à vendre. Elles ont lieu pendant les [événements gratuits en ligne](/fr/evenements/) : quelques personnes tirées au sort, lues chacune devant les autres, sans rien me dire avant.
+Les lectures ne sont pas à vendre. Elles ont lieu pendant les [événements gratuits en ligne](/fr/evenements/) : quelques personnes tirées au sort, lues chacune devant les autres, sans rien me dire avant. Il y a aussi des webinaires, une heure en direct avec vos questions à la fin. Tous les horaires sont annoncés à l’heure de Paris.
 
-## En personne : Paris {#en-personne}
+## Et en personne ? {#en-personne}
 
-Quand on se retrouve autour d’une vraie table, c’est à [Paris](/fr/tarot-paris/), où je vis. Ailleurs, l’écran fait la table, et ça marche : la plupart des trois cents tirages que j’ai comptés ont eu lieu en ligne.
+Je vis à [Paris](/fr/tarot-paris/), mais les cours se font en ligne, pour les Parisiens comme pour les autres, et les événements presque tous. L’écran fait la table, et ça marche : la plupart des trois cents tirages que j’ai comptés ont eu lieu en ligne.
 
-## Avant de réserver {#avant}
+## Avant de commencer {#avant}
 
 Il vous faut un Rider-Waite-Smith ; [quelle édition choisir](/fr/blog/quel-jeu-de-tarot-choisir/) compte moins qu’on ne le croit. Tout est réservé aux adultes, et certains sujets restent hors de la table, où que vous soyez : [ce sur quoi je ne lis pas](/fr/avertissements/#refus).

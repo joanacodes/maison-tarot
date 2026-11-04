@@ -1,33 +1,33 @@
 ---
-title: "Les dix premières minutes d’un atelier de tarot : une carte avant toute explication"
-description: "Pourquoi un atelier Maison Tarot commence par une carte entre vos mains, avant toute explication, ce que demandent ces dix minutes, et pourquoi personne ne les rate."
+title: "Les premières minutes d’un cours de tarot : une carte avant toute explication"
+description: "Pourquoi mes cours de tarot commencent par une carte entre vos mains, avant toute explication, ce que demandent ces premières minutes, et pourquoi personne ne les rate."
 translationKey: "post-first-ten-minutes-tarot-workshop"
 type: blog
 date: 2026-10-24
 categories: ["Apprendre"]
-tags: ["atelier tarot", "apprendre le tarot", "cours de tarot", "tarot débutant", "première carte de tarot", "tarot en groupe"]
+tags: ["cours de tarot", "apprendre le tarot", "cours de tarot en visio", "tarot débutant", "première carte de tarot", "lire une carte inconnue"]
 image: "covers/first-ten-minutes-tarot-workshop.jpg"
 imageAlt: "Des personnes assises le long d’une grande table en bois, chacune avec une carte de tarot retournée devant elle"
 imagePrompt: "People seen from above seated along a long wooden table, each with a single tarot card face up in front of them and their hands resting on the wood. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Dans un atelier Maison Tarot, les dix premières minutes servent à tirer une carte et à la lire, avant la moindre explication. Pas de significations à apprendre, pas de théorie d’abord : vous regardez la carte et vous dites ce que montre le dessin, ce qui vous frappe, puis ce qui vous vient. Je procède ainsi parce que ce qu’on ressent à ce moment-là, je peux le décrire mais pas vous le transmettre, et parce qu’une explication donnée d’abord devient une leçon qu’on récite. La clé de lecture du jour — couleurs, nombres, ou éléments et énergies — vient ensuite, et elle se pose sur quelque chose que vous avez déjà remarqué vous-même."
+summary: "Dans un cours avec moi, les premières minutes servent à tirer une carte et à la lire, avant la moindre explication. Pas de significations à apprendre, pas de théorie d’abord : vous regardez la carte et vous dites ce que montre le dessin, ce qui vous frappe, puis ce qui vous vient. Je procède ainsi parce que ce qu’on ressent à ce moment-là, je peux le décrire mais pas vous le transmettre, et parce qu’une explication donnée d’abord devient une leçon qu’on récite. Les clés de lecture viennent ensuite, qu’il s’agisse des couleurs, des nombres, des éléments ou des énergies, et elles se posent sur quelque chose que vous avez déjà remarqué vous-même."
 ---
-Un atelier Maison Tarot ne commence pas par un exposé, mais par une carte entre vos mains. Dans les dix premières minutes, vous en tirez une, vous la regardez, et vous en dites quelque chose — avant que j’aie expliqué quoi que ce soit. L’explication vient après, et elle n’en porte que mieux.
+Un cours de tarot avec moi ne commence pas par un exposé, mais par une carte entre vos mains. Dans les premières minutes, vous en tirez une, vous la regardez, et vous en dites quelque chose — avant que j’aie expliqué quoi que ce soit. L’explication vient après, et elle n’en porte que mieux.
 
 ## Pourquoi la carte passe avant l’explication {#pourquoi-dabord}
 
-Parce qu’une explication donnée en premier devient une récitation. Si j’ouvre la séance par « le jaune, c’est la joie », vous passerez la carte suivante à chercher du jaune pour dire « joie ». C’est de la récitation, pas de la lecture.
+Parce qu’une explication donnée en premier devient une récitation. Si j’ouvre le cours par « le jaune, c’est la joie », vous passerez la carte suivante à chercher du jaune pour dire « joie ». C’est de la récitation, pas de la lecture.
 
 Une carte posée seule, sans rien autour, vous laisse face à la seule chose qui compte : l’image, et ce qui monte quand vous la regardez. Le savoir-faire est là. Tout ce que j’enseigne ensuite sert à le soutenir, jamais à le remplacer.
 
 Il y a une deuxième raison, et c’est la raison même pour laquelle j’enseigne. Quand j’ai commencé à faire essayer mes amis et ma famille, il y avait toujours un moment où l’un d’eux disait quelque chose de juste et restait saisi par ce qui venait de sortir de sa propre bouche. Ce moment, je peux le décrire ; je ne peux pas vous le transmettre.
 
-## Ce que ces dix minutes vous demandent {#ce-que-vous-faites}
+## Ce que ces premières minutes vous demandent {#ce-que-vous-faites}
 
 Très peu, et c’est voulu. Vous tirez une carte. Vous la regardez. Vous dites à voix haute ce que vous remarquez : une couleur qui saute aux yeux, une posture, un mot, une sensation, une image sans aucun rapport avec le dessin.
 
 L’exercice vient de mes propres notes, en trois temps : décrire ce qu’il y a sur la carte, puis ce que vous y voyez, puis ce que vous recevez. Le premier temps, tout le monde sait le faire. Le troisième, c’est celui que personne ne pense réussir, et que la plupart réussissent.
 
-Inutile de connaître le nom de la carte. Inutile d’avoir lu quoi que ce soit. Si vous connaissez déjà une signification par cœur, mettez-la de côté dix minutes : elle vous attendra.
+Inutile de connaître le nom de la carte. Inutile d’avoir lu quoi que ce soit. Si vous connaissez déjà une signification par cœur, mettez-la de côté le temps de l’exercice : elle vous attendra.
 
 ## « Mais je n’y connais encore rien » {#je-ny-connais-rien}
 
@@ -39,24 +39,24 @@ Quelque chose vient. Vous le dites, avec un peu de surprise, sans trop savoir d�
 
 Rien ne vient. Ça arrive aussi, et c’est le plus souvent la pression : vous voulez bien faire, alors la porte reste fermée. Décrivez plutôt ce qu’il y a sur la carte — les couleurs, le personnage, le décor. Ça compte déjà, et on en parle ensemble. J’ai écrit un article pour [les jours où la carte reste muette](/fr/blog/je-ne-ressens-rien-tarot/).
 
-Personne n’est noté. Vous vous tromperez pendant ces trois heures, et chaque erreur sera examinée en groupe : ce sont elles qui font le plus progresser. Quand quelqu’un d’autre lit, vous vous entraînerez à dire ce qui a résonné pour vous — [faire un retour avec bienveillance](/fr/blog/faire-un-retour-a-un-tarologue/) fait partie du travail.
+Personne n’est noté. Vous vous tromperez pendant l’heure, et nous regarderons chaque erreur ensemble : ce sont elles qui font le plus progresser. Quand je lis à mon tour, vous vous entraînerez à me dire ce qui a résonné pour vous — [faire un retour avec bienveillance](/fr/blog/faire-un-retour-a-un-tarologue/) fait partie du travail.
 
 ## Puis la clé de lecture arrive {#puis-la-cle}
 
-Quand tout le monde a parlé, l’explication commence. Chaque atelier tient une seule clé de lecture pendant trois heures : [les couleurs](/fr/bibliotheque/couleurs-tarot/), les nombres, ou les éléments et les énergies. Trois heures sur une chose plutôt que trente minutes sur dix, qu’on retourne dans tous les sens jusqu’à ce qu’elle devienne un réflexe.
+Quand vous avez parlé, l’explication commence, avec l’une des clés de lecture que j’enseigne : [les couleurs](/fr/bibliotheque/couleurs-tarot/), les nombres, les éléments ou les énergies. Je préfère une clé qu’on retourne dans tous les sens jusqu’à ce qu’elle devienne un réflexe à dix qu’on survole.
 
-C’est là que la carte du début porte ses fruits. Si vous avez remarqué le bleu de votre carte dix minutes plus tôt, l’explication du bleu ne tombe pas dans le vide. Elle se pose sur quelque chose que vous avez déjà vu, dit et ressenti. Vous n’apprenez pas « le bleu, c’est l’émotion » comme une règle de grammaire : vous le reconnaissez.
+C’est là que la carte du début porte ses fruits. Si vous avez remarqué le bleu de votre carte quelques minutes plus tôt, l’explication du bleu ne tombe pas dans le vide. Elle se pose sur quelque chose que vous avez déjà vu, dit et ressenti. Vous n’apprenez pas « le bleu, c’est l’émotion » comme une règle de grammaire : vous le reconnaissez.
 
-L’atelier se termine comme il a commencé, par une carte. À la fin, chacun lit une carte qu’il ne connaît pas, devant les autres, à l’aveugle. Les dix premières minutes et les dernières se répondent. La différence, c’est qu’à la fin vous avez une clé de lecture en main, et vous savez vous en servir.
+Entre le début et la fin de l’heure, la curiosité reste la même. Ce qui change, c’est qu’à la fin vous avez une clé de lecture en main, et vous savez vous en servir.
 
 ## Le format, concrètement {#format}
 
-Un atelier dure trois heures, en ligne ou en personne, à douze personnes au plus — assez peu pour que tout le monde lise. Chacun tient seul : pas de niveaux, pas de certificat, pas d’ordre imposé. On commence en général par les couleurs, parce que c’est la clé de lecture qui se voit le plus vite.
+Un cours dure une heure, en tête-à-tête et en visio, et il a lieu quand vous me le demandez. Pas de niveaux, pas de certificat, pas d’ordre imposé. On commence en général par les couleurs, parce que c’est la clé de lecture qui se voit le plus vite.
 
-Venez avec un Rider-Waite-Smith, ou prévenez en réservant s’il vous en faut un. En revanche, on n’y apprend ni 78 significations par cœur, ni à purifier ses cartes à la sauge, ni à vendre des tirages.
+Venez avec un Rider-Waite-Smith. En revanche, on n’y apprend ni 78 significations par cœur, ni à purifier ses cartes à la sauge, ni à vendre des tirages.
 
-## Essayez les dix minutes ce soir {#essayer-ce-soir}
+## Essayez ces premières minutes ce soir {#essayer-ce-soir}
 
-Si vous voulez goûter à ces dix minutes chez vous, tirez une carte ce soir et suivez à voix haute les trois temps décrits plus haut. [Comment lire le tarot quand on débute](/fr/blog/apprendre-a-lire-le-tarot-debutant/) vous donne la phrase à vous dire avant de commencer. Et si vous préférez regarder avant d’essayer, rejoignez un [événement gratuit](/fr/evenements/) : on y tire les cartes devant du monde.
+Si vous voulez goûter à ces premières minutes chez vous, tirez une carte ce soir et suivez à voix haute les trois temps décrits plus haut. [Comment lire le tarot quand on débute](/fr/blog/apprendre-a-lire-le-tarot-debutant/) vous donne la phrase à vous dire avant de commencer. Et si vous préférez regarder avant d’essayer, rejoignez un [événement gratuit](/fr/evenements/) : on y tire les cartes devant du monde.
 
-Quand vous aurez envie des trois heures complètes, la [page des ateliers](/fr/ateliers/) donne les dates et les formats. Venez avec un jeu et votre curiosité ; c’est en forgeant qu’on devient forgeron.
+Quand vous aurez envie de l’heure entière, passez par [la page contact](/fr/contact/) : je donne ces cours particuliers en visio, sur demande. Pour avancer seul en attendant, [les pages Apprendre le tarot](/fr/apprendre-le-tarot/) reprennent gratuitement les clés une à une. Venez avec un jeu et votre curiosité ; c’est en forgeant qu’on devient forgeron.

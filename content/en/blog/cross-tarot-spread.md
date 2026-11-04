@@ -68,4 +68,4 @@ Its for-and-against shape also makes the cross tempting for a court case or a mo
 
 ## Where to go from here {#next-step}
 
-Try the cross on a friend who tells you nothing first, and note what lands. If you enjoy the shape and want more positions, the [Celtic Cross, explained position by position](/blog/celtic-cross-spread/), is a different spread: ten cards, a column beside the cross, and nothing to add up. And for first spreads in good company, a [workshop](/workshops/) puts twelve of you round a table for three hours.
+Try the cross on a friend who tells you nothing first, and note what lands. If you enjoy the shape and want more positions, the [Celtic Cross, explained position by position](/blog/celtic-cross-spread/), is a different spread: ten cards, a column beside the cross, and nothing to add up. And to watch spreads read in good company, the [free online events](/events/) are where I read out loud, in front of everyone, for people who’ve told me nothing.

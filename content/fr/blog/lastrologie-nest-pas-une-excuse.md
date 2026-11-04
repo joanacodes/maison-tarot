@@ -61,7 +61,7 @@ Imaginons que vous ayez toujours rangé vos longs silences dans le tiroir « Sco
 Les usages que je garde :
 
 - Un vocabulaire pour parler des tendances, les vôtres et celles des autres.
-- Une clé de lecture pour les cartes — c’est ainsi qu’elle vit dans [ma Bibliothèque](/fr/bibliotheque/astrologie/).
+- Une clé de lecture pour les cartes — c’est ainsi qu’elle vit [sur ce site](/fr/bibliotheque/astrologie/).
 - Un point de départ pour se regarder honnêtement.
 
 Les usages que je poserais doucement de côté :

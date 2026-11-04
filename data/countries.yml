@@ -1,6 +1,6 @@
 # Hubs pays : clé = nom du dossier dans content/<lang>/
 france:     { weight: 1, lang: fr, name: France,          hreflang: fr-FR, currency: EUR, tz: [Europe/Paris] }
-quebec:     { weight: 2, lang: fr, name: Québec,          hreflang: fr-CA, currency: CAD, tz: [America/Toronto], note: "Sessions en français, créneaux en heure de l’Est." }
+quebec:     { weight: 2, lang: fr, name: Québec,          hreflang: fr-CA, currency: CAD, tz: [America/Toronto], note: "En français, horaires en heure de l’Est." }
 belgique:   { weight: 3, lang: fr, name: Belgique,        hreflang: fr-BE, currency: EUR, tz: [Europe/Brussels] }
 suisse:     { weight: 4, lang: fr, name: Suisse romande,  hreflang: fr-CH, currency: CHF, tz: [Europe/Zurich] }
 luxembourg: { weight: 5, lang: fr, name: Luxembourg,      hreflang: fr-LU, currency: EUR, tz: [Europe/Luxembourg] }

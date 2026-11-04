@@ -51,13 +51,13 @@ La gratuité a ses propres pièges. Un tirage gratuit est souvent le premier cou
 
 Le gratuit peut aussi épuiser la personne qui lit, à force de tirer les cartes pendant des heures pour des gens qui ne pensent pas à lui demander comment elle va.
 
-Et je vais être honnête sur mes propres événements. Les tirages y sont gratuits, mais ils sont aussi une façon de me rencontrer avant de s’inscrire à un atelier, et je parle des ateliers exactement une fois, à la fin. Un tirage gratuit chez Maison Tarot fait donc bien partie d’une activité commerciale, mais d’une activité qui ne vend pas de tirages.
+Et je vais être honnête sur mes propres événements. Les tirages y sont gratuits, mais ils sont aussi une façon de me rencontrer avant de me demander un cours, et je parle des cours exactement une fois, à la fin. Un tirage gratuit chez Maison Tarot fait donc bien partie d’une activité commerciale, mais d’une activité qui ne vend pas de tirages.
 
 Je peux me le permettre parce que les cours, eux, sont payants. Tout le monde n’a pas cette possibilité, et juger quelqu’un qui ne l’a pas serait injuste.
 
 ## Ma réponse : les cours payants, les tirages gratuits {#ma-reponse}
 
-Je vends des cours : des séances individuelles d’une heure, et des ateliers où douze personnes passent trois heures sur une seule clé de lecture. Les tirages, eux, ont lieu aux événements gratuits, tirés au sort, devant tout le monde.
+Je vends des cours, et sous une seule forme : soixante minutes à deux, par visio, à la demande. Les tirages, eux, ont lieu aux événements gratuits, tirés au sort, devant tout le monde.
 
 Toujours pour une question d’intérêt. Une pratique qui vit des tirages a besoin qu’on revienne pour des tirages. Une pratique qui vit de l’enseignement, elle, réussit quand vous repartez plus capable, et que vous pouvez davantage vous passer de moi. Et à un événement gratuit, dire « celui-là est raté » ne me coûte rien, alors je le dis à chaque fois.
 

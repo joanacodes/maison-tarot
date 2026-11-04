@@ -1,6 +1,6 @@
 ---
-title: "Le tarot à Paris : ateliers et sessions, en personne et en ligne"
-description: "Apprendre à lire le tarot à Paris avec Maison Tarot : sessions en tête-à-tête et petits ateliers, en visio ou autour d’une table quand elle se remplit, en euros, et des lectures gratuites en événement."
+title: "Le tarot à Paris : parcours gratuit, soirées en ligne et cours en visio"
+description: "Apprendre à lire le tarot à Paris avec Maison Tarot : un parcours gratuit, les 78 cartes du Jeu, des soirées gratuites en ligne à l’heure de Paris, et un cours particulier en visio si vous le demandez."
 type: metro
 city: Paris
 region: Île-de-France
@@ -12,22 +12,22 @@ hreflangRegion: fr-FR
 areaServed:
 - Paris, France
 h1: Le tarot à <em>Paris</em>
-intro: "C’est à Paris que je vis et que j’enseigne. Les cours se font en visio, à votre heure, et en personne quand assez de monde veut la même table."
+intro: "C’est à Paris que je vis et que j’enseigne. Presque tout se passe en ligne : le parcours et les soirées de lectures sont gratuits, et un cours particulier en visio se demande quand vous le souhaitez."
 navTitle: Paris
 tags:
 - tarot Paris
-- atelier tarot Paris
+- apprendre le tarot Paris
 - cours de tarot Paris
 aliases:
   - "/france/"
   - "/france/tarot-paris/"
 faq:
-- q: Les ateliers ont-ils lieu en personne à Paris ?
-  a: Oui, quand une table se remplit. Les dates paraissent d’abord sur la page des événements ; le reste du temps, les cours se font en visio.
+- q: Les cours ont-ils lieu en personne à Paris ?
+  a: "Non, même à Paris : les cours particuliers se font en visio, sur demande. Les événements gratuits ont lieu en ligne, à l’heure de Paris, à part une rencontre en personne de temps en temps, annoncée sur la page des événements."
 - q: Les prix sont-ils en euros ?
-  a: Oui, sur le site français, les prix sont en euros.
+  a: "Oui, sur le site français : un cours particulier d’une heure en visio coûte 60 € TTC. Le parcours, le Jeu et les événements sont gratuits."
 - q: Peut-on se faire tirer les cartes à Paris ?
-  a: Pas contre paiement. Les lectures ont lieu pendant des événements gratuits, en ligne et parfois en personne.
+  a: Pas contre paiement. Les lectures ont lieu pendant des événements gratuits, en ligne ou lors d’une rencontre.
 local:
   shops: []
   events: []
@@ -36,11 +36,15 @@ translationKey: metro-france-paris
 ---
 ## Apprendre à Paris {#a-paris}
 
-Les [sessions](/fr/sessions/) en tête-à-tête et les [ateliers](/fr/ateliers/), douze personnes au plus, se font en visio la plupart du temps. À Paris, ils ont aussi lieu autour d’une vraie table, dès qu’assez de monde le demande.
+Pour apprendre, commencez par [le parcours](/fr/apprendre-le-tarot/). Il est gratuit, il se suit à votre rythme, et il vous fait lire une carte par ses clés — les couleurs, les éléments, les nombres — au lieu de réciter 78 significations. [Le Jeu](/fr/bibliotheque/cartes-tarot/) le prolonge : les 78 cartes, chacune lue clé par clé, quand vous voulez comparer votre lecture à la mienne.
+
+Pour une heure avec moi, demandez un cours particulier depuis la [page contact](/fr/contact/). Même à Paris, il se fait en visio : chacun chez soi, chacun son jeu.
 
 ## Se retrouver {#se-retrouver}
 
-Les dates en personne paraissent d’abord sur la [page des événements](/fr/evenements/). Si vous êtes quelques-uns à vouloir un atelier, [écrivez-moi](/fr/contact/) : c’est souvent comme ça qu’ils commencent.
+Les événements sont gratuits et se passent surtout en ligne : des soirées de lectures et des webinaires, plus, de temps en temps, une rencontre en personne à Paris. Pour vous, rien à convertir : les horaires sont donnés à l’heure de Paris. Les dates paraissent d’abord sur la [page des événements](/fr/evenements/).
+
+C’est là que vous voyez la méthode à l’œuvre, sur des personnes tirées au sort qui ne me disent rien, et que vous pouvez poser vos questions.
 
 ## Les lectures {#lectures}
 

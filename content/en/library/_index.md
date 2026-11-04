@@ -2,6 +2,11 @@
 title: "The Library — everything you need to read without memorising"
 description: "The free Maison Tarot Library: elements, energies, numbers, astrology, colours, modes, symbols, the 78 Rider-Waite-Smith cards, Kabbalah, history, figures."
 translationKey: library
+# Le menu ne montre plus la Bibliothèque (Apprendre et le Jeu l'ont remplacée) : cet index n'est plus construit,
+# et son adresse redirige vers Apprendre, par l'alias posé sur cette page-là. Les pages en dessous gardent leurs adresses.
+build:
+  render: never
+noindex: true
 type: library
 eyebrow: "free"
 h1: "Lenses, not <em>meanings</em>."

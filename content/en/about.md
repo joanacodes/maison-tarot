@@ -31,4 +31,4 @@ And because some of what people bring to the cards isn’t for the cards: when i
 
 ## Get in touch
 
-For a session or a workshop, use the [booking](/sessions/). For everything else, the [contact](/contact/) page, or write to {{< lang-email >}}.
+For a lesson (one to one, by video, on request) or for anything else, use the [contact](/contact/) page, or write to {{< lang-email >}}.

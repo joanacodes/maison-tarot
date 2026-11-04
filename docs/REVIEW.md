@@ -12,6 +12,23 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
    - A consumer mediator is an independent, approved body that a customer can turn to for free if a disagreement with you can't be settled between you, a refund for instance.
    - French law requires every business that sells to the public to name one, on the site and in the terms of sale. You sign up with one (they charge a yearly fee) and send me its name and website.
    - Until then the terms show a gold "to complete" mark.
+2. **Paying for a lesson.**
+   - The terms of sale (English terms §3 and §4, French CGV articles 3 and 4) still describe a booking page and payment at booking.
+   - Lessons are now arranged by email, through the contact page, so those sentences describe a step that no longer exists. I left them, since legal texts keep their wording.
+   - Tell me how you take payment now (a payment link sent before the lesson, a bank transfer…), and I'll change only those sentences. Or ask your lawyer.
+3. **In-person meetups.**
+   - The events page lists free meetups in person, in Paris and in cities you pass through.
+   - The city pages now say lessons happen by video and events are mostly online, with an occasional meetup in Paris.
+   - If you no longer hold meetups, tell me and I'll take them off everywhere.
+4. **Google Search Console** (once, about ten minutes).
+   - At search.google.com/search-console, add a property of the "URL prefix" type: `https://joanacodes.github.io/maison-tarot/`.
+   - Pick "HTML tag" to verify. Send me the code between the quotes of `content="…"`, or paste it yourself into `hugo.toml`, at `googleSiteVerification`. Once that's online, click Verify.
+   - Then, under Sitemaps, submit `sitemap.xml`. It lists every page in both languages, with its translation and its last change, and leaves the podcast out.
+   - Bing Webmaster Tools works the same way (`bingSiteVerification`), and can copy everything from Search Console in one click.
+5. **A domain of your own.**
+   - Today the site lives in a sub-folder of GitHub's address. Google ignores a robots.txt that isn't at the root of a domain, and a sub-folder of someone else's domain earns less trust than a name of your own.
+   - Your emails already use maisontarot.fr and maisontarot.co.uk. Pointing one of them at the site takes a few DNS lines, GitHub Pages serves it with HTTPS, and the old github.io addresses forward to it on their own.
+   - The sooner the better: every month on the GitHub address is ranking that has to move house later.
 
 ## Worth knowing
 
@@ -22,18 +39,26 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 - **A date clash, fixed.** The page on 20th-century tarot said Waite's *Key to the Tarot* came out in 1910. The Waite and Pamela Colman Smith pages, which cite their source, say it was sold with the deck from December 1909, and that the illustrated *Pictorial Key* followed in 1910. The 20th-century page now says that too.
 - **Sign colours, aligned.** The table on the astrology page gave eight signs different colours from their own pages; Virgo, for instance, was "beige, brown" in the table and "blue, grey" on its page. The table now follows the sign pages, which come from your notes.
 - **Depression.** Your notes ask that nothing about depression be used. Pisces and Black listed it among their keywords; they no longer do, in either language. Two of your published articles, *Tarot and mental health* and *Shadow work for beginners*, name depression as a reason to see a professional. They're yours, and unchanged.
+- **Covers that still show a group.** Three articles still picture a table set for several people: *What I charge for*, *A place for tarot readers who already read* and *The first ten minutes*. You may want new pictures for them. The last one's address still contains "workshop": addresses never change, so Google keeps what it knows.
 - **Legal texts keep their legal wording.** The terms of sale and the disclaimers kept their exact sentences, even where another page quotes them.
 - **Without sales** a legal notice would still be required. A private person with a non-commercial site may stay anonymous by giving their details to the host only, but selling lessons is a professional activity, so the notice names you. It now shows your business address, never your home.
 
 ## Your answers, applied
 
+- **The new menu: Learn · The Deck · Blog · Events · About.**
+  - **Learn** is the free course. The method sits inside it, and so do the lenses: colours, elements, numbers, energies, modes and astrology. Their breadcrumbs now start with Learn.
+  - **The Deck** is the 78 cards, followed by a bonus: the symbols first, then the Tree of Life, the history of the cards and the people behind them.
+  - The old **Library** index now redirects to Learn. Every page under it kept its address, so nothing Google already knows is lost. Articles that sent readers to "the Library" now name the page itself, Learn or The Deck.
+  - **Sessions and workshops** are gone. Their addresses redirect to the contact page, which now has one paragraph on one-to-one lessons by video. The button at the bottom of the phone screen now says Contact.
+  - About 140 pages mentioned sessions or workshops. They now point to the course, the events or the contact page. The terms and disclaimers changed only where they name what you sell.
+  - **The podcast** stays online, but it's out of the menu and out of Google: it's marked noindex and left out of the sitemap. To bring it back, delete the noindex lines at the top of `content/en/podcast/_index.md` and `content/fr/podcast/_index.md`, then add it to the menu in `hugo.toml`.
 - **Sign ↔ card.** Your Taurus and Cancer pages said their cards were the Empress and the High Priestess "in the Golden Dawn tradition". In that tradition, Taurus is the Hierophant and Cancer is the Chariot. The Empress and the High Priestess belong to Venus and the Moon, the planets that rule those two signs. Both pages, the modes tables and *I tested my birth chart* now give the right cards, and each sign page mentions its ruling planet's card.
 - **Jupiter** no longer claims a test result. It now says it wasn't part of your tested numbers.
   - Three pages in each language also said you "distrust" Jupiter, or "hold it lightly": the Jupiter page, the Wheel of Fortune and the Nine of Cups. That's gone.
   - You told me someone's biggest struggles show mostly in Saturn, then in Chiron and Lilith, not in Jupiter. The Jupiter page and *Sun, Moon, rising* now say that, and Jupiter keeps its usual meaning: expansion, luck, excess.
 - **French verbs:** « Je veux » for Leo, « Je ressens » for Cancer, everywhere.
 - **No repeats.** Each of your sayings now lives on one page in each language:
-  - "I read; you decide": sessions;
+  - "I read; you decide": contact (it moved there with the sessions);
   - "A miss is a miss": method;
   - "Take a break from your cards": *Why you should quit tarot reading*;
   - "Tell me nothing": *The silence rule*;
@@ -52,17 +77,13 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
   - **Stock lines.** The lines that came back from page to page are gone, or written differently each time. Examples: "The sentence I'd say out loud", "A kinder question", "Say someone draws…", "In the Instagram story", "Read the colours before the card".
   - **Love articles** no longer describe a card in its card page's words.
   - **Your stories and definitions** keep their exact wording on one page. Elsewhere they get a short mention in other words, with the same meaning and nothing added.
-  - **Library sections.** Each sign, symbol, colour, element and sephirah page has its own FAQ answers and headings. What applies to a whole section is said once, on the section's main page.
+  - **Reference sections.** Each sign, symbol, colour, element and sephirah page has its own FAQ answers and headings. What applies to a whole section is said once, on the section's main page.
 - **Timing.** Some articles used to say, in your voice, that your misses are mostly about *when* things happen. Your notes don't say that. They say a reading is "not the best" at telling exactly what happens in the next days, so the articles now say that. That was seven pages in each language, the Hanged Man among them. Nothing for you to do.
 - **12 €.** Three of your published articles quoted a 12 € price with no source. Since you didn't recognise it, it's gone. It stays only where an article clearly uses it as an example price for the arithmetic.
 - **Raised between two.** *Is tarot a sin?* now says it in your words: a Christian family that didn't practise, you wanting peace and fairness for everyone, then your father going into a branch of Buddhism and later leaving it. Two pages that said he "prays at his temple" today now say it in the past.
 - **The Fool page** example is now hypothetical, like every other card's.
 - **No course, no certificate.** The certificates article says it plainly. "My course notes" became "my notes" everywhere.
-- **Prices:**
-  - one-to-one lesson: £60 / 60 €;
-  - group: £45 / 46 € per person, £39.99 / 39,99 € from seven people.
-
-  They're on the sessions, workshops and home pages.
+- **Prices:** the one-to-one lesson is £60 on the English site and 60 € on the French one, tax included. It's on the contact page, and on the London, Paris and online pages, which already talked about prices. There are no group prices any more.
 - **Author:** "Joana from Maison Tarot" / "Joana de Maison Tarot". A short description from your notes ends with your tagline. It shows under every article and is sent to Google as the author. `params.author.name` was simply the setting where your name goes.
 - **The method page** is written from your notes. It covers the silence, expecting to talk nonsense, how you counted, what doesn't work, and why you stop after two hours.
 - **The two sayings in French:**
@@ -132,23 +153,17 @@ These pages were already online, so I haven't touched their text. Each line give
 
 ## Site pages still waiting for your words
 
-These are pages of the site, not articles: your method, your sessions and workshops, and the legal pages. They hold gold notes that show only when you run `hugo server -D`. No article has any left.
+These are pages of the site, not articles: your method, the contact page and the legal pages. They hold gold notes that show only when you run `hugo server -D`. No article has any left.
 
 - `content/en/privacy.md`
   - TO FILL, e.g. 3 years after the last service
   - TO FILL (Brevo — hosted in France)
   - TO FILL if an analytics or ad tool is added: name, and whether a consent banner is needed.
   - TO FILL — server location and safeguards for transfers outside the EU.
-- `content/en/sessions.md`
-  - TO WRITE, by you — a paragraph on what it feels like during, and the setting you ask for: somewhere quiet, nobody else in the room, a deck within reach.
 - `content/en/terms.md`
   - TO FILL — processor names once approved in writing.
   - LAWYER — exact wording of the checkbox.
   - TO FILL — free cancellation window, rescheduling, no-shows, cancellation by the publisher (full refund). Special case: a person in distress → free rescheduling, always.
-- `content/en/workshops.md`
-  - TO WRITE, by you — the exact run of a first workshop, minute by minute if you like; what you have people do from the very start.
-- `content/fr/ateliers.md`
-  - À COMPLÉTER par vous — le déroulé exact d’un premier atelier, minute par minute si vous voulez ; ce que vous faites faire dès l’ouverture.
 - `content/fr/cgv.md`
   - À COMPLÉTER — nom des processeurs une fois approuvés par écrit.
   - À FAIRE VALIDER par un·e avocat·e — formulation exacte de la case à cocher.
@@ -158,8 +173,6 @@ These are pages of the site, not articles: your method, your sessions and worksh
   - À COMPLÉTER (Brevo — hébergé en France)
   - À COMPLÉTER si un outil d’audience ou de publicité est ajouté : nom, exemption ou bandeau de consentement conforme CNIL.
   - À COMPLÉTER — localisation des serveurs et garanties de transfert hors UE.
-- `content/fr/sessions.md`
-  - À COMPLÉTER par vous — un paragraphe sur ce qu’on ressent pendant, et le cadre que vous demandez : au calme, personne d’autre dans la pièce, un jeu de cartes sous la main.
 
 ## Articles to update now and then (trends and dates)
 
@@ -183,7 +196,7 @@ Each depends on what platforms, apps or the calendar look like now (autumn 2026)
 
 ## Researched articles: click each source link once
 
-The writers checked every fact through search results; this session’s network blocked opening many source pages, so one click per link is worth it. The Kabbalah, History and Figures sections of the Library are researched the same way, each page ending with its sources.
+The writers checked every fact through search results; this session’s network blocked opening many source pages, so one click per link is worth it. The Kabbalah, History and Figures sections of The Deck are researched the same way, each page ending with its sources.
 
 - **The Death card in films and series: what pop culture gets wrong** — `/blog/death-card-pop-culture/` · `/fr/blog/carte-de-la-mort-cinema/` — *check film references*
 - **Mercury retrograde 2026 and 2027: the dates, and what to expect** — `/blog/mercury-retrograde-dates/` · `/fr/blog/mercure-retrograde-dates/` — *dates to verify*

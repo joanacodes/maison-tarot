@@ -25,8 +25,8 @@
   {{- if eq .Type "cards" }}{{ $art = merge $art (dict "about" (dict "@type" "Thing" "name" (printf "%s (Rider-Waite-Smith tarot)" .Params.navTitle))) }}{{ end -}}
   {{- $nodes = $nodes | append $art -}}
   {{- end -}}
-{{- else if in (slice "offer" "metro" "country") .Type -}}
-  {{- $nodes = $nodes | append (dict "@type" "Service" "name" .Title "description" .Params.description "url" .Permalink "provider" (dict "@id" $orgId) "serviceType" (cond (eq $lang "fr") "Sessions et ateliers de tarot (divertissement)" "Tarot sessions and workshops (entertainment)") "availableLanguage" (slice "fr" "en") "areaServed" (.Params.areaServed | default (slice))) -}}
+{{- else if eq .Type "metro" -}}
+  {{- $nodes = $nodes | append (dict "@type" "Service" "name" .Title "description" .Params.description "url" .Permalink "provider" (dict "@id" $orgId) "serviceType" (cond (eq $lang "fr") "Cours de tarot particuliers en visio (divertissement)" "One-to-one tarot lessons by video (entertainment)") "availableLanguage" (slice "fr" "en") "areaServed" (.Params.areaServed | default (slice))) -}}
 {{- else if eq .Type "events" -}}
   {{- if .IsPage -}}
   {{- $loc := cond (eq .Params.mode "online") (dict "@type" "VirtualLocation" "url" (.Params.link | default .Permalink)) (dict "@type" "Place" "name" (.Params.venue | default .Params.city) "address" (.Params.city | default "")) -}}
@@ -44,7 +44,7 @@
 {{- if and (not .IsHome) (gt (len .Ancestors) 0) -}}
   {{- $items := slice -}}
   {{- $i := 1 -}}
-  {{- range .Ancestors.Reverse }}{{ $items = $items | append (dict "@type" "ListItem" "position" $i "name" (cond .IsHome site.Params.brand (.Params.navTitle | default .Title)) "item" .Permalink) }}{{ $i = add $i 1 }}{{ end -}}
+  {{- range partial "trail.html" . }}{{ $items = $items | append (dict "@type" "ListItem" "position" $i "name" .name "item" .page.Permalink) }}{{ $i = add $i 1 }}{{ end -}}
   {{- $items = $items | append (dict "@type" "ListItem" "position" $i "name" (.Params.navTitle | default .Title) "item" .Permalink) -}}
   {{- $nodes = $nodes | append (dict "@type" "BreadcrumbList" "itemListElement" $items) -}}
 {{- end -}}

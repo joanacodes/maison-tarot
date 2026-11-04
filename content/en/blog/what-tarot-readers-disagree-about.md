@@ -39,7 +39,7 @@ Where I stand: I don’t cleanse, and I once sold sage myself before I [stopped 
 
 Some readers charge for readings and see it as skilled work like any other, which it is: it takes time, attention and practice, and it’s tiring. Others feel a reading should never be sold, or only for a donation. Those who charge reply, fairly, that a free reading isn’t free for the reader: the time comes from somewhere, and so does the rent.
 
-Where I stand: in the middle, in a specific way. I charge for lessons, one-hour sessions and three-hour workshops, and I give readings away at events. I’ve never sold a reading. That isn’t a judgement on readers who do. It’s about incentives: I’d rather be paid for making you more independent than for your next question.
+Where I stand: in the middle, in a specific way. I charge for lessons, by the hour, one-to-one over video and on request, and I give readings away at events. I’ve never sold a reading. That isn’t a judgement on readers who do. It’s about incentives: I’d rather be paid for making you more independent than for your next question.
 
 **What I’d watch isn’t whether a reader charges, but whether the price rewards keeping you uncertain.** Pay-per-question and self-renewing subscriptions do; a stated price for a stated hour doesn’t. I set out my side in [the page on my fees and free readings](/blog/what-i-charge-for/).
 

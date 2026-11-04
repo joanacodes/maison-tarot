@@ -44,7 +44,7 @@ Slowed down means the energy is there but blocked, delayed or turned inward. In 
 | Two of Cups | two people meeting, a bond agreed | the conversation put off | two cups poured into one, until you lose your own |
 | The Chariot | moving forward, reins in hand | stalled, the two sphinxes pulling apart | forcing it, charging through |
 
-Which of the two is it? The person in front of you usually knows within a second. If you’re reading for yourself, look at the neighbours: a reversed card among still, heavy cards leans towards blocked; one surrounded by Wands leans towards excess. The [Empress page](/library/tarot-cards/the-empress/) shows how far one card can go both ways, and every card page in the Library gives a few lines on its reversed side.
+Which of the two is it? The person in front of you usually knows within a second. If you’re reading for yourself, look at the neighbours: a reversed card among still, heavy cards leans towards blocked; one surrounded by Wands leans towards excess. The [Empress page](/library/tarot-cards/the-empress/) shows how far one card can go both ways, and every card page in The Deck gives a few lines on its reversed side.
 
 ## Why I don’t memorise reversed meanings {#why-not-memorise}
 
