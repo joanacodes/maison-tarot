@@ -5,11 +5,11 @@ translationKey: post-become-a-tarot-reader
 type: blog
 date: 2026-09-11
 categories: ["For readers"]
-tags: ["become a tarot reader", "professional tarot reader", "tarot business", "for readers", "teaching tarot", "tarot events"]
+tags: ["become a tarot reader", "professional tarot reader", "tarot business", "for readers", "teaching tarot"]
 image: "covers/become-a-tarot-reader.jpg"
 imageAlt: "A blank business card lying on a wooden table beside a closed notebook and a pen."
 imagePrompt: "A blank white business card and a pen lying on a wooden table next to a closed notebook. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Become a tarot reader professionally only after you can answer five questions honestly. Do you know your miss rate, counted in a notebook rather than remembered? Which subjects will you refuse, knowing they're the ones people pay most for? Can you tell a paying client 'that's a miss' without rescuing it? Can you stop after two hours? And what are you selling: readings, or the ability to read? I chose the second. I teach, and readings stay free at events, because a practice that lives on repeat readings has a reason to keep people coming back that isn't good for them."
+summary: "Become a tarot reader professionally only after you can answer five questions honestly. Do you know your miss rate, counted in a notebook rather than remembered? Which subjects will you refuse, knowing they're the ones people pay most for? Can you tell a paying client 'that's a miss' without rescuing it? Can you stop after two hours? And what are you selling: readings, or the ability to read? I've never sold a reading, because a practice that lives on repeat readings has a reason to keep people coming back that isn't good for them."
 ---
 People usually ask me this right after a reading lands, in the same breath as "you have a gift". I don't think there's a gift; I think anyone can learn to read, so the question was never whether you can. The question is what you'd be building once the card is printed, and I'd want five answers before anyone orders a box of them.
 
@@ -27,15 +27,15 @@ Now the uncomfortable part. Those are the questions people pay the most for. "Is
 
 ## Can you say "that's a miss" to someone who paid? {#miss-paid}
 
-At a free event this is easy. Nothing happened, I got it wrong, I say so, we move on. Money changes the incentive in a way you can feel in your chest: a paying client didn't come to hear "no", and there are three ready-made rescues waiting. "It may make sense later." "This might be about someone close to you." One more card, to clarify.
+In a free reading this is easy. Nothing happened, I got it wrong, I say so, we move on. Money changes the incentive in a way you can feel in your chest: a paying client didn't come to hear "no", and there are three ready-made rescues waiting. "It may make sense later." "This might be about someone close to you." One more card, to clarify.
 
 "I got it wrong" has to survive the money. No reframing, no clarifier. The professional version of that sentence is "that didn't land, tell me where I went wrong", followed by a refund if it was paid. If you can't imagine [saying it out loud](/blog/tarot-reading-wrong/) to someone holding a receipt, the business card will train you out of honesty faster than any bad habit could.
 
 ## What are you selling: readings, or the ability to read? {#what-you-sell}
 
-I sell lessons, by video and on request: an hour one to one, or a group lesson. I have never sold a reading, and readings still happen constantly, free, drawn at random at events. This is the choice I'd press you hardest on.
+I have never sold a reading. The three hundred I gave strangers between 2020 and 2023 were free, and so is everything I teach. This is the choice I'd press you hardest on.
 
-Sell readings, and your income depends on the same people booking again. That isn't a moral failing; it's arithmetic, and it quietly shapes everything, from how a session ends to which questions you stop refusing in a slow month. A practice that lives on teaching needs people to leave knowing more and needing you less. [What I charge for, and what I give away](/blog/what-i-charge-for/), is the shape of that arithmetic.
+Sell readings, and your income depends on the same people booking again. That isn't a moral failing; it's arithmetic, and it quietly shapes everything, from how a session ends to which questions you stop refusing in a slow month. A practice that lives on teaching needs people to leave knowing more and needing you less. If you do set a price, [what a tarot reading costs, and what can justify it](/blog/tarot-reading-price/), is worth reading first.
 
 I'll add the part I'm not proud of. In 2021 I was selling sage, candles and cards said to be "channelled", alongside everything else. I stopped, because nothing in that box ever improved a reading, and because the shop is where the easy money is and where the honesty goes first. If your plan includes a shop, ask what the objects are for.
 
@@ -55,4 +55,4 @@ None of the five questions can be answered from a chair. So, in order:
 4. Draft your refusals list and imagine turning down the person who'd have paid you most.
 5. Then decide what you're selling.
 
-To see what free readings look like when nothing is for sale afterwards, [come to an event](/events/). Bring a notebook, keep your question to yourself, and count me too.
+To see what free readings look like when nothing is for sale afterwards, [my three hundred are counted here](/blog/does-tarot-work-300-readings/), misses included. Then give a hundred of your own, and count those too.

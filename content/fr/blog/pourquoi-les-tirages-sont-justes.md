@@ -15,7 +15,7 @@ summary: "Un tirage semble juste parce que les phrases vagues vont à tout le mo
 
 ## Ça va à tout le monde {#ca-va-a-tout-le-monde}
 
-« Vous traversez une période de transition. » « Il y a quelqu’un que vous n’avez pas tout à fait pardonné. » « Vous donnez plus que vous ne recevez. » Ces phrases tombent juste à chaque fois parce qu’elles sont vraies de tous les adultes. Les psychologues appellent ça l’effet Barnum, du nom d’un célèbre homme de spectacle américain. L’horoscope du journal gratuit qu’on feuillette dans le métro en est fait, comme l’essentiel du tarot sur Internet.
+« Vous traversez une période de transition. » « Il y a quelqu’un que vous n’avez pas tout à fait pardonné. » « Vous donnez plus que vous ne recevez. » Ces phrases tombent juste à chaque fois parce qu’elles sont vraies de tous les adultes. Les psychologues appellent ça [l’effet Barnum](/fr/blog/effet-barnum-tarot/), du nom d’un célèbre homme de spectacle américain. L’horoscope du journal gratuit qu’on feuillette dans le métro en est fait, comme l’essentiel du tarot sur Internet.
 
 Le test tient en une question : est-ce que cette phrase irait à mon voisin ? Si oui, elle ne compte pas. Je l’applique à mes propres tirages, après coup, dans un carnet, sans indulgence. C’est une vraie leçon d’humilité de voir tout ce qui s’évapore d’un tirage moyen.
 
@@ -50,4 +50,4 @@ Neutralisez ces quatre mécanismes (test du voisin, comptage, silence, doute) et
 3. Parmi ce qui reste, cochez ce que la personne a confirmé ou non.
 4. Faites-le sur dix tirages avant de vous faire une opinion sur vous-même.
 
-La première fois, la justesse que vous avez *ressentie* et celle que vous avez *comptée* seront très éloignées. Cet écart est ce qu’une personne qui débute peut voir de plus utile, et presque personne ne le regarde. Si vous préférez essayer avec quelqu’un à côté, les [événements gratuits](/fr/evenements/) sont l’endroit où je le fais encore en public, carnet ouvert.
+La première fois, la justesse que vous avez *ressentie* et celle que vous avez *comptée* seront très éloignées. Cet écart est ce qu’une personne qui débute peut voir de plus utile, et presque personne ne le regarde. Si vous n’avez encore personne pour ces dix tirages, [voici où chercher](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) ; et pour que la personne ne vous souffle rien, il y a [la règle du silence](/fr/blog/regle-du-silence-tarot/).

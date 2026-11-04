@@ -55,7 +55,7 @@ Ensuite, qu’il est libre. Depuis le 1er mars 1994, la voyance est une activit�
 
 Enfin, et c’est le plus important : quand on vend à la minute, l’intérêt commercial porte sur la durée de l’appel, pas sur la qualité de la réponse. **Quand le produit, c’est la minute, une bonne lecture est une lecture qui dure.** C’est vrai même avec des voyants honnêtes, qui travaillent alors dans un cadre qui ne les paie pas pour conclure. Le modèle de [la voyance payante à la question](/fr/blog/tarot-payant-a-la-question/) pose le même problème sous une autre forme.
 
-C’est pour ça que je ne vends pas de lectures. Je vends des cours ; les lectures, je les fais gratuitement, en public. Ce n’est pas une vertu, c’est une façon de n’avoir jamais intérêt à vous garder au téléphone.
+C’est pour ça que je ne vends pas de lectures. Ce n’est pas une vertu, c’est une façon de n’avoir jamais intérêt à vous garder au téléphone.
 
 ## Si vous, ou un proche, êtes pris dans ces appels {#que-faire}
 
@@ -76,4 +76,4 @@ Parfois, le plus utile est de poser le téléphone, ou le jeu, pour un moment. J
 
 ## Une lecture sans compteur {#sans-compteur}
 
-Pour assister à une lecture où personne ne facture la minute, venez à [un événement gratuit de Maison Tarot](/fr/evenements/). On y lit des personnes désignées par tirage au sort, qui gardent tout pour elles, et je dis quand je me trompe — environ une fois sur dix, à mon compte. Personne ne vous rappellera la semaine prochaine pour savoir si ça a bougé.
+Les lectures que j’ai faites pour des inconnus, de 2020 à 2023, n’avaient pas de compteur : elles étaient gratuites, les personnes lues gardaient tout pour elles, et je disais quand je me trompais — environ une fois sur dix, à mon compte. [La méthode](/fr/methode/) raconte comment je tenais ce compte.

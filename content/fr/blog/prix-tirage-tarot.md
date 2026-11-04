@@ -56,10 +56,10 @@ Certaines choses se vendent comme un supplément et ne devraient pas :
 5. Avant tout appel à la minute, fixez votre plafond et raccrochez quand vous l’atteignez. Le compteur récompense les appels longs, pas les bons. [Les plateformes de voyance qui facturent trop](/fr/blog/arnaque-plateforme-voyance/) jouent précisément sur cet écart.
 6. Lisez les conditions avant de donner votre numéro de carte, en particulier ce qui se passe après les « premières minutes offertes ».
 
-## Ce que je fais payer, et ce que je ne fais pas payer {#mes-prix}
+## Ce que je fais payer : rien {#mes-prix}
 
-Je ne vends pas de tirages, donc je suis en dehors de ce marché. Je vends des cours — des leçons en visio, à la demande, individuelles pendant une heure ou en groupe — et les tirages sont gratuits aux événements. Le détail, prix compris, est dans [ma page sur ce que je vends et ce que j’offre](/fr/blog/ce-que-je-fais-payer/), et j’explique pourquoi j’ai fait ce choix [dans un article sur le tarot devenu produit](/fr/blog/commercialisation-du-tarot/).
+Je ne vends rien, donc je suis en dehors de ce marché. [Le parcours](/fr/apprendre-le-tarot/) est gratuit, et mes quelque trois cents tirages pour des inconnus l’ont été aussi ; j’explique ce que l’argent change à une pratique [dans un article sur le tarot devenu produit](/fr/blog/commercialisation-du-tarot/).
 
 Une limite honnête : aucune grille tarifaire ne vous dira ce qu’un tirage vaut pour vous. Ça dépend de ce que vous en faites ensuite, et un tirage n’est pas une raison d’agir.
 
-Avant de payer le moindre tirage, regardez-en quelques-uns [lors d’un événement gratuit](/fr/evenements/). Les personnes sont tirées au sort, elles ne me disent rien, et les ratés sont dits à voix haute.
+Avant de payer le moindre tirage, lisez [la Méthode](/fr/methode/) : vous saurez ce qu’une lecture peut tenir quand la personne ne dit rien et que les ratés sont comptés.

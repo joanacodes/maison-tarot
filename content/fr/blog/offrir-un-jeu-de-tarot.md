@@ -41,7 +41,7 @@ Pour quelqu’un qui lit déjà, le paquet est différent : les bases et les hab
 
 Un deuxième jeu est le choix évident. Pour quelqu’un qui lit déjà le Rider-Waite-Smith avec aisance, le tarot de Marseille, la tradition française, fait un beau défi : sans scène sur les cartes numérales, on découvre tout ce que le nombre et l’élément portent à eux seuls. Le Thoth, peint par Frieda Harris pour Aleister Crowley, s’adresse à quelqu’un que les symboles passionnent pour eux-mêmes. Demandez d’abord lequel la tente ; les lecteurs ont souvent une liste.
 
-D’autres idées qui marchent : un carnet neuf, parce que l’ancien est toujours plein ; un livre sur l’histoire des cartes plutôt que sur leurs significations ; ou une soirée à l’un des [événements gratuits](/fr/evenements/), où les tirages se font au hasard et où l’on peut s’essayer à lire des inconnus. Collectionner les jeux, c’est un peu comme collectionner l’art ; si elle collectionne, laissez-la choisir. Un jeu qu’on a choisi soi-même sert vraiment.
+D’autres idées qui marchent : un carnet neuf, parce que l’ancien est toujours plein ; un livre sur l’histoire des cartes plutôt que sur leurs significations. Collectionner les jeux, c’est un peu comme collectionner l’art ; si elle collectionne, laissez-la choisir. Un jeu qu’on a choisi soi-même sert vraiment.
 
 ## Peut-on offrir à quelqu’un son premier jeu ? {#premier-jeu}
 

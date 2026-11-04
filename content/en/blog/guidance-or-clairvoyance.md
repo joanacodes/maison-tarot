@@ -41,11 +41,11 @@ I haven't got a crystal ball, and I don't sell what one would show. Things about
 
 I don't call what I do clairvoyance, because I don't claim to see. I keep count instead, and my notebook logs a miss about once every ten readings. I don't call it guidance, because I don't want to steer anyone. And I don't call it a gift, because there isn't one to have: [anyone can learn this](/blog/do-you-need-psychic-abilities/), and teaching it is most of my work.
 
-Have I had experiences I can't explain? A few, and when I tell them, I tell them as they happened. I don't sell them, and they're not what a reading at Maison Tarot rests on.
+Have I had experiences I can't explain? A few, and when I tell them, I tell them as they happened. I don't sell them, and they're not what my readings rest on.
 
 ## What the word tells you before you pay {#before-you-pay}
 
-The word on a page tells you what's being sold. Clairvoyance with dates and certainties sells a prediction. Guidance sells a direction. A reading sells, at most, someone's attention for an hour — and at Maison Tarot it isn't sold at all: [I charge for lessons](/blog/what-i-charge-for/), and readings are free at events.
+The word on a page tells you what's being sold. Clairvoyance with dates and certainties sells a prediction. Guidance sells a direction. A reading sells, at most, someone's attention for an hour, and I've never sold one: [the three hundred I counted](/blog/does-tarot-work-300-readings/) were all free.
 
 In France, *voyance* is also a business of premium-rate phone lines billed by the minute, and I've looked at [what one investigation into overcharged lines revealed](/blog/psychic-phone-lines-france/). Whatever the label, one test works everywhere: does the person describe, or promise? Someone who describes can be wrong, and will say so. Someone who promises is selling something cards can't deliver — I've written about [what makes a reader risky](/blog/are-oracle-cards-dangerous/), and it's never the deck.
 

@@ -76,4 +76,4 @@ Une ligne d’arrivée plus utile : vous lisez une carte sans tendre la main ver
 
 Tirez une carte maintenant. Nommez la couleur qui domine, le nombre, l’élément, et faites-en une phrase. C’est le premier jour du calendrier.
 
-Si vous préférez commencer avec quelqu’un en face, mes [cours individuels en visio](/fr/contact/), donnés sur demande, s’ouvrent sur une carte tirée dès les premières minutes, et [le parcours d’apprentissage](/fr/apprendre-le-tarot/) range les clés de lecture dans l’ordre.
+Pour avoir quelqu’un en face dès le début, [cherchez une personne d’accord pour ne rien vous dire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) ; [le parcours d’apprentissage](/fr/apprendre-le-tarot/), lui, range les clés de lecture dans l’ordre.

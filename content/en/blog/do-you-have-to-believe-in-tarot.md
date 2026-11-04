@@ -51,6 +51,6 @@ If I worry about one kind of sitter, it isn’t the doubtful one. It’s the per
 
 The cards can raise something; the choice of what to do with it stays with you. I wrote about [the situations where I’d put the cards down](/blog/is-tarot-dangerous/), and too much belief is one of them.
 
-## Come and test it as a doubter {#test-it}
+## Test it as a doubter {#test-it}
 
-Turn up at a [free event](/events/) with your arms folded, if you like. Keep your story to yourself, listen to the end, and say honestly whether it landed. If it doesn’t, I’ll call it a miss in front of everyone, and you’ll have learned something too.
+Read for a friend under [the silence rule](/blog/the-silence-rule/), arms folded if you like: they keep their story to themselves, you say what comes, and they tell you honestly whether it landed. If it didn’t, write it down as a miss, and you’ll have learned something too.

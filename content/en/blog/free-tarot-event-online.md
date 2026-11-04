@@ -15,7 +15,7 @@ A free reading night works when it’s small, clear and honest: a set time, a fe
 
 ## Pick a format that keeps it fair {#format}
 
-The format I use at Maison Tarot: people register, a few are drawn at random on the evening, each gets one reading in front of the others, and I know nothing about them. Everyone else watches, asks questions and learns. It’s a reading, and it’s also a lesson.
+The format I’d suggest: people register, a few are drawn at random on the evening, each gets one reading in front of the others, and you know nothing about them. Everyone else watches, asks questions and learns. It’s a reading, and it’s also a lesson.
 
 A video call works better than a broadcast for this. You can see who’s there, people can speak instead of typing, and the group stays small enough to feel like a table. If you’d rather broadcast, [reading tarot live](/blog/tarot-live-instagram/) comes with its own problems, and I’ve listed them.
 
@@ -63,4 +63,4 @@ People who’ve been to a free reading elsewhere sometimes arrive braced for a p
 
 ## Your first night {#next-step}
 
-Pick a date, a ninety-minute slot and a cap of six readings, and put the rules in the invitation. Run the first one with friends of friends if you’re nervous; it’s still a room of people who’ll tell you nothing. Before hosting your own, you’re welcome to watch one of mine from the inside at the [free events](/events/).
+Pick a date, a ninety-minute slot and a cap of six readings, and put the rules in the invitation. Run the first one with friends of friends if you’re nervous; it’s still a room of people who’ll tell you nothing.

@@ -63,4 +63,4 @@ Gardez une page, à la fin de votre carnet, pour ce que vous avez vu arriver san
 
 Certaines auront trouvé une explication ordinaire : une coïncidence, un souvenir qui s’est arrangé tout seul, quelque chose qu’on vous avait dit et que vous aviez oublié. D’autres non. Celles-là, je les classe à part : j’en doute, et je reste prévenue.
 
-Lisez ensuite [quatre théories sur le fonctionnement du tarot](/fr/blog/comment-marche-le-tarot/), et celle dont je n’ai pas besoin. Pour toucher l’inexpliqué du doigt, rien ne vaut une carte lue pour quelqu’un dont vous ne savez rien. C’est ce qui se passe aux [événements gratuits](/fr/evenements/), devant tout le monde, avec les ratés dits à voix haute.
+Lisez ensuite [quatre théories sur le fonctionnement du tarot](/fr/blog/comment-marche-le-tarot/), et celle dont je n’ai pas besoin. Pour toucher l’inexpliqué du doigt, rien ne vaut une carte lue pour quelqu’un dont vous ne savez rien. [La règle du silence](/fr/blog/regle-du-silence-tarot/) explique comment s’y prendre ; notez les ratés comme le reste.

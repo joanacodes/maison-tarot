@@ -55,7 +55,7 @@ Second, that it's unregulated as such. Since 1 March 1994, fortune-telling in Fr
 
 Third, and most important: when you sell by the minute, the commercial interest is the length of the call, not the quality of the answer. **When the product is the minute, a good reading is a long one.** That holds even for honest readers, who then work inside a frame that doesn't pay them to finish. [Pay-per-question and subscription readings](/blog/tarot-subscriptions/) carry the same problem in a different shape.
 
-That's why I don't sell readings. I sell lessons; readings I give for free, in public. It isn't virtue. It's a way of never having a reason to keep you on the phone.
+That's why I don't sell readings, and never have. It isn't virtue. It's a way of never having a reason to keep you on the phone.
 
 ## If you, or someone you love, are caught in these calls {#what-to-do}
 
@@ -76,4 +76,4 @@ Sometimes the most useful thing is to put the phone, or the deck, down for a whi
 
 ## A reading with no meter running {#no-meter}
 
-If you'd like a reading where nobody is counting the minutes, come to [a free Maison Tarot event](/events/). Who gets read is left to chance, nobody briefs me beforehand, and I own up to every miss, which by my tally is one reading in ten or so. Nobody will call you next week to ask whether things have moved.
+If you'd like a reading where nobody is counting the minutes, learn to do one yourself. [The free course](/learn-tarot/) costs nothing, and it will never call you next week to ask whether things have moved.

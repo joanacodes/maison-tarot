@@ -56,7 +56,7 @@ So I point to the right door — a doctor, a lawyer, a therapist — without mak
 1. Ask permission before reading anyone, every time.
 2. Ask the person to tell you nothing first, so you can’t mistake their story for your reading.
 3. Log every reading, your claims on one side and the person’s answers on the other. Count the misses and say them.
-4. Teach the method rather than selling answers. It’s why I sell lessons and give readings away for free at events.
+4. Teach the method rather than selling answers. It’s why my method is on this site for free, and why I’ve never sold a reading.
 5. Stop when you’re tired.
 6. Hand the compliments back. When someone tells you you’re special, [hand it back gently](/blog/you-have-a-gift/): it was their reading too.
 

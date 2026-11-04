@@ -73,8 +73,8 @@ Nobody stops noticing things on command, and I’m no exception. What I can do i
 - *Fishing*: I ask nothing before or during the reading. The person tells me nothing, and only speaks once I’ve finished.
 - *Following reactions*: I ask people to keep a poker face, and we compare at the end.
 - *Recasting misses*: my notebook says roughly one reading in ten goes wrong. When one does, I name it as a miss, log it, and don’t let another card patch it up.
-- *Hot reading*: at my events, who gets read is decided by lot on the day, so there’s no one to look up beforehand.
+- *Hot reading*: in the live where I read for strangers, who got read was drawn at random, so there was no one to look up beforehand.
 
 The honest limit: silence doesn’t switch off every cue. A voice, a face on a video call, a hesitation still carry information, and I can’t promise I never use them. What the silence does is make the rest checkable. I explain the full set-up on the [method page](/method/).
 
-Everything on that list is applied live at every [free event](/events/): nobody says a word before their card is read.
+Everything on that list works just as well in your own readings, and it starts with one habit: nobody says a word before their card is read.

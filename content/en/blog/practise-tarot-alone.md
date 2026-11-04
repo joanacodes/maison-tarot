@@ -63,4 +63,4 @@ It won’t prove anything; you know your own life too well for that. What it sho
 
 Alone, you’ll never hear “how did you know that?” — because you knew. The real check is someone who tells you nothing and confirms or not afterwards. That’s the only moment that shows you whether you were reading or remembering.
 
-So practise alone for as long as you like, and when you’re ready, find a person. I’ve gathered the places I found mine in [where to find people to read for](/blog/where-to-find-people-to-read-for/). And for a room full of people keen to practise too, the [free events](/events/) are a good first step.
+So practise alone for as long as you like, and when you’re ready, find a person. I’ve gathered the places I found mine in [where to find people to read for](/blog/where-to-find-people-to-read-for/).

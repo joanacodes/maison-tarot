@@ -61,6 +61,6 @@ A story like that makes it tempting to treat every miss as a hit running late. I
 
 ## What hasn’t changed {#unchanged}
 
-The surprise. The moment that made me want to teach is still the reason I teach: someone I’m teaching says something true about another person, then stops, amazed that it came from them.
+The surprise. The moment that made me want to teach is still the reason I teach: someone who’s learning says something true about another person, then stops, amazed that it came from them.
 
-My own first reading, the one I thought I’d need training for, gave me that same surprise. It’s easier to find with someone opposite you: a friend who tells you nothing, or me, in [a one-to-one lesson over video](/contact/), on request.
+My own first reading, the one I thought I’d need training for, gave me that same surprise. It’s easier to find with someone opposite you: a friend who tells you nothing, or a willing stranger, and [here’s where I found mine](/blog/where-to-find-people-to-read-for/).

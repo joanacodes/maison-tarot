@@ -57,4 +57,4 @@ Reversed, the Fool is the beginning that doesn’t start, or starts without look
 
 ## Your first step, with other people around {#first-step}
 
-New beginnings are a good moment to learn, in love and in tarot. Of all the people I’ve helped to read, not one took more than three tries to get there, and none of them needed a gift — only the willingness to say what came. Drawing your first cards with other people around — no question to ask, nothing to prepare — is exactly what [the free events](/events/) were made for.
+New beginnings are a good moment to learn, in love and in tarot. Of all the people I’ve helped to read, not one took more than three tries to get there, and none of them needed a gift — only the willingness to say what came. To draw your first cards with other people around, you need no question and nothing prepared, only someone willing to be read; [here’s where I’d find them](/blog/where-to-find-people-to-read-for/).

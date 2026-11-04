@@ -51,6 +51,6 @@ Most people are relieved. Some are angry. The angry ones are usually the ones wh
 
 ## The sentence {#the-sentence}
 
-Not everything is about spirits. I say it to sitters, to students, and to myself, because the pull in this work is always toward making every difficulty mystical — a block, an energy, a past life, a lesson from the universe. Sometimes a person is depressed. Sometimes they're grieving. Sometimes they need a doctor. The cards won't say so; a reader who's paying attention will.
+Not everything is about spirits. I've said it to sitters, to students, and to myself, because the pull in this work is always toward making every difficulty mystical — a block, an energy, a past life, a lesson from the universe. Sometimes a person is depressed. Sometimes they're grieving. Sometimes they need a doctor. The cards won't say so; a reader who's paying attention will.
 
 If you're reading this because you're the one who's struggling: a reading can wait. The door I'd point you to is a professional's, and there is no failure in walking through it. The cards will be there afterwards, and you'll read them better.

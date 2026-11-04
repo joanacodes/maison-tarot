@@ -86,4 +86,4 @@ Suppose the Four of Wands comes out first, with the Six of Cups beside it, and n
 
 With both yellows on the table, I’d tell them: “There’s a gathering in your life, recent or coming, that brings you back to people from before — family, childhood friends, the place you grew up. It feels like coming home, and you’re allowed to enjoy it.”
 
-Then I’d ask if there is such a gathering, and which one. If nobody is coming home and nothing is being celebrated, the sentence missed. Watching pairs like this being read live, with other people around the screen, is what the [free events](/events/) are for.
+Then I’d ask if there is such a gathering, and which one. If nobody is coming home and nothing is being celebrated, the sentence missed. To try a pair like this on a real person, ask them to tell you nothing first; [the silence rule](/blog/the-silence-rule/) explains why.

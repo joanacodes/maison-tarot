@@ -71,4 +71,4 @@ There’s no shame in any of this. These models are built to feel small, one pie
 
 ## Where I stand {#where-i-stand}
 
-I don’t sell readings, by the question or otherwise. I sell lessons, and readings are free at events. That’s [my choice, and why I made it](/blog/what-i-charge-for/), not a rule for everyone. If you’re comparing paid readers, [what goes into a fair price](/blog/tarot-reading-price/) is the companion to this page. And if you’d like to see a reading with no meter and no follow-up, [come to a free event](/events/).
+I don’t sell readings, by the question or otherwise, and I never have. That’s [my choice, and why I made it](/blog/tarot-and-capitalism/), not a rule for everyone. If you’re comparing paid readers, [what goes into a fair price](/blog/tarot-reading-price/) is the companion to this page. And if you’d like readings with no meter and no follow-up, learn to give them yourself: [the course](/learn-tarot/) is free.

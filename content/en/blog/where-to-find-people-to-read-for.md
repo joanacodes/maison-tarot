@@ -1,6 +1,6 @@
 ---
 title: "Where to find people to read tarot for (who'll tell you nothing)"
-description: "Where to find people to read tarot for while you learn: online groups, letters to strangers, friends who play by the rules, a lesson, and how to ask with consent."
+description: "Where to find people to read tarot for while you learn: online groups, letters to strangers, friends who play by the rules, and how to ask them with consent."
 translationKey: "post-where-to-find-people-to-read-for"
 type: blog
 date: 2026-10-24
@@ -49,9 +49,9 @@ You can keep it to one sentence: “I’m learning tarot and practising with vol
 
 **Consent and silence are the two things that turn a favour into practice.** Without them, you’re having a pleasant conversation; with them, you’re learning something about how you read.
 
-## Lessons, and free events to watch first {#events}
+## Practice that’s set up for you {#set-up}
 
-If you’d rather practise somewhere set up for it, that’s what a [lesson](/contact/) is for, whether it’s just you or a group: you read, and I tell you where you’re right and where you’re wrong. The [free events](/events/) are for watching first. They’re online: a few people drawn at random each get a reading in front of the others, which is a good way to see the silence rule at work before you try it yourself.
+If you’d rather practise somewhere set up for it first, [the course](/learn-tarot/) takes you through the lenses in order, up to a first reading the same day, and [The Deck](/library/tarot-cards/) lets you check what you said against every card. Neither can tell you what landed for a real person, though. That part still needs someone across the table.
 
 ## Before the first person sits down {#before-you-start}
 

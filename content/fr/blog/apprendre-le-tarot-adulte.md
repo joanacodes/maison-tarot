@@ -5,7 +5,7 @@ translationKey: "post-learn-tarot-later-in-life"
 type: blog
 date: 2026-10-24
 categories: ["Apprendre"]
-tags: ["apprendre le tarot adulte", "apprendre le tarot à 50 ans", "tarot débutant", "trop tard pour le tarot", "cours de tarot", "apprendre le tarot"]
+tags: ["apprendre le tarot adulte", "apprendre le tarot à 50 ans", "tarot débutant", "trop tard pour le tarot", "s’entraîner au tarot", "apprendre le tarot"]
 image: "covers/learn-tarot-later-in-life.jpg"
 imageAlt: "Deux mains âgées posant une carte de tarot sur une table en bois, à côté d’une paire de lunettes de lecture"
 imagePrompt: "Two older hands laying a single tarot card on a wooden table beside a pair of folded reading glasses and an open notebook. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
@@ -59,6 +59,6 @@ Vous savez aussi, souvent, quelles questions relèvent d’ailleurs. Santé, dé
 
 ## Par où commencer {#commencer}
 
-Choisissez le rythme qui vous convient. [Le parcours gratuit](/fr/apprendre-le-tarot/) se suit seul, chez vous, une clé de lecture après l’autre, sans horaire à tenir. Si vous préférez avoir quelqu’un en face, je donne aussi des [leçons particulières en visio](/fr/contact/), à la demande : soixante minutes à votre vitesse, avec de la place pour toutes les questions que vous n’oseriez pas poser devant d’autres.
+Choisissez le rythme qui vous convient. [Le parcours gratuit](/fr/apprendre-le-tarot/) se suit seul, chez vous, une clé de lecture après l’autre, sans horaire à tenir. Pour la pratique, il vous faudra tôt ou tard quelqu’un en face : [voici où j’ai trouvé les personnes à qui je lisais](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).
 
-Dans les deux cas, le premier pas est le même : une carte, quelqu’un dont vous ignorez la question, et le courage de dire ce que vous voyez.
+Quel que soit votre rythme, le premier pas est le même : une carte, quelqu’un dont vous ignorez la question, et le courage de dire ce que vous voyez.

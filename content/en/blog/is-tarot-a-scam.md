@@ -62,7 +62,7 @@ To be fair to readers who earn their living this way: being paid isn’t a con. 
 
 The grey zone is pricing that rewards uncertainty: per question, per minute, subscriptions that renew while you’re still waiting for an answer. I explain how those models work in [tarot subscriptions and pay-per-question](/blog/tarot-subscriptions/).
 
-I’ll include myself here. Sage, candles, supposedly “channelled” cards: [I sold all three in 2021](/blog/cleanse-tarot-deck/), and gave it up when I saw that not one of them sharpened a reading. Today I sell lessons and give readings away, because that’s the arrangement where I gain nothing from you needing me again: [how my lessons and free readings are set up](/blog/what-i-charge-for/).
+I’ll include myself here. Sage, candles, supposedly “channelled” cards: [I sold all three in 2021](/blog/cleanse-tarot-deck/), and gave it up when I saw that not one of them sharpened a reading. Today I sell nothing at all, and not one of [my three hundred readings](/blog/does-tarot-work-300-readings/) was paid for. It’s the arrangement where I gain nothing from you needing me again.
 
 ## If you think you’ve been hooked {#if-hooked}
 

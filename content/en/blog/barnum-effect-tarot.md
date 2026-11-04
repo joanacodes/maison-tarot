@@ -100,4 +100,4 @@ You don’t need to trust my numbers; run the checks on readings of your own.
 4. Of what’s left, mark what was confirmed and what wasn’t.
 5. Do this ten times before you draw any conclusion about yourself.
 
-Set how right a reading felt beside how right it scored: nothing will teach you more about your own reading than the distance between the two. You can also watch the checks done live: at the [free events](/events/), whoever gets read is picked by lot, and every reading is compared at the end.
+Set how right a reading felt beside how right it scored: nothing will teach you more about your own reading than the distance between the two. If you’d like to compare your scoring with mine, [the method](/method/) shows how I kept count, misses included.

@@ -58,4 +58,4 @@ Ce désir mérite d’être entendu. Si l’on me demande un sort, j’entends :
 
 ## Une question que les cartes peuvent porter {#une-question}
 
-Une lecture ne changera le cœur de personne à votre place. Elle peut, en revanche, faire le point sur votre situation à vous. Plutôt que « Est-ce que le sort va marcher ? », demandez « Qu’est-ce qui me rendrait plus solide ce mois-ci ? ». Une lecture qui ne coûte rien et ne promet rien, c’est ce que proposent les [événements gratuits](/fr/evenements/).
+Une lecture ne changera le cœur de personne à votre place. Elle peut, en revanche, faire le point sur votre situation à vous. Plutôt que « Est-ce que le sort va marcher ? », demandez « Qu’est-ce qui me rendrait plus solide ce mois-ci ? ». Une lecture qui ne coûte rien et ne promet rien, vous pouvez vous la faire vous-même, à condition de [rester honnête avec vos propres cartes](/fr/blog/peut-on-se-tirer-les-cartes-soi-meme/).

@@ -47,7 +47,7 @@ Les ratés sont le prix de la précision. Une lecture assez vague pour ne jamais
 
 ## 5. Rien à vendre après, et la carte n’est pas une raison {#apres}
 
-Une lecture à Maison Tarot s’arrête quand elle s’arrête. Pas de « réservez une séance plus approfondie », pas de nettoyage énergétique, pas de suivi nécessaire. C’est facile pour moi puisque [je ne vends pas de lectures du tout](/fr/methode/) — j’enseigne, et les lectures sont gratuites aux événements — mais le principe vaut pour n’importe qui : si votre lecture est suivie d’un tunnel de vente, le tunnel façonne la lecture. On trouve toujours un peu plus de « blocages » chez quelqu’un qui pourrait payer pour les lever.
+Chez moi, une lecture s’arrête quand elle s’arrête. Pas de « réservez une séance plus approfondie », pas de nettoyage énergétique, pas de suivi nécessaire. C’est facile pour moi puisque [je ne vends pas de lectures du tout](/fr/methode/), mais le principe vaut pour n’importe qui : si votre lecture est suivie d’un tunnel de vente, le tunnel façonne la lecture. On trouve toujours un peu plus de « blocages » chez quelqu’un qui pourrait payer pour les lever.
 
 Et je dis à chaque personne, à la fin : n’agissez pas là-dessus. Une lecture peut vous montrer quelque chose ; elle ne peut pas décider à votre place, et la tarologue qui la laisse décider prend une responsabilité qui n’est pas la sienne. [Le tarot ne fait pas autorité](/fr/avertissements/#lectures). Moi non plus.
 
@@ -57,4 +57,4 @@ Ce qui n’est pas sur la carte : la confidentialité, tellement évidente que c
 
 Pourquoi court, alors ? Parce qu’une règle qu’on peut réciter à table est une règle qui vous arrête à table. Les longs codes sont faits pour les sites web. Le court est fait pour le moment où la personne en face demande « mais il va revenir, hein ? » et que vous sentez le oui se former, parce que ce serait si facile, que ça lui ferait tellement plaisir, et que ce soir ça ne coûte rien.
 
-Ce moment-là, c’est toute la déontologie de ce métier. Pour voir à quoi ça ressemble en pratique, [venez à une soirée de tirage gratuite](/fr/evenements/) : vous verrez les six règles appliquées, ratés compris.
+Ce moment-là, c’est toute la déontologie de ce métier. Pour voir à quoi ça ressemble en pratique, essayez les six règles sur votre prochaine lecture, ratés compris ; [voici où trouver quelqu’un à lire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).

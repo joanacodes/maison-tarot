@@ -66,4 +66,4 @@ No belief, no gift, no spiritual identity, no shopping list beyond a deck and a 
 
 The honest limit: if you try it fairly, ten readings or more with people who told you nothing, and your notebook says it doesn’t work for you, that’s a result. I’d rather hear about it than argue with it.
 
-Doubt travels well in company. At the [free online events](/events/), the people I read tell me nothing first, every miss is said out loud, and anyone watching can ask how I got from the card to the sentence.
+Doubt travels well in company. Find another sceptic, take turns reading for each other with no context given, and ask how the other got from the card to the sentence. If your friends are all believers, [there are other places to find people to read for](/blog/where-to-find-people-to-read-for/).

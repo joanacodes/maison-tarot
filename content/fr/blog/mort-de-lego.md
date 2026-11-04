@@ -63,4 +63,4 @@ Je ne lis pas sur la santé, et je ne donne pas de conseils sur les substances ;
 
 Commencez par la petite taille. Dix minutes de [méditation pour celles et ceux qui pensent ne pas savoir méditer](/fr/blog/commencer-la-meditation/) : ne rien faire, lâcher le contrôle, ce qui est plus dur qu’il n’y paraît. Un dessin que vous ne montrez à personne. Une carte lue à voix haute pour un ami qui ne vous a rien dit.
 
-Pour tenter la petite taille avec quelqu’un en face, demandez-moi un [cours particulier en visio](/fr/contact/) : la première carte y est retournée avant que j’aie ouvert la bouche.
+Pour tenter la petite taille avec quelqu’un en face, suivez [la règle du silence](/fr/blog/regle-du-silence-tarot/) : la première carte se retourne avant que la personne ait ouvert la bouche.

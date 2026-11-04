@@ -62,6 +62,6 @@ Answer the question, not the tone. Someone who suspects a template usually wants
 
 Then reread the reading yourself, as if a stranger had written it. If it could have gone to anyone, the accusation got the culprit wrong but the problem right, and that’s worth knowing.
 
-## Where to see a reading with nothing to suspect {#next-step}
+## A reading with nothing to suspect {#next-step}
 
-I don’t sell readings, written or otherwise. I read at free events, live, for people drawn at random who’ve told me nothing, and I say out loud when something misses. [Come to an event](/events/) to watch a reading with no written text to doubt.
+I don’t sell readings, written or otherwise. When I read for strangers, they’d told me nothing first, and I said out loud whenever something missed. How I tallied those readings is on [the method page](/method/).

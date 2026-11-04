@@ -51,6 +51,6 @@ S’il y a une personne pour qui je m’inquiète, ce n’est pas celle qui dout
 
 Un tirage peut éclairer un point ; la décision, elle, reste entre vos mains. J’ai écrit sur [les situations où je repose les cartes](/fr/blog/le-tarot-est-il-dangereux/), et trop y croire en fait partie.
 
-## Venez le tester en sceptique {#tester}
+## Testez-le en sceptique {#tester}
 
-Venez à l’un des [événements gratuits](/fr/evenements/), les bras croisés si ça vous chante. Asseyez-vous sans rien m’expliquer, écoutez jusqu’au bout, et dites honnêtement si ça a tenu. Si ce n’est pas le cas, je dirai « raté » devant tout le monde, et vous aurez appris quelque chose vous aussi.
+Gardez les bras croisés si ça vous chante, et prenez la place de celle qui lit : tirez une carte pour quelqu’un qui ne vous explique rien, parlez jusqu’au bout, puis demandez-lui honnêtement si ça a tenu. [La règle du silence](/fr/blog/regle-du-silence-tarot/) dit comment s’y prendre. Si ce n’est pas le cas, notez « raté », et vous aurez appris quelque chose quand même.

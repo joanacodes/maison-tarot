@@ -55,7 +55,7 @@ You learn the lenses — colours, numbers, elements — the way a musician learn
 
 ### 8. Some are paid a fortune, others nothing
 
-Some readers are paid thousands; others read for nothing. As with painters, the price says little about the work. I give readings away at events and charge only for lessons, and I’ve written about [what a reading costs and what justifies it](/blog/tarot-reading-price/).
+Some readers are paid thousands; others read for nothing. As with painters, the price says little about the work. Mine have always been free, and I’ve written about [what a reading costs and what justifies it](/blog/tarot-reading-price/).
 
 ### 9. Every spread is a moment you can’t capture again
 
@@ -73,4 +73,4 @@ When I tell someone something specific, I’m making a claim that can be checked
 
 ## Try it as an art {#try-it}
 
-The best way to find out what kind of reader you are is to put a card in front of you and someone across the table, and see what comes. That’s how a [one-to-one lesson with me](/contact/) begins, by video and on request: a card in the first ten minutes, the explanation after.
+The best way to find out what kind of reader you are is to put a card in front of you and someone across the table, and see what comes. If that chair is empty, [here’s where to find someone to fill it](/blog/where-to-find-people-to-read-for/).

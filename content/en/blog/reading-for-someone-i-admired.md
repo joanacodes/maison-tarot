@@ -79,4 +79,4 @@ And an honest limit. A harsh chart isn’t a verdict on a person. Astrology held
 
 Ask first, and mean it: they can say no, and they can stop you at any point. Decide in advance that you’re not there to impress them. And before you say the hard thing, find its other half — the way they carry it — so that what you hand them is the whole picture, not only the weight.
 
-Why Saturn, Lilith and Chiron held so well when I tested them, and how to check your own, is the subject of [a separate piece on those three placements](/blog/saturn-lilith-chiron/). As for putting hard things into kind words with someone watching, you can practise it out loud with me, just the two of us or in a group: I give [lessons by video](/contact/) on request, and a one-to-one lesson lasts an hour.
+Why Saturn, Lilith and Chiron held so well when I tested them, and how to check your own, is the subject of [a separate piece on those three placements](/blog/saturn-lilith-chiron/). As for putting hard things into kind words, practise it out loud with someone who’s agreed to be read, and keep [the advice on readings that land too hard](/blog/reading-lands-too-hard/) close by.

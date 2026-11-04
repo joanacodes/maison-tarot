@@ -78,4 +78,4 @@ Set the Six of Swords and the [Ace of Pentacles](/library/tarot-cards/ace-of-pen
 
 The boat heading for the far bank, then the coin over the garden: “You’re coming out of a hard stretch, and on the other side there’s something solid waiting for you, something you can hold.”
 
-Two questions check it: “Are you in the middle of leaving something? Is there something new and concrete on the other side?” If they aren’t leaving anything, the sentence missed, and that’s information too. [The free events](/events/) put readings like this one before an audience, with sitters drawn at random.
+Two questions check it: “Are you in the middle of leaving something? Is there something new and concrete on the other side?” If they aren’t leaving anything, the sentence missed, and that’s information too. How a miss like that gets counted, without rescuing it, is on [the method page](/method/#count).

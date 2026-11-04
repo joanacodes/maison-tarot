@@ -1,6 +1,6 @@
 ---
 title: "Le tarot doit-il être gratuit ? Ce qui arrive quand une pratique devient un produit"
-description: "Le tarot doit-il être gratuit ? Faire payer n’a rien de honteux, mais l’argent change une pratique. Ce qui dérive, et pourquoi je vends des cours, pas des tirages."
+description: "Le tarot doit-il être gratuit ? Faire payer n’a rien de honteux, mais l’argent change une pratique. Ce qui dérive, et pourquoi je n’ai jamais vendu de tirage."
 translationKey: "post-tarot-and-capitalism"
 type: blog
 date: 2026-10-24
@@ -9,9 +9,9 @@ tags: ["tarot gratuit", "payer un tirage de tarot", "tarot et argent", "tarologu
 image: "covers/tarot-and-capitalism.jpg"
 imageAlt: "Un jeu de tarot fermé et quelques pièces de monnaie posés côte à côte sur une table en bois."
 imagePrompt: "A closed tarot deck and a few coins side by side on a plain wooden table. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Le tarot n’a pas à être gratuit, et faire payer un tirage n’a rien de malhonnête : le temps, la formation et l’attention d’une personne qui lit sont du travail. Ce qui change quand une pratique devient un produit, c’est ce qu’elle récompense. Un produit vit des visites répétées, des options et des questions les plus demandées, qui sont souvent les plus risquées. Le gratuit n’est pas pur pour autant : il peut servir d’appât. Ma réponse : mes revenus viennent des cours, et les tirages restent gratuits, réservés aux événements, pour que rien ne me pousse à faire revenir qui que ce soit."
+summary: "Le tarot n’a pas à être gratuit, et faire payer un tirage n’a rien de malhonnête : le temps, la formation et l’attention d’une personne qui lit sont du travail. Ce qui change quand une pratique devient un produit, c’est ce qu’elle récompense. Un produit vit des visites répétées, des options et des questions les plus demandées, qui sont souvent les plus risquées. Le gratuit n’est pas pur pour autant : il peut servir d’appât. Ma réponse : je n’ai jamais vendu un tirage, pour que rien ne me pousse à faire revenir qui que ce soit."
 ---
-Non, le tarot n’a pas à être gratuit, et quelqu’un qui fait payer ses tirages ne fait rien de mal. Toute peine mérite salaire : le temps, la formation et l’attention sont du travail. Ce qui m’intéresse, c’est ce que l’argent fait à une pratique quand elle devient un produit — il change les choses en douce, même chez des gens bien — et pourquoi j’ai fini par vendre des cours et donner les tirages.
+Non, le tarot n’a pas à être gratuit, et quelqu’un qui fait payer ses tirages ne fait rien de mal. Toute peine mérite salaire : le temps, la formation et l’attention sont du travail. Ce qui m’intéresse, c’est ce que l’argent fait à une pratique quand elle devient un produit — il change les choses en douce, même chez des gens bien — et pourquoi je n’ai jamais vendu un seul tirage.
 
 ## Pourquoi on dit que le tarot devrait être gratuit {#pourquoi-gratuit}
 
@@ -51,17 +51,15 @@ La gratuité a ses propres pièges. Un tirage gratuit est souvent le premier cou
 
 Le gratuit peut aussi épuiser la personne qui lit, à force de tirer les cartes pendant des heures pour des gens qui ne pensent pas à lui demander comment elle va.
 
-Et je vais être honnête sur mes propres événements. Les tirages y sont gratuits, mais ils sont aussi une façon de me rencontrer avant de me demander un cours, et je parle des cours exactement une fois, à la fin. Un tirage gratuit chez Maison Tarot fait donc bien partie d’une activité commerciale, mais d’une activité qui ne vend pas de tirages.
+Lire gratuitement, j’ai pu me le permettre. Tout le monde n’a pas cette possibilité, et juger quelqu’un qui ne l’a pas serait injuste.
 
-Je peux me le permettre parce que les cours, eux, sont payants. Tout le monde n’a pas cette possibilité, et juger quelqu’un qui ne l’a pas serait injuste.
+## Ma réponse : ne pas vendre de tirages {#ma-reponse}
 
-## Ma réponse : les cours payants, les tirages gratuits {#ma-reponse}
+Je n’ai jamais fait payer un tirage : les quelque trois cents que j’ai faits entre 2020 et 2023, pour des inconnus, étaient gratuits.
 
-Je vends des cours, par visio et à la demande, à une personne seule pendant soixante minutes ou à un groupe. Les tirages, eux, ont lieu aux événements gratuits, tirés au sort, devant tout le monde.
+Toujours pour une question d’intérêt. Une pratique qui vit des tirages a besoin qu’on revienne pour des tirages. L’enseignement, lui, réussit quand vous repartez plus capable, et que vous pouvez davantage vous passer de moi. Et sur un tirage gratuit, dire « celui-là est raté » ne me coûtait rien, alors je le disais à chaque fois.
 
-Toujours pour une question d’intérêt. Une pratique qui vit des tirages a besoin qu’on revienne pour des tirages. Une pratique qui vit de l’enseignement, elle, réussit quand vous repartez plus capable, et que vous pouvez davantage vous passer de moi. Et à un événement gratuit, dire « celui-là est raté » ne me coûte rien, alors je le dis à chaque fois.
-
-J’ai détaillé à part [ce qui est payant chez moi, et ce qui ne l’est pas](/fr/blog/ce-que-je-fais-payer/). Pour comparer des tarologues payants, voyez [ce qui se cache dans le prix d’un tirage](/fr/blog/prix-tirage-tarot/).
+Pour comparer des tarologues payants, voyez [ce qui se cache dans le prix d’un tirage](/fr/blog/prix-tirage-tarot/).
 
 ## Reconnaître un tirage payant honnête {#tirage-payant-honnete}
 
@@ -74,4 +72,4 @@ Si vous préférez payer quelqu’un — et beaucoup de bons tarologues font pay
 5. La séance se termine sans suspense.
 6. Personne ne vous annonce que vous avez « quelque chose sur vous » que lui seul peut retirer.
 
-Les [soirées de tirage gratuites](/fr/evenements/) montrent à quoi ressemble un tirage quand rien n’est à vendre derrière. Les personnes que j’y lis ne me disent rien avant que je commence, et vous pourrez compter mes ratés avec moi.
+Pour voir à quoi ressemble un tirage quand rien n’est à vendre derrière, [la méthode](/fr/methode/) décrit les miens : la personne ne me disait rien avant que je commence, et chaque raté était compté.

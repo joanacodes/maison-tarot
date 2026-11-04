@@ -73,4 +73,4 @@ Three pulls before lunch on the same worry isn't practice. It's looking for reas
 
 ## What to do in month two {#month-two}
 
-Pick the one mistake on this list you recognise most, and change only that for a month. Keep the notebook going. And if you're wondering how long the whole thing takes, I've written [an honest timeline](/blog/how-long-to-learn-tarot/): first readings in minutes, fluency in months. If you'd rather practise on people who'll tell you nothing, that's what the [free events](/events/) are for.
+Pick the one mistake on this list you recognise most, and change only that for a month. Keep the notebook going. And if you're wondering how long the whole thing takes, I've written [an honest timeline](/blog/how-long-to-learn-tarot/): first readings in minutes, fluency in months. If you'd rather practise on people who'll tell you nothing, start with [the places I found mine](/blog/where-to-find-people-to-read-for/).

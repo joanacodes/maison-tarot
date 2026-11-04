@@ -65,4 +65,4 @@ The log also shows something no single reading can: how often you reach for the 
 
 Take any notebook, the cheap kind is fine, and rule the line tonight. Find ten people who'll sit down without explaining anything, read for each, fill both columns, mark each one, and count. Ten is enough to see what you do when you miss.
 
-If you don't know who to read for yet, here's [where I found people who'd tell me nothing](/blog/where-to-find-people-to-read-for/). Readings get checked in front of everyone at the [free events](/events/), too: the people read say what held, and we compare.
+If you don't know who to read for yet, here's [where I found people who'd tell me nothing](/blog/where-to-find-people-to-read-for/).

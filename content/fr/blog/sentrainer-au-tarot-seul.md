@@ -63,4 +63,4 @@ Deux colonnes, comme pour n’importe quel tirage : à gauche ce que vous avez d
 
 Seul, vous n’entendrez jamais « mais comment vous savez ça ? » — puisque vous le saviez. La vraie vérification, c’est quelqu’un qui ne vous dit rien et qui confirme, ou non, après coup. C’est le seul moment qui vous montre si vous lisiez ou si vous vous souveniez.
 
-Entraînez-vous seul aussi longtemps que vous voulez, et quand vous vous sentirez prêt, trouvez quelqu’un. J’ai rassemblé [les endroits où j’ai trouvé mes premiers volontaires](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/). Et si vous avez envie d’une salle pleine de gens qui veulent aussi s’entraîner, les [événements gratuits](/fr/evenements/) sont un bon premier pas.
+Entraînez-vous seul aussi longtemps que vous voulez, et quand vous vous sentirez prêt, trouvez quelqu’un. J’ai rassemblé [les endroits où j’ai trouvé mes premiers volontaires](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).

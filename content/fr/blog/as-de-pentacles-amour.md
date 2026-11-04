@@ -63,4 +63,4 @@ Près du Deux de Coupes, l’émotion trouve un plancher : un lien qui a du soli
 
 Notez trois choses sur lesquelles votre relation — ou votre vie, si vous êtes célibataire — repose vraiment aujourd’hui. Puis ajoutez-en une que vous aimeriez construire, en termes concrets : un jour, une habitude, un lieu. Gardez la liste et relisez-la dans un mois.
 
-Si vous avez envie d’essayer de lire des cartes comme celle-ci avec d’autres personnes, demandez-moi un [cours en groupe](/fr/contact/) ; pour regarder d’abord, les [événements gratuits](/fr/evenements/), en ligne, sont un bon point de départ.
+Si vous avez envie d’essayer de lire des cartes comme celle-ci pour d’autres personnes, [voici où en trouver qui acceptent de ne rien vous dire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) ; pour vous exercer d’abord seul, [le parcours gratuit](/fr/apprendre-le-tarot/) enseigne les clés de lecture utilisées ici, le nombre et l’élément compris.

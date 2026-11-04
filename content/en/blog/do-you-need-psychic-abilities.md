@@ -43,6 +43,6 @@ I'm not saying nobody has unusual perception. I've had experiences I can't expla
 
 ## No Chosen Ones {#no-chosen-ones}
 
-It's a Maison Tarot principle and it's the reason I teach rather than read. If reading required a gift, teaching it would be fraud. It doesn't, so I teach it, and I count what my students do the same way I count what I do. Their notebooks look like mine.
+It's a Maison Tarot principle and it's the reason I teach rather than read. If reading required a gift, teaching it would be fraud. It doesn't, so I teach it, and I've counted what the people I taught managed, the same way I count my own readings. Their notebooks look like mine.
 
-To see it done in front of other people, there are the [free events](/events/): if you're drawn, you'll be read, in about ten minutes. No gift required, and none granted.
+To try it on other people, you need a few who'll [say nothing before you read](/blog/the-silence-rule/), and I've gathered [where to find them](/blog/where-to-find-people-to-read-for/). No gift required, and none granted.

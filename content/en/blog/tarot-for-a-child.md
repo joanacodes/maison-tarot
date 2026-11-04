@@ -9,11 +9,11 @@ tags: ["tarot for children", "reading tarot for a child", "tarot and kids", "tar
 image: "covers/tarot-for-a-child.jpg"
 imageAlt: "A child’s hand and an adult’s hand laying picture cards side by side on a wooden floor, seen from above"
 imagePrompt: "A child’s small hand and an adult’s hand laying tarot cards side by side on a wooden floor, seen from above, no faces in frame. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "You can share tarot with a child, and one approach that works well is to play with the pictures rather than give a reading. The Rider-Waite-Smith cards are made for describing and making up stories. A reading — telling someone what is going on in their life or what might come — carries a weight a child doesn’t need, and at Maison Tarot readings are for adults only. If you play at home, ask first, let the child stop whenever they like, keep a parent in the loop, and teach one thing before any meaning: the cards decide nothing."
+summary: "You can share tarot with a child, and one approach that works well is to play with the pictures rather than give a reading. The Rider-Waite-Smith cards are made for describing and making up stories. A reading — telling someone what is going on in their life or what might come — carries a weight a child doesn’t need, and Maison Tarot itself is for adults. If you play at home, ask first, let the child stop whenever they like, keep a parent in the loop, and teach one thing before any meaning: the cards decide nothing."
 ---
 You can share tarot with a child; a reading is another matter. One approach that works well is to keep to play: the pictures of the Rider-Waite-Smith deck are made for telling stories, and describing them is a real skill at any age. What a child doesn’t need is someone telling them what is about to happen in their life.
 
-At Maison Tarot, readings are for adults only. So this page is for the parent, aunt or friend holding the deck at home.
+Maison Tarot is written for adults. So this page is for the parent, aunt or friend holding the deck at home.
 
 ## Playing with the cards or reading for a child? {#play-or-reading}
 
@@ -35,7 +35,7 @@ The same goes for drawing cards about a child from a distance, about your son wh
 
 ## Is there a right age? {#age}
 
-For readings at Maison Tarot, the age is eighteen. For play at home, a single number helps less than you’d think, because children differ so much. Rather than an age, it can help to ask three things:
+For a reading, my line is eighteen. For play at home, a single number helps less than you’d think, because children differ so much. Rather than an age, it can help to ask three things:
 
 - Can they say no, and be heard?
 - Do they understand that a picture is a story, not an announcement?

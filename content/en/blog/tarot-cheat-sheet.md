@@ -73,7 +73,7 @@ The Three of Swords: three blades through one red heart, and rain falling from a
 
 ## Reading a card you've never seen {#unknown-card}
 
-My [lessons](/contact/), by video and on request, for one person or a group, start here: within minutes, you read a card you don't know. Nearly everyone manages it. Here's how to do it at home.
+This is where I'd have anyone start: within minutes, you read a card you don't know. Nearly everyone manages it. Here's how to do it at home.
 
 1. Go through the deck and put aside the cards you already feel you know.
 2. Draw one from what's left. Cover its name with your thumb.

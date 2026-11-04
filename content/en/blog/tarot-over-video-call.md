@@ -43,7 +43,7 @@ Not the reading itself, usually. The setting.
 
 ## Group calls and lives {#group-calls}
 
-Some of my readings were done in front of others: in group calls, and during a live. Someone I read during a live later left me a review on Facebook. The format is still the same: they tell me nothing, I say what comes, they say whether it landed. That’s how my free online events work today.
+Some of my readings were done in front of others: in group calls, and during a live. Someone I read during a live later left me a review on Facebook. The format is still the same: they tell me nothing, I say what comes, they say whether it landed.
 
 At the far end of distance there’s the pick-a-card video, recorded by someone who has never met you. One of those made me sob, because it put words on my situation for the first time. I wrote about [whether pick-a-card readings work](/blog/do-pick-a-card-readings-work/), and where they fall short.
 
@@ -55,6 +55,6 @@ At the far end of distance there’s the pick-a-card video, recorded by someone 
 4. Keep a straight face if you can; react at the end.
 5. Write down what was said. Confirmations sometimes come days later.
 
-I teach over video whenever someone [asks me for a lesson](/contact/), either one to one, for sixty minutes, or in a group. It isn’t a reading, it’s practice: you read the card, I tell you where you were right and where you weren’t, then I teach the lenses. If you want to see what a screen does to a reading, reading through one yourself is a good way to find out.
+If you want to see what a screen does to a reading, reading through one yourself is a good way to find out.
 
 And if you’re learning and need people to practise on, online is where I found mine, through a Discord group, Facebook groups and a pen-pal app. I’ve written up [where to find people to read for](/blog/where-to-find-people-to-read-for/), people who will happily tell you nothing.

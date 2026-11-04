@@ -50,4 +50,4 @@ Switch off the three on the sitter’s side — apply the neighbour test, count,
 3. Of what's left, mark what the person confirmed and what they didn't.
 4. Do this for ten readings before you form an opinion about yourself.
 
-The first time you do it, the accuracy you *felt* and the accuracy you *scored* will be far apart. That gap is the most useful thing a beginner can see, and almost nobody looks at it. If you'd rather do this with someone watching, the [free events](/events/) are where I still do it in public, notebook open.
+The first time you do it, the accuracy you *felt* and the accuracy you *scored* will be far apart. That gap is the most useful thing a beginner can see, and almost nobody looks at it. If you'd like to see that kind of count kept over hundreds of readings, [my method](/method/) shows mine.

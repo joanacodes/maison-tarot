@@ -85,4 +85,4 @@ Que feriez-vous du Six de Bâtons à côté du Quatre de Coupes ? Prenez-le comm
 
 Après le triomphe, l’ennui sous l’arbre : « Une réussite récente a été remarquée autour de vous. Mais à l’intérieur, ce n’est pas ce que vous imaginiez — quelque chose vous laisse à plat, et vous passez peut-être à côté d’une nouvelle proposition à cause de ça. »
 
-Je demande ensuite si la phrase touche juste. Si oui, la question utile, c’est ce que la personne attendait de ce succès. Si aucune réussite récente ne lui vient, je l’inscris comme un raté. Pour travailler des paires comme celle-ci à votre rythme, avec moi en face, demandez un [cours particulier en visio](/fr/contact/).
+Je demande ensuite si la phrase touche juste. Si oui, la question utile, c’est ce que la personne attendait de ce succès. Si aucune réussite récente ne lui vient, je l’inscris comme un raté. Pour travailler des paires comme celle-ci à votre rythme, [le parcours gratuit](/fr/apprendre-le-tarot/) donne les clés une par une.

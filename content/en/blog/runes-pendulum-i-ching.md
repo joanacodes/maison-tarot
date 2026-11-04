@@ -64,4 +64,4 @@ An honest limit: I've counted my tarot readings, and I've never counted runes, p
 
 ## Read a picture with someone watching {#next-step}
 
-If pictures are your tool, the fastest way to find out is to read one in front of other people. At the [free events](/events/), cards are drawn at random and read aloud, and you can try your first one there.
+If pictures are your tool, the fastest way to find out is to read one aloud for someone else; [here's where to look for that someone](/blog/where-to-find-people-to-read-for/).

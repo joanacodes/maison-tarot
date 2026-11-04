@@ -1,6 +1,6 @@
 ---
 title: "Should tarot be free? What happens when a practice becomes a product"
-description: "Should tarot be free? A fair look at charging for readings, what money changes once a practice becomes a product, and why I sell lessons and give readings away."
+description: "Should tarot be free? A fair look at charging for readings, what money changes once a practice becomes a product, and why I’ve never sold a reading myself."
 translationKey: "post-tarot-and-capitalism"
 type: blog
 date: 2026-10-24
@@ -9,9 +9,9 @@ tags: ["should tarot be free", "paying for a tarot reading", "tarot and money", 
 image: "covers/tarot-and-capitalism.jpg"
 imageAlt: "A closed tarot deck and a few coins side by side on a plain wooden table."
 imagePrompt: "A closed tarot deck and a few coins side by side on a plain wooden table. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Tarot doesn’t have to be free, and charging for a reading isn’t wrong: a reader’s time, training and attention are work. What changes when a practice becomes a product is the incentive. A product rewards repeat visits, add-ons and the questions people most want answered, which are often the ones where a wrong word does most harm. Free isn’t automatically pure either; it can be a hook. My own answer is to sell lessons and give readings away at free events, so nothing pays me to keep anyone coming back."
+summary: "Tarot doesn’t have to be free, and charging for a reading isn’t wrong: a reader’s time, training and attention are work. What changes when a practice becomes a product is the incentive. A product rewards repeat visits, add-ons and the questions people most want answered, which are often the ones where a wrong word does most harm. Free isn’t automatically pure either; it can be a hook. My own answer has been never to sell a reading: the ones I counted were free, so nothing paid me to keep anyone coming back."
 ---
-No, tarot doesn’t have to be free, and a reader who charges isn’t doing anything wrong. Time, training and attention are work, and work gets paid. What I want to look at is what money does to a practice once it becomes a product — because it changes things quietly, even for kind people — and why I ended up selling lessons and giving readings away.
+No, tarot doesn’t have to be free, and a reader who charges isn’t doing anything wrong. Time, training and attention are work, and work gets paid. What I want to look at is what money does to a practice once it becomes a product — because it changes things quietly, even for kind people — and why I’ve never put a price on a reading.
 
 ## Why people say tarot should be free {#why-free}
 
@@ -53,17 +53,15 @@ Free has its own traps. Plenty of sales start with a reading that costs nothing:
 
 Free can also wear out the reader, especially the generous ones who end up reading for hours for people who don’t think to ask how they are.
 
-And I’ll be honest about my own events. The readings there are free, but the events are also a way for people to meet me before they ask for a lesson. A free reading at Maison Tarot is still part of a business; it’s a business that doesn’t sell readings.
+I could keep my readings free because I never lived on them. Not every reader has that option, and judging one who doesn’t would be unfair.
 
-I can afford that because lessons pay. Not every reader has that option, and judging one who doesn’t would be unfair.
+## My answer: no price on a reading {#my-answer}
 
-## My answer: lessons paid, readings free {#my-answer}
+I’ve never sold a reading. The ones I counted, about 300 between 2020 and 2023, were given to strangers for free.
 
-What I sell is teaching: one-to-one lessons by video, sixty minutes each, and group lessons, all given on request. Readings happen at free events, drawn at random, in front of everyone.
+The reason is the incentive again. If readings paid my rent, I’d depend on people coming back for more of them. With no price attached, saying “that’s a miss” cost me nothing, so I said it every time.
 
-The reason is the incentive again. If readings paid my rent, I’d depend on people coming back for more of them. Lessons work the other way: they’ve done their job when a student needs me less. And at a free event, saying “that’s a miss” costs me nothing, so I say it every time.
-
-I’ve set out [what I’m paid for, and what costs you nothing](/blog/what-i-charge-for/) elsewhere, so I’ll skip it here. If you’re comparing paid readers instead, [what goes into the price of a reading](/blog/tarot-reading-price/) is the companion to this page.
+If you’re comparing paid readers instead, [what goes into the price of a reading](/blog/tarot-reading-price/) is the companion to this page.
 
 ## How to recognise a fair paid reading {#fair-paid-reading}
 
@@ -76,4 +74,4 @@ If you’d rather pay a reader — and plenty of good readers charge — here’
 5. The session ends without a cliffhanger.
 6. Nobody tells you something is “on you” that only they can remove.
 
-A reading with nothing to buy at the end is what the [free events](/events/) offer. The people I read there tell me nothing first, and you can count my misses with me.
+A reading with nothing to buy at the end is the one you learn to give yourself. [The course](/learn-tarot/) for that is free.

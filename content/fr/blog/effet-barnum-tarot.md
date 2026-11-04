@@ -100,4 +100,4 @@ Vous n’avez pas besoin de croire mes chiffres : voici comment obtenir les vôt
 4. Sur les phrases survivantes, notez lesquelles ont été confirmées, et lesquelles non.
 5. Faites-le dix fois avant de tirer la moindre conclusion sur vous-même.
 
-Mettre côte à côte l’impression d’avoir vu juste et le score inscrit sur le papier, voilà ce qu’un lecteur peut s’offrir de plus utile. Vous pouvez aussi regarder ces vérifications en direct, à [un de mes événements gratuits](/fr/evenements/) : le hasard désigne les personnes lues, et chaque lecture est comparée à la fin.
+Mettre côte à côte l’impression d’avoir vu juste et le score inscrit sur le papier, voilà ce qu’un lecteur peut s’offrir de plus utile. Pour un premier essai sans personne en face, chaque carte du [Jeu](/fr/bibliotheque/cartes-tarot/) se termine sur un exemple de tirage : passez ses phrases au test du voisin.

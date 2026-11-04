@@ -51,4 +51,4 @@ La scène de Cléo voit juste sur un autre point. Elle attend un résultat médi
 
 ## Et ensuite {#et-ensuite}
 
-La Mort fait partie des quatre lames qui font le plus peur, avec la Tour, le Diable et le Dix d’Épées. J’ai consacré un article à [ces quatre lames et à leur face moins sombre](/fr/blog/cartes-tarot-qui-font-peur/). Quant à la Mort tirée pour de vrai, devant quelqu’un qui ne m’a rien dit avant, c’est aux [événements gratuits](/fr/evenements/) qu’on la voit sortir.
+La Mort fait partie des quatre lames qui font le plus peur, avec la Tour, le Diable et le Dix d’Épées. J’ai consacré un article à [ces quatre lames et à leur face moins sombre](/fr/blog/cartes-tarot-qui-font-peur/). Quant à la Mort tirée pour de vrai, devant quelqu’un qui ne vous a rien dit avant, elle se lit comme les autres lames : par ce que montre le dessin, puis par ses clés, et c’est ce que vous apprend [le parcours gratuit](/fr/apprendre-le-tarot/).

@@ -13,7 +13,7 @@ summary: "Les tarologues ne croient pas tous à la même chose, et « y croire �
 ---
 Certains oui, d’autres non, et beaucoup entre les deux. « Y croire » recouvre plusieurs questions à la fois, et les tarologues ne répondent pas pareil à chacune. Voici comment je découperais la question, où je me situe sur chaque morceau, et ce que je demanderais plutôt à un tarologue.
 
-Je dois dire d’où je parle. On me paie pour enseigner le tarot, pas pour le lire ; mes lectures sont gratuites, pendant les événements. Je suis donc professionnelle à ma façon, et vous pouvez peser ma réponse en le sachant.
+Je dois dire d’où je parle. Je ne vends ni lectures ni enseignement ; les trois cents lectures que j’ai faites pour des inconnus étaient gratuites. Vous pouvez peser ma réponse en le sachant.
 
 ## « Y croire », c’est plusieurs questions {#plusieurs-questions}
 
@@ -59,4 +59,4 @@ Demandez plutôt : comment vérifiez-vous ? Comptez-vous vos ratés ? Me demande
 
 Non. Je n’y croyais pas. Vous pouvez venir en sceptique, lire pour quelqu’un qui ne vous dit rien, et noter ce qui se passe. Si vous voulez savoir ce que la croyance change dans une lecture, et ce qu’elle ne change pas, voyez [s’il faut y croire pour que ça marche](/fr/blog/faut-il-croire-au-tarot/).
 
-Ou venez à un des [événements gratuits](/fr/evenements/), et regardez les bras croisés. Personne ne vous en voudra.
+Ou lisez d’abord [la Méthode](/fr/methode/), les bras croisés. Personne ne vous en voudra.

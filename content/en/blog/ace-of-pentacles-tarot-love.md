@@ -63,4 +63,4 @@ Next to Death, the harvest and the seed in the same spread: something has ended,
 
 Write down three things your relationship — or your life, if you’re single — is actually built on today. Then add one thing you’d like to build, in concrete terms: a day, a habit, a place. Keep the list, and look at it again in a month.
 
-Reading a card this way flows better with others around the table; the [free events](/events/) give you exactly that.
+Reading a card this way flows better with others around the table. If yours is empty for now, I’ve listed [where to look for people willing to be read](/blog/where-to-find-people-to-read-for/).

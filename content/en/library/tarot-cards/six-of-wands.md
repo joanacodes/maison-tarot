@@ -84,4 +84,4 @@ What would you make of the Six of Wands next to the Four of Cups? Treat it as a 
 
 The procession and the folded arms come together like this: “You’ve had a success recently, and people noticed. But inside it doesn’t feel the way you imagined — something about it leaves you flat, and you might be missing a new offer because of it.”
 
-Then I’d ask whether it lands. If it does, the useful question is what they hoped the success would give them. If there’s been no recent win, or it felt every bit as good as they hoped, I note a miss. Working through pairs like this at your own pace is what a one-to-one lesson is for. I give them [by video, on request](/contact/).
+Then I’d ask whether it lands. If it does, the useful question is what they hoped the success would give them. If there’s been no recent win, or it felt every bit as good as they hoped, I note a miss. To work through pairs like this at your own pace, [the course](/learn-tarot/) gives you the lenses one at a time.

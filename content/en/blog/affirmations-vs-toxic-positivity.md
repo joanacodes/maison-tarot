@@ -68,4 +68,4 @@ An example. [The Eight of Swords](/library/tarot-cards/eight-of-swords/), in my 
 
 The honest limit: affirmations don’t change your circumstances, and they don’t replace a person. If a feeling is too heavy to sit beside any sentence, that’s [a door for a therapist](/disclaimers/#therapy), not a failure of your positivity.
 
-To hear the plus and the minus of a card said out loud to a real person, come to one of the [free online events](/events/), where a few people drawn at random are read in front of everyone. Listening is a good way to learn how a hard thing can be said kindly.
+To hear the plus and the minus of a card said out loud to a real person, say them yourself, to a friend who has agreed to be read. Giving both halves is a good way to learn how a hard thing can be put kindly; [sharing bad news in a reading](/blog/bad-news-tarot-reading/) takes that further.

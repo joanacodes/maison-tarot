@@ -5,7 +5,7 @@ translationKey: "post-how-to-teach-tarot"
 type: blog
 date: 2026-10-24
 categories: ["Pour les tarologues"]
-tags: ["enseigner le tarot", "apprendre le tarot à un ami", "cours de tarot", "cours particulier de tarot", "tarot pour débutants", "apprendre le tarot sans par cœur"]
+tags: ["enseigner le tarot", "apprendre le tarot à un ami", "règle du silence", "clés de lecture", "tarot pour débutants", "apprendre le tarot sans par cœur"]
 image: "covers/how-to-teach-tarot.jpg"
 imageAlt: "Deux personnes à une table de cuisine vues de dos, l’une tient une carte, l’autre en montre un détail du doigt"
 imagePrompt: "Two people at a kitchen table seen from behind over their shoulders, one holding up a single tarot card while the other points at a detail on it. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
@@ -27,7 +27,7 @@ Commencez par une carte, pas par l’histoire du tarot ni par les 78 significati
 
 Puis laissez parler, sans corriger. Imaginons qu’on regarde le Trois de Coupes et qu’on vous dise : « des amies qui fêtent quelque chose qui est déjà fini ». C’est une lecture. Le contexte, vous pourrez l’ajouter plus tard ; la confiance que vous retirez en corrigeant la première phrase, vous ne la rendrez pas.
 
-C’est ainsi que commencent mes cours : [une carte dès les premières minutes](/fr/blog/premieres-minutes-atelier-tarot/), l’explication après. Ceux qui apprennent la signification d’abord ont tendance à la réciter, comme une poésie apprise par cœur à l’école. Ceux qui regardent d’abord ont tendance à lire.
+C’est ainsi que j’ai fait commencer mes proches : [une carte dès les premières minutes](/fr/blog/apprendre-a-lire-le-tarot-debutant/), l’explication après. Ceux qui apprennent la signification d’abord ont tendance à la réciter, comme une poésie apprise par cœur à l’école. Ceux qui regardent d’abord ont tendance à lire.
 
 Ensuite, avancez par paliers : d’abord la carte quotidienne, jusqu’à ce qu’elle devienne familière, ensuite des tirages de trois, et seulement après des tirages plus longs. Dites tôt que deux élèves devant la même image n’y liront pas forcément la même chose, et que le même élève peut la lire autrement le lendemain. Ça évite bien des inquiétudes sur la « bonne » réponse.
 
@@ -68,4 +68,4 @@ Enseignez-les avant que la pratique ne devienne une habitude, parce qu’elles s
 
 Si vous initiez une amie ce week-end, commencez par une carte et les trois questions ci-dessus, et laissez-vous trois essais avant de conclure quoi que ce soit. Quand vos élèves auront besoin de personnes sur qui s’exercer, vous pouvez [organiser ensemble une soirée de tirages gratuits en ligne](/fr/blog/soiree-tirage-gratuit/).
 
-Mon enseignement, vu de l’intérieur, tient en deux choses : [le parcours gratuit](/fr/apprendre-le-tarot/), qui prend les clés de lecture une à une, et des [cours en visio](/fr/contact/), seul à seul pendant soixante minutes ou en groupe, que je donne quand on me les demande.
+Mon enseignement, vu de l’intérieur, tient en deux choses : [le parcours gratuit](/fr/apprendre-le-tarot/), qui prend les clés de lecture une à une, et [le Jeu](/fr/bibliotheque/cartes-tarot/), qui les applique aux 78 cartes.

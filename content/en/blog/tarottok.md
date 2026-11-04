@@ -39,4 +39,4 @@ Where the critics go wrong is in blaming the app for the funnels. Readings were 
 
 ## What I'd want TarotTok to be {#what-id-want}
 
-More of the formats nobody watches: card-a-day and card meanings, which are often decent. Fewer readings about someone else's heart. And more readers willing to say, on camera, that a pile didn't land. The [free events](/events/) are where I try it in public: people drawn at random, nothing said to me beforehand, and the notebook open.
+More of the formats nobody watches: card-a-day and card meanings, which are often decent. Fewer readings about someone else's heart. And more readers willing to say, on camera, that a pile didn't land. My own misses went into a notebook next to the hits, and [the method](/method/) shows how I counted both.

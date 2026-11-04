@@ -58,4 +58,4 @@ If one of the last three gives you pause, you don't have to leave anything. Step
 
 And if your circle is where you were first believed, hold on to that. Distance can be partial. You can keep the company and the kindness, and leave the parts that make you smaller at the door.
 
-As for me, I'd rather practise where both feet stay on the floor, and the [free events](/events/) are built that way: the readings are drawn at random, the person tells me nothing, and nobody in the room outranks anybody else.
+As for me, I'd rather practise where both feet stay on the floor: the person tells me nothing, the misses get counted, and nobody in the room outranks anybody else. [The method](/method/) is written down so anyone can check it.

@@ -73,4 +73,4 @@ Les manières du tarologue comptent tout autant, et elles sont un peu plus stric
 
 Avant : le consentement, le silence, pas d’absents. Pendant : un visage calme, demander avant de toucher, dire stop si besoin. Après : un retour honnête, pas de question répétée, votre propre décision.
 
-Pour observer ces bonnes manières avant de vous asseoir pour votre propre tirage, passez à l’un des [événements gratuits](/fr/evenements/) : les personnes que je lis y sont choisies au hasard, personne ne dit rien avant, et tout se confronte à la fin.
+Pour voir ces bonnes manières appliquées avant de vous asseoir pour votre propre tirage, [la Méthode](/fr/methode/) décrit comment je lis : la personne ne me dit rien avant, et tout se confronte à la fin.

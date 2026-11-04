@@ -139,4 +139,4 @@ What I don’t do is draw a third card to settle it. One more card muddies the r
 
 For a week, draw two cards each morning instead of one. Write the five steps in a line — number, element, colours, energy, sentence — and the sentence you’d say. In the evening, see whether the day agreed with it.
 
-If you’d rather learn alongside other people, come and watch combinations read live at the [free online events](/events/), where the person being read has told me nothing.
+For more pairs to practise on, each card in [The Deck](/library/tarot-cards/) ends with an example reading, and nearly all of them put a second card beside it.

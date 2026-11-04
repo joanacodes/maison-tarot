@@ -65,4 +65,4 @@ That's all. Two books, a guide, and a lot of cards on a lot of tables.
 
 ## Close the book, open the deck {#next-step}
 
-Tonight, draw one card and say what you see before you check a single meaning. Then read what the book says and notice where you agree. It’s also how I teach over video, to one person or a group, when someone [asks me for a lesson](/contact/): you read before you've been taught anything, and the explaining comes after — on purpose.
+Tonight, draw one card and say what you see before you check a single meaning. Then read what the book says and notice where you agree. That way you read before you've been taught anything, and the explaining comes after — on purpose.

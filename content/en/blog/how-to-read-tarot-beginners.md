@@ -66,7 +66,7 @@ Four things, none of them magic.
 5. Say it out loud, in plain words, to the person. Not "the Three of Cups means celebration" — "three people, cups raised, a lot of yellow: something got finished and it's being celebrated. Does that land?"
 6. Let them answer. If it doesn't land, say so, and don't rescue the reading. Write it down as a miss.
 
-That's it. The first time is strange, and the strangeness is the point. What you feel while you're doing it can't be described; it has to be experienced. It's why each [one-to-one lesson, given by video on request](/contact/), starts with a card in the first ten minutes and the explanation after.
+That's it. The first time is strange, and the strangeness is the point. What you feel while you're doing it can't be described; it has to be experienced.
 
 ## What not to do {#what-not-to-do}
 
@@ -85,4 +85,4 @@ When it doesn't — and by my count that's about one time in ten — you say "th
 
 One deck. One lens. Someone who tells you nothing. A notebook. And, before every card, the sentence that keeps you honest: *I'm about to talk nonsense.* You'll find out soon enough whether you were.
 
-If you'd rather try it with someone watching, that's what a [lesson](/contact/) is for. For your very first pull, step by step, see [how to do a tarot reading](/blog/how-to-do-a-tarot-reading/).
+For your very first pull, step by step, see [how to do a tarot reading](/blog/how-to-do-a-tarot-reading/).

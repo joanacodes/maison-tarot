@@ -62,4 +62,4 @@ Mais la date compte beaucoup moins que l’état dans lequel vous arrivez. Un ma
 4. Vous êtes prêt à entendre « celui-là est raté » sans reposer la question.
 5. Vous comptez prendre la décision vous-même, après.
 
-Quatre sur cinq, et c’est le bon moment. Je ne vends pas de tirages ; je les offre aux [événements gratuits](/fr/evenements/), où les personnes lues sont tirées au sort. Avant de venir, un petit guide des [bonnes manières d’un tirage](/fr/blog/savoir-vivre-tirage-tarot/) vous attend.
+Quatre sur cinq, et c’est le bon moment. Je ne vends pas de tirages, et je n’en propose plus ; pour apprendre à les faire vous-même, [le parcours gratuit](/fr/apprendre-le-tarot/) est là. Avant de vous asseoir, où que ce soit, un petit guide des [bonnes manières d’un tirage](/fr/blog/savoir-vivre-tirage-tarot/) vous attend.

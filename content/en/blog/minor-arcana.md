@@ -100,4 +100,4 @@ Start with the four Aces: one seed per element, and the easiest way to feel the 
 
 Each day, before you look anything up, describe the picture, then your impression of it, then whatever else comes to you. Then check its page.
 
-If you’d rather learn it in company, the [free online events](/events/) are the place to watch suits and numbers at work in real readings.
+If you’d rather learn it in company, [find someone to read for](/blog/where-to-find-people-to-read-for/): suits and numbers show their work best in a real reading.

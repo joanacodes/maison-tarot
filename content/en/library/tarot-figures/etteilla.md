@@ -59,7 +59,7 @@ Three habits many readers share come from his table: reversed cards with their o
 
 On reversals, I don’t learn a second list of 78 meanings. To me a reversal is the upright meaning gone sluggish or gone overboard; [my shortcut for reversed cards](/blog/reversed-tarot-cards/) shows how to read it that way.
 
-And one difference I’ll name plainly. Etteilla sold readings; that was his living, and plenty of honest readers are paid for their time today. My own choice is different: I teach, and the readings I give are free, drawn at random at [Maison Tarot events](/events/).
+And one difference I’ll name plainly. Etteilla sold readings; that was his living, and plenty of honest readers are paid for their time today. My own choice was different: I’ve never sold a reading, and the [roughly three hundred I counted](/blog/does-tarot-work-300-readings/) were all given to strangers for free.
 
 ## Sources {#sources}
 

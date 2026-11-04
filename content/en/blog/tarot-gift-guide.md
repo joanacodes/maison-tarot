@@ -41,7 +41,7 @@ A gift for someone who already reads is a different parcel, because they have th
 
 A second deck is the obvious choice. For someone who already reads the Rider-Waite-Smith comfortably, a Tarot de Marseille makes a good challenge: with no scenes on the numbered cards, they’ll find out how much the number and the element carry on their own. The Thoth, painted by Frieda Harris for Aleister Crowley, suits someone curious about symbols for their own sake. Ask first which one tempts them; readers often have a list.
 
-Other ideas that work: a fresh notebook, because the old one is always full; a book on the history of the cards rather than on their meanings; or an evening at one of the [free events](/events/), where readings are drawn at random and they can try reading for strangers. Collecting decks is a bit like collecting art, so if they collect, let them choose. A deck they picked themselves will get used.
+Other ideas that work: a fresh notebook, because the old one is always full; a book on the history of the cards rather than on their meanings; or an evening where they read for you and you tell them nothing first. If they’d like more strangers to practise on, pass on [where to find people to read for](/blog/where-to-find-people-to-read-for/). Collecting decks is a bit like collecting art, so if they collect, let them choose. A deck they picked themselves will get used.
 
 ## Is it all right to give someone their first deck? {#first-deck}
 

@@ -11,7 +11,7 @@ imageAlt: "A small wooden table with two chairs at the front of a plain room, ro
 imagePrompt: "A small wooden table with two chairs at the front of a plain room, several rows of empty chairs facing it, a deck of cards resting on the table. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
 summary: "When twenty people are watching, the cards don’t change, but three things do. Consent has to be given twice: to being read, and to being read in front of others. What’s said aloud needs sorting: the shape of the reading goes to the room, the private details go to the person, when they choose. And declining a question has to be kind enough that nobody feels told off in public. Nerves are normal: slow your voice, describe the card before you interpret it, and say a miss out loud."
 ---
-Reading in front of twenty people doesn't change the cards. It changes the room: who has agreed to what, what can be said out loud, and how calm you need to stay while your body, sometimes, isn't. I've read in public in Facebook lives and at Maison Tarot's free events, and here's what I keep in mind.
+Reading in front of twenty people doesn't change the cards. It changes the room: who has agreed to what, what can be said out loud, and how calm you need to stay while your body, sometimes, isn't. I've read in public in Facebook lives, and here's what I keep in mind.
 
 ## What an audience changes {#what-changes}
 
@@ -25,7 +25,7 @@ The silence rule helps more in public than anywhere else. The person gives no qu
 
 I always ask permission before reading someone, wherever we are. In public, consent comes twice: to being read at all, and to being read in front of others. A reading in front of others is a reading in front of others, so check that the person is comfortable with that before the first card.
 
-At Maison Tarot's events, people register and are drawn at random, so they've opted in. I still check at the table, in a sentence that makes saying no painless: "You're happy to be read here, with everyone listening? It's completely fine if not."
+Even when people have signed up and been drawn at random, so they've opted in, check again at the table, in a sentence that makes saying no painless: "You're happy to be read here, with everyone listening? It's completely fine if not."
 
 What I don't do is read someone in the audience who hasn't volunteered, even as a joke. An unasked-for reading is a bit like letting yourself into someone's bedroom. And someone caught unawares isn't open to it, so you'd glimpse a sliver of them and pass it off as the whole.
 
@@ -65,4 +65,4 @@ Your hands may shake, your heart may race, your voice may speed up. That's norma
 
 ## Before your first public reading {#before}
 
-Say the rules out loud at the start: the person says nothing about themselves first, these subjects stay off the table, misses happen and you'll say so, and anyone can stop at any moment. Then the room knows what to expect, and so do you. Watching one first helps, and any of the [free events](/events/) will show you; if you want to host your own, here's [how to run a free reading night online](/blog/free-tarot-event-online/).
+Say the rules out loud at the start: the person says nothing about themselves first, these subjects stay off the table, misses happen and you'll say so, and anyone can stop at any moment. Then the room knows what to expect, and so do you. If you'd like to host one, here's [how to run a free reading night online](/blog/free-tarot-event-online/).

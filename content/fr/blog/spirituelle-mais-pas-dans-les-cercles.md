@@ -58,4 +58,4 @@ Si l’une des trois dernières vous fait hésiter, rien ne vous oblige à parti
 
 Et si votre cercle est l’endroit où, pour la première fois, votre histoire a été crue, gardez ça précieusement. La distance peut être partielle. Vous pouvez garder la compagnie et la gentillesse, et laisser à la porte ce qui vous rapetisse.
 
-Pour ma part, je préfère pratiquer là où l’on garde les deux pieds par terre. Venez à l’un des [événements gratuits](/fr/evenements/) : les lectures sont tirées au sort, la personne ne me dit rien, et personne dans la salle n’est au-dessus de personne.
+Pour ma part, je préfère pratiquer là où l’on garde les deux pieds par terre. [La Méthode](/fr/methode/) dit comment je m’y prends : la personne ne me dit rien, et les ratés se comptent comme le reste.

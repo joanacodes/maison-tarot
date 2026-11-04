@@ -50,4 +50,4 @@ Trois choses.
 
 Vous n’avez rien à croire de tout ça. Lisez pour dix personnes qui gardent le silence, notez ce que vous avez dit et ce qu’elles ont confirmé, comptez. Si votre carnet ressemble au mien, vous comprendrez pourquoi je n’ai pas besoin de discuter de si ça marche. Sinon, écrivez-moi — un second carnet vaut plus qu’un second avis.
 
-Les [événements gratuits](/fr/evenements/) sont là où je le fais encore, devant les gens, carnet ouvert.
+Pour trouver vos dix personnes, [voici où j’ai trouvé les miennes](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).

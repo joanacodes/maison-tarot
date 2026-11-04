@@ -61,6 +61,6 @@ Aucune de ces questions n’écarte un certificat, ni ne le rend indispensable. 
 
 ## Par où commencer {#commencer}
 
-Pour être claire sur ma propre maison : Maison Tarot ne propose aucune formation et ne délivre aucun certificat. C’est un endroit pour apprendre, avec des leçons pour qui en veut et des événements de temps en temps.
+Pour être claire sur ma propre maison : Maison Tarot ne propose aucune formation et ne délivre aucun certificat. C’est un endroit pour apprendre, et tout y est gratuit.
 
-Avant de payer une formation, où qu’elle ait lieu, regardez le professeur lire. Les [événements gratuits](/fr/evenements/) que j’organise sont l’un des endroits où le faire : le hasard désigne les personnes lues, aucune ne me confie quoi que ce soit au préalable, et vous voyez une méthode à l’œuvre, à juger par vous-même. Et si vous êtes de l’autre côté de la table, en train de construire votre propre pratique, [le faire sans devenir un gourou](/fr/blog/pratique-sans-gourou/) est le complément de cette page.
+Avant de payer une formation, où qu’elle ait lieu, regardez le professeur lire. Ma propre façon de lire est publiée en entier, ratés compris, dans [la méthode](/fr/methode/) : jugez-la sur pièces. Et si vous êtes de l’autre côté de la table, en train de construire votre propre pratique, [le faire sans devenir un gourou](/fr/blog/pratique-sans-gourou/) est le complément de cette page.

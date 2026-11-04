@@ -64,4 +64,4 @@ Une limite honnête : j’ai compté mes lectures de tarot, jamais les runes, le
 
 ## Lire une image devant d’autres personnes {#etape-suivante}
 
-Si l’image est votre outil, le plus rapide pour le vérifier est d’en lire une devant d’autres personnes. Aux [événements gratuits](/fr/evenements/), les cartes sont tirées au hasard et lues à voix haute, et vous pouvez y faire votre première lecture.
+Si l’image est votre outil, le plus rapide pour le vérifier est d’en lire une devant d’autres personnes. Votre première lecture peut se faire dès aujourd’hui avec [le parcours gratuit](/fr/apprendre-le-tarot/), qui vous indique aussi où trouver ces personnes.

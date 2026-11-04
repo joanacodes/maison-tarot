@@ -53,7 +53,7 @@ Two readers can look at the same spread, see two different stories, and both exp
 
 After, not during. While the reading is happening, keep a quiet face and let them speak; reacting mid-way hands them information, and then neither of you knows what they really read. That’s the logic of the silence rule.
 
-Then soon after, while they can still write it down. In a group — at one of the [free online events](/events/), for example — talk about the reading, never about the person. Whatever the setting, this order works:
+Then soon after, while they can still write it down. In a group, talk about the reading, never about the person. Whatever the setting, this order works:
 
 1. “This landed:” and their sentence, word for word.
 2. “This didn’t:” and the part, plainly.

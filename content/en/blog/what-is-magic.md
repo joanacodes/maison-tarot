@@ -63,4 +63,4 @@ Keep a page at the back of your notebook for things you’ve seen happen and can
 
 Some entries will have found an ordinary explanation: a coincidence, a memory that tidied itself up, something you’d been told and forgot. Some won’t. Those stay on a shelf marked doubtful, in case one ever comes true and I can say I’d been warned.
 
-[Four theories of how tarot works](/blog/how-does-tarot-work/), and the one I don’t need, are a good next read. And to meet the unexplained first-hand, read one card for someone who’s told you nothing. That’s what happens at the [free events](/events/), with everyone watching and the misses said out loud.
+[Four theories of how tarot works](/blog/how-does-tarot-work/), and the one I don’t need, are a good next read. And to meet the unexplained first-hand, read one card for someone who’s told you nothing, and write down what they confirm. [The silence rule](/blog/the-silence-rule/) explains why their saying nothing is the point.

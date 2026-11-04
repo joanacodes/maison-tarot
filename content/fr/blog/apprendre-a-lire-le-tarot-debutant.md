@@ -66,7 +66,7 @@ Quatre choses, aucune n’est magique.
 5. Dites-le à voix haute, en mots simples, à la personne. Pas « le Trois de Coupes signifie la célébration » — « trois personnes, des coupes levées, beaucoup de jaune : quelque chose s’est terminé et on le fête. Ça vous parle ? »
 6. Laissez-la répondre. Si ça ne colle pas, dites-le, et ne sauvez pas la lecture. Notez-la comme ratée.
 
-C’est tout. La première fois est étrange, et l’étrangeté est le but. C’est pour ça que, dans mes cours, une carte arrive dès les premières minutes, et l’explication après.
+C’est tout. La première fois est étrange, et l’étrangeté est le but. C’est pour ça qu’il vaut mieux tirer la carte dès les premières minutes, et garder l’explication pour après.
 
 ## Ce qu’il ne faut pas faire {#ne-pas-faire}
 
@@ -85,4 +85,4 @@ Quand ça ne marche pas — et à mon décompte c’est environ une fois sur dix
 
 Un jeu. Une clé de lecture. Quelqu’un qui ne vous dit rien. Un carnet. Et, avant chaque carte, la phrase qui vous garde honnête : *je vais dire n’importe quoi.* Vous saurez bien assez vite si c’était le cas.
 
-Si vous préférez essayer avec quelqu’un qui regarde, c’est à ça que sert un [cours](/fr/contact/). Pour votre tout premier tirage, pas à pas, voyez [le tirage de tarot pas à pas](/fr/blog/tirage-de-tarot-pas-a-pas-premier-tirage/).
+Pour votre tout premier tirage, pas à pas, voyez [le tirage de tarot pas à pas](/fr/blog/tirage-de-tarot-pas-a-pas-premier-tirage/).

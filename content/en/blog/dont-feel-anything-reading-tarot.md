@@ -59,4 +59,4 @@ Some days nothing comes, and that's information too. Tired, worried, distracted:
 
 I can't promise you'll feel what I feel. Impressions come differently to everyone, and nothing here is proven; it's my experience, plus one thing I can count: of everyone I've taught to read, not one needed a fourth try. The feeling you're waiting for isn't the entry ticket. Saying what you see is.
 
-That's why, in [a one-to-one lesson with me by video](/contact/), an unfamiliar card is in front of you within minutes, and the explaining waits until you've spoken.
+So put a card you don't know in front of you, say what you see, and leave the explaining for afterwards. [One card a day](/blog/one-card-tarot-pull/) is enough to start.

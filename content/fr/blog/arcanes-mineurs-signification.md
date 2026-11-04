@@ -100,4 +100,4 @@ Commencez par les quatre As : une graine par élément, et la façon la plus dir
 
 Chaque jour, avant de chercher quoi que ce soit, décrivez ce qu’il y a sur la carte, ce que vous voyez et ce que vous recevez. Puis vérifiez sur sa page.
 
-Si vous préférez apprendre avec d’autres, les [webinaires gratuits](/fr/evenements/) avancent de la même manière : une heure en ligne sur une seule clé de lecture, et le temps des questions.
+Si vous préférez suivre un ordre tout tracé, [le parcours gratuit](/fr/apprendre-le-tarot/) avance de la même manière : une clé de lecture à la fois, chacune sur sa page.

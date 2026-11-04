@@ -63,4 +63,4 @@ And next to the Two of Cups, the second look brings two people back to the same 
 
 Split a page down the middle, as in my reading notebook: what was said on the left, what happened on the right. Fill it in for the relationship you’re reviewing, facts only. Then sit with it for a day before you act.
 
-Help reading what comes up in your own cards is what my [one-to-one hours by video](/contact/) offer, on request: sixty minutes in which you learn to read, rather than sixty in which I read for you.
+For help reading what comes up in your own cards, there’s [the free course](/learn-tarot/): it teaches you to read them, rather than having someone read them for you.

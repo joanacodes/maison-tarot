@@ -56,10 +56,10 @@ Some things get sold as premium and shouldn’t be:
 5. Before any per-minute call, set your own ceiling and hang up when you reach it. The meter rewards long calls, not good ones.
 6. Read the small print. In the UK, “for entertainment purposes only” turns up on many price lists; [what that line really means](/blog/entertainment-purposes-only/) takes two minutes to understand.
 
-## What I charge, and what I don’t {#my-prices}
+## My own readings {#my-prices}
 
-I don’t sell readings, so I’m outside this market. I sell lessons — one to one or for a group, by video, on request — and readings are free at events. The details are on [my page about what’s paid and what’s free here](/blog/what-i-charge-for/), and why I chose that model, with what money does to a practice, is in [should tarot be free?](/blog/tarot-and-capitalism/).
+I don’t sell readings, so I’m outside this market: every reading I gave was free, and nothing on this site has a price. Why I never charged, and what money does to a practice, is in [should tarot be free?](/blog/tarot-and-capitalism/).
 
 One honest limit: no price list tells you what a reading is worth to you. That depends on what you do with it afterwards, and a reading isn’t a reason to act.
 
-Before you ever pay for a reading, you can watch one for nothing at a [free event](/events/). People are drawn at random, they tell me nothing, and the misses are said out loud.
+Before you ever pay for a reading, try [the silence rule](/blog/the-silence-rule/) on the reader: tell them nothing first, and see what lands.

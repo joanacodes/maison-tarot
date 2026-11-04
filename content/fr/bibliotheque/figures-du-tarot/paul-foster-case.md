@@ -65,7 +65,7 @@ Et l’enseignement par courrier n’a pas fait de son tarot un tarot au rabais.
 
 Tous les cours de tarot qu’on peut suivre de chez soi reposent sur l’idée dont Case a fait une école : les cartes s’apprennent, pas à pas, par quiconque fait le travail. C’est aussi ma position. Personne n’est choisi d’avance ; il y a des gens qui pratiquent.
 
-La limite qu’il rencontrait reste celle à surveiller. Des leçons peuvent vous donner les symboles, les [nombres](/fr/bibliotheque/numerologie/) et la structure. Elles ne peuvent pas vous dire quand vous avez mal lu une carte. C’est pour ça que je vous suggère de tenir un carnet, ce que vous avez dit d’un côté, ce qui a été confirmé de l’autre, et que je donne, sur demande, des [cours particuliers en visio](/fr/contact/) : en direct, je vous regarde lire.
+La limite qu’il rencontrait reste celle à surveiller. Des leçons peuvent vous donner les symboles, les [nombres](/fr/bibliotheque/numerologie/) et la structure. Elles ne peuvent pas vous dire quand vous avez mal lu une carte. C’est pour ça que je vous suggère de tenir un carnet, ce que vous avez dit d’un côté, ce qui a été confirmé de l’autre, et de [lire pour d’autres que vous](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) : la personne en face sait, elle, quand vous avez mal lu.
 
 Si vous voulez commencer comme les élèves de Case, un sujet à la fois et dans l’ordre, [le parcours d’apprentissage](/fr/apprendre-le-tarot/) est construit ainsi. Les ordres et les écoles qui ont façonné le tarot moderne sont sur [la page de la Golden Dawn](/fr/bibliotheque/histoire-du-tarot/golden-dawn-tarot/), et [le tarot au XXe siècle](/fr/bibliotheque/histoire-du-tarot/le-tarot-au-xxe-siecle/) prend la suite, avec le siècle de jeux et de cours qui a suivi.
 

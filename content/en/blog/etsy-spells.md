@@ -58,4 +58,4 @@ That wish deserves to be heard. If someone asks me for a spell, I hear “I’d 
 
 ## A question the cards can hold {#next-step}
 
-A reading won’t change anyone’s heart for you. What it can do is look at where you stand. Instead of “Will the spell work?”, try “What would help me feel steadier this month?” For a reading that costs nothing and promises nothing, there are the [free events](/events/).
+A reading won’t change anyone’s heart for you. What it can do is look at where you stand. Instead of “Will the spell work?”, try “What would help me feel steadier this month?” A reading that costs nothing and promises nothing is one you can learn to do yourself, with [the free course](/learn-tarot/) and a single card.

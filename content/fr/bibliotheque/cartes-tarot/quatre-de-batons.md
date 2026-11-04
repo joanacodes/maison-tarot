@@ -87,4 +87,4 @@ Mettons que le Quatre de Bâtons sorte en premier, le Six de Coupes à côté, s
 
 J’en ferais cette phrase : « Un rassemblement, récent ou à venir, vous ramène vers des gens d’avant — la famille, des amis d’enfance, l’endroit où vous avez grandi. Ça ressemble à un retour à la maison, et vous avez le droit d’en profiter. »
 
-Ensuite, je demande s’il y a bien un rassemblement de ce genre, et lequel. Si personne ne revient et que rien ne se fête, la phrase a raté. Voir des paires comme celle-ci lues en direct, à plusieurs, c’est ce que proposent les [soirées de lectures gratuites](/fr/evenements/).
+Ensuite, je demande s’il y a bien un rassemblement de ce genre, et lequel. Si personne ne revient et que rien ne se fête, la phrase a raté. Pour lire des paires comme celle-ci à quelqu’un d’autre que vous, [cherchez des volontaires](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) qui ne vous diront rien avant.

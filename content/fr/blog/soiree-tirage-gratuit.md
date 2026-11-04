@@ -15,7 +15,7 @@ Une soirée de tirages gratuits marche quand elle est petite, claire et honnête
 
 ## Choisir un format qui reste équitable {#format}
 
-Le format que j’utilise à Maison Tarot : les gens s’inscrivent, quelques-uns sont tirés au sort le soir même, chacun reçoit un tirage devant les autres, et je ne sais rien d’eux. Les autres regardent, posent des questions et apprennent. C’est un tirage, et c’est aussi une leçon.
+Le format que je conseille : les gens s’inscrivent, quelques-uns sont tirés au sort le soir même, chacun reçoit un tirage devant les autres, et vous ne savez rien d’eux. Les autres regardent, posent des questions et apprennent. C’est un tirage, et c’est aussi une leçon.
 
 Un appel vidéo convient mieux qu’une diffusion pour ça. Vous voyez qui est là, les gens peuvent parler au lieu d’écrire, et le groupe reste assez petit pour ressembler à une tablée. Si vous préférez diffuser, [tirer les cartes en live](/fr/blog/tarot-en-live/) a ses propres problèmes, et je les ai listés.
 
@@ -63,4 +63,4 @@ Certaines personnes, déjà passées par un tirage gratuit ailleurs, arrivent su
 
 ## Votre première soirée {#prochaine-etape}
 
-Choisissez une date, un créneau de quatre-vingt-dix minutes et un maximum de six tirages, et mettez les règles dans l’invitation. Faites la première avec des amis d’amis si vous avez le trac ; ça reste une pièce pleine de gens qui ne vous diront rien. Avant d’organiser la vôtre, observez-en une de l’intérieur en venant regarder l’un des [événements gratuits](/fr/evenements/).
+Choisissez une date, un créneau de quatre-vingt-dix minutes et un maximum de six tirages, et mettez les règles dans l’invitation. Faites la première avec des amis d’amis si vous avez le trac ; ça reste une pièce pleine de gens qui ne vous diront rien. Avant d’organiser la vôtre, lisez [ce que le regard d’une salle change à un tirage](/fr/blog/tirer-les-cartes-en-public/).

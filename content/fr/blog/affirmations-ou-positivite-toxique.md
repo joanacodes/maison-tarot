@@ -68,4 +68,4 @@ Un exemple. [Le Huit d’Épées](/fr/bibliotheque/cartes-tarot/huit-de-epees/),
 
 La limite honnête : les affirmations ne changent pas votre situation, et elles ne remplacent pas une personne. Si une émotion est trop lourde pour s’asseoir à côté d’une phrase, c’est [une porte vers un thérapeute](/fr/avertissements/#therapie), pas un échec de votre positivité.
 
-Lire à voix haute le plus et le moins d’une carte, devant quelqu’un qui vous écoute, c’est ce qu’on pratique en [cours individuel, par visio](/fr/contact/), à votre demande. C’est un bon moment pour apprendre à dire une chose difficile avec douceur.
+Lire à voix haute le plus et le moins d’une carte, devant quelqu’un qui vous écoute, apprend à dire une chose difficile avec douceur. Si personne autour de vous ne se prête au jeu, [voici où trouver des personnes prêtes à être lues](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).

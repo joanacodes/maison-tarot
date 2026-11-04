@@ -59,4 +59,4 @@ Certains jours, rien ne vient, et c’est une information aussi. Fatigué, inqui
 
 Je ne peux pas vous promettre que vous ressentirez ce que je ressens. Les impressions viennent différemment à chacun, et rien de tout ça n’est prouvé ; c’est mon expérience, plus une chose que je peux compter : chez tous ceux que j’ai accompagnés, ça a marché en trois essais ou moins. Le ressenti que vous attendez n’est pas le ticket d’entrée. Dire ce que vous voyez, si.
 
-C’est pour ça que, lorsqu’on me demande un [cours particulier en visio](/fr/contact/), la carte est sous vos yeux avant la moindre explication.
+C’est pour ça que la carte passe avant la moindre explication : tirez-en une, dites ce que vous voyez, et n’ouvrez sa page dans [le Jeu](/fr/bibliotheque/cartes-tarot/) qu’ensuite, pour vous vérifier.

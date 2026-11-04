@@ -68,4 +68,4 @@ Empathy helps — feeling and understanding the other person's emotions — as l
 
 Seven mornings, one card each. Write three lines, following step 2 above. On the eighth day, find one person who'll tell you nothing, read for them, and fill both columns.
 
-Company helps on a first try. If you'd like mine, [ask for a lesson](/contact/), one to one over video, and within the first few minutes you're reading a card you don't know yet.
+Company helps on a first try. If nobody comes to mind for the eighth day, [here's where I'd go looking](/blog/where-to-find-people-to-read-for/).

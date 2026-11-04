@@ -45,7 +45,7 @@ It also means a teacher hands over nothing mysterious. No initiation, no transmi
 
 For many people, tarot is part of a spiritual life: a conversation with their guides, a ritual at the new moon, a way of meeting something larger than themselves. It’s real for them. It isn’t my place to take it away, rank it, or explain it away.
 
-Say two of my students, in separate lessons, look at the Star. One feels her grandmother in the card. The other sees a woman pouring water, so Water, so emotions. Both are reading, and both get the same from me: say what you see, and I’ll tell you what’s right in it and what’s wrong.
+Say two beginners look at the Star. One feels her grandmother in the card. The other sees a woman pouring water, so Water, so emotions. Both are reading, and a teacher owes them the same thing: say what you see, then hear plainly what’s right in it and what’s wrong.
 
 Where I draw a line is when spirituality turns into a ladder, with the teacher at the top holding access and the students waiting to be let in. [Teaching without climbing onto a pedestal](/blog/tarot-practice-without-guru/) is where I deal with that. And for students worried that tarot clashes with their faith, I’ve written [is tarot a sin?](/blog/is-tarot-a-sin/) with as much respect as I could.
 
@@ -54,7 +54,7 @@ Where I draw a line is when spirituality turns into a ladder, with the teacher a
 If you’re thinking of teaching, here’s the list I’d check myself against.
 
 1. A method you can explain in plain words, so that your students won’t need you for long.
-2. A notebook of your own readings: what you said, what was confirmed. Mine has the misses written in, and every student of mine hears the count.
+2. A notebook of your own readings: what you said, what was confirmed. Mine has the misses written in, and anyone learning from me can see the count.
 3. A list of subjects you leave out — mine covers medical and legal worries, death, pregnancy, financial choices, curses and absent third parties — and the kindness to explain why.
 4. Consent. Ask before reading anyone, and teach your students to ask too.
 5. Three words you’re comfortable saying: “I don’t know.”
@@ -63,6 +63,6 @@ Nothing on that list asks what you believe. It asks how you work.
 
 ## Where to start {#start}
 
-For a lens-first class seen from the inside, the [free course](/learn-tarot/) takes the lenses one at a time, and in the [lessons](/contact/) I give by video, on request, to one person or to several, you read a card you don’t know within minutes.
+For a lens-first class seen from the inside, the [free course](/learn-tarot/) takes the lenses one at a time, and [The Deck](/library/tarot-cards/) shows all 78 cards read through them.
 
 Or start tomorrow, at home. Ask a friend to tell you nothing, hand them one card, and ask them which colour they see first. Then listen.

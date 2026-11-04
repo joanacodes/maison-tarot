@@ -66,4 +66,4 @@ The defensive moves come fast when you feel cornered. These are the ones to catc
 
 ## Next time someone asks {#next-time}
 
-Write your own one-line answer tonight, in your own words, with one thing you claim and one you don't. Next time someone asks, offer a test instead of a speech. If they'd like to see one done in the open, the [free events](/events/) are made for that: the people drawn say nothing about themselves, and everyone watching can judge. And if you're about to read for a whole room of doubters, here's [what changes when twenty people are watching](/blog/reading-tarot-in-public/).
+Write your own one-line answer tonight, in your own words, with one thing you claim and one you don't. Next time someone asks, offer a test instead of a speech. If they'd like to try one, [the silence rule](/blog/the-silence-rule/) keeps it fair: they say nothing about themselves, you read, and they judge what landed. And if you're about to read for a whole room of doubters, here's [what changes when twenty people are watching](/blog/reading-tarot-in-public/).

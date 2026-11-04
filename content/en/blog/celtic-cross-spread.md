@@ -98,4 +98,4 @@ Card 10 gets read last, and lightly. It’s a direction, not a prophecy: where t
 
 Tarot isn’t an authority: your own sense of things comes before the card in tenth place. And a big spread doesn’t open the door to what I leave aside: your health or anyone’s, death, pregnancy, an ongoing trial, a money decision, a person who hasn’t agreed to be read. [My refusals page](/disclaimers/#refusals) explains why, and the reasons hold for ten cards as much as for one.
 
-Laying your first Celtic Cross goes better with someone beside you. If you’d like that someone to be me, [write and ask for a one-hour lesson](/contact/), one to one, by video.
+Laying your first Celtic Cross goes better with someone beside you: a friend willing to say nothing until the tenth card, then tell you what held. If nobody comes to mind, [these are the places I’d look](/blog/where-to-find-people-to-read-for/).

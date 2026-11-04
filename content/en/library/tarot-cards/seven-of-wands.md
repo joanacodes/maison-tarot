@@ -84,4 +84,4 @@ Without anyone in front of you, think through the Seven of Wands followed by the
 
 The lone hill and the snowy street meet in one sentence: “You’ve been holding a position on your own for a while, and it’s tiring you more than you let people see. The help you need is closer than you think — you may already be walking past it.”
 
-Then I’d ask whether they feel alone on that hill and, if they do, who that help might be. If they don’t feel alone up there, the hill was my picture, not theirs: a miss, said plainly. To watch this done with strangers and cards drawn at random, come to one of the free [events](/events/).
+Then I’d ask whether they feel alone on that hill and, if they do, who that help might be. If they don’t feel alone up there, the hill was my picture, not theirs: a miss, said plainly. When you’re ready to try it on someone you’ve never met, [here’s where to find them](/blog/where-to-find-people-to-read-for/).

@@ -66,4 +66,4 @@ The notebook also catches the opposite habit: the reader who never writes a miss
 
 And if, after an honest stretch, most of it still misses, you're free to stop, or to keep reading for the pleasure of the pictures. Neither is a failure.
 
-The quickest way to fill the notebook is to read for strangers who keep their story to themselves. The [free events](/events/) show how it works: cards drawn at random, nobody explains anything first, and every reading is checked afterwards.
+The quickest way to fill the notebook is to read for strangers who keep their story to themselves. I've gathered [where to find them, and how to ask](/blog/where-to-find-people-to-read-for/), so that every reading can be checked afterwards.

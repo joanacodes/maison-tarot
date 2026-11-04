@@ -13,7 +13,7 @@ summary: "Tarot readers don’t all believe the same thing, and “believe in it
 ---
 Some do, some don’t, and many hold something in between. “Believe in it” hides several questions at once, and readers answer each of them differently. Here’s how I’d split the question, where I stand on each part, and what I’d ask a reader instead.
 
-I should say where I’m speaking from. I’m paid to teach tarot, not to read it; my readings are free, at events. So I’m a professional of sorts, and you can weigh my answer with that in mind.
+I should say where I’m speaking from. Nothing on this site is for sale: the course is free, and so were the three hundred readings I counted. You can weigh my answer with that in mind.
 
 ## “Believe in it” is several questions {#several-questions}
 
@@ -59,4 +59,4 @@ So ask: how do you check? Do you count your misses? Do you ask me to tell you no
 
 No. I didn’t. You can come as a sceptic, read for someone who tells you nothing, and write down what happens. What belief changes in a reading, and what it leaves alone, is the subject of [whether you have to believe in tarot for it to work](/blog/do-you-have-to-believe-in-tarot/).
 
-Or watch a [free event](/events/) as a sceptic, arms crossed. Nobody minds.
+Or go through [the method](/method/) as a sceptic, arms crossed, and check the counting yourself.

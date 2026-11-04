@@ -76,4 +76,4 @@ A more useful finish line: you read a card without reaching for the book, you ca
 
 Draw one card now. Say its colour, its number and its element, then one sentence. That's day one of the timeline.
 
-If you'd prefer company for those first steps, [ask me for a lesson by video](/contact/), one to one, and you'll be reading a card within minutes; [the learning path](/learn-tarot/) sets out the lenses in order.
+If you'd prefer company for those first steps, there's no need to wait for month two before you read for someone, and there are [a few good places to find them](/blog/where-to-find-people-to-read-for/). [The learning path](/learn-tarot/) sets out the lenses in order.

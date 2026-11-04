@@ -17,7 +17,7 @@ summary: "« À des fins de divertissement » signifie qu’un tarologue ne prom
 
 C’est un avertissement : une phrase qui précise que le service ne garantit aucun résultat et ne remplace pas un avis médical, juridique, financier ou psychologique. On la trouve en bas des sites de voyance, sur les grilles de prix, sur les pages de réservation, en général en plus petit que tout le reste. C’est la traduction d’une mention très répandue chez les voyants anglophones, « for entertainment purposes only ».
 
-À Maison Tarot, elle ouvre [la page des avertissements](/fr/avertissements/#divertissement) : les cours et les lectures sont proposés à des fins de divertissement uniquement, aucun résultat n’est garanti, et rien de tout cela ne remplace un médecin, un avocat, un conseiller financier ou un thérapeute.
+À Maison Tarot, elle ouvre [la page des avertissements](/fr/avertissements/#divertissement) : tout ce que le site publie, du parcours aux articles, l’est à titre de divertissement ; aucun résultat n’y est promis, et rien n’y remplace un médecin, un avocat, un conseiller financier ou un thérapeute.
 
 Ce qu’elle ne veut pas dire, c’est « c’est pour rire ». Un film est un divertissement, et un bon film du dimanche soir peut changer votre regard sur la semaine. Une lecture peut faire pareil : elle retient votre attention un moment, vous montre quelque chose, puis elle s’arrête. *Divertir* vient du latin *divertere*, se détourner : quitter un instant ses soucis des yeux pour regarder autre chose. Ce sens-là me plaît davantage que la version avec rires enregistrés.
 
@@ -62,4 +62,4 @@ Si tout cela colle avec la phrase, le tarologue la pense vraiment. Sinon, [les n
 
 ## La voir à l’œuvre {#a-l-oeuvre}
 
-Les événements gratuits de Maison Tarot fonctionnent exactement sur cette phrase : des personnes tirées au sort, rien qu’on me dise avant, les ratés dits à voix haute, et rien à payer pour la lecture. [Venez en voir un](/fr/evenements/), et jugez par vous-même de ce qu’il valait.
+[La Méthode](/fr/methode/) montre ce que donne cette phrase prise au sérieux : trois cents lectures gratuites pour des inconnus qui ne m’avaient rien dit, et chaque raté compté. Jugez par vous-même de ce qu’elles valaient.

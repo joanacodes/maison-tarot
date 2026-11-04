@@ -43,6 +43,6 @@ Je ne dis pas que personne n’a de perception inhabituelle. J’ai vécu des ch
 
 ## Pas d’élus {#pas-d-elus}
 
-C’est un principe de Maison Tarot, et c’est pour ça que j’enseigne au lieu de vendre des lectures. Si lire demandait un don, l’enseigner serait une escroquerie. Ce n’est pas le cas, alors je l’enseigne, et je compte ce que font mes élèves comme je compte ce que je fais. Leurs carnets ressemblent au mien.
+C’est un principe de Maison Tarot, et c’est pour ça que j’enseigne au lieu de vendre des lectures. Si lire demandait un don, l’enseigner serait une escroquerie. Ce n’est pas le cas, alors je l’enseigne, et j’ai compté ce que faisaient mes élèves comme je comptais ce que je faisais. Leurs carnets ressemblaient au mien.
 
-Pour voir comment ça se passe devant d’autres, il y a les [événements gratuits](/fr/evenements/) : si le sort vous désigne, on vous lit, en une dizaine de minutes. Aucun don requis, et aucun décerné.
+Pour trouver les cinq personnes du test, [voici où chercher](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) ; [la Méthode](/fr/methode/) montre comment tenir le compte. Aucun don requis, et aucun décerné.

@@ -55,7 +55,7 @@ On apprend les clés de lecture — couleurs, nombres, éléments — comme un m
 
 ### 8. Certains sont payés une fortune, d’autres rien
 
-Certains tarologues se font payer des milliers d’euros ; d’autres lisent pour rien. Comme pour les peintres, le prix dit peu de chose de l’œuvre. J’offre les tirages lors des événements et je ne fais payer que les cours ; j’ai écrit sur [ce que coûte un tirage et ce qui le justifie](/fr/blog/prix-tirage-tarot/).
+Certains tarologues se font payer des milliers d’euros ; d’autres lisent pour rien. Comme pour les peintres, le prix dit peu de chose de l’œuvre. Mes propres tirages pour des inconnus, environ trois cents, ont tous été gratuits ; j’ai écrit sur [ce que coûte un tirage et ce qui le justifie](/fr/blog/prix-tirage-tarot/).
 
 ### 9. Chaque tirage est un moment qu’on ne retrouvera pas
 
@@ -73,4 +73,4 @@ Quand je dis quelque chose de précis à quelqu’un, j’avance une affirmation
 
 ## Essayez-le comme un art {#essayer}
 
-La meilleure façon de savoir quel genre de lecteur vous êtes, c’est de poser une carte devant vous, quelqu’un en face, et de voir ce qui vient. C’est comme ça que commencent les [cours particuliers que je donne en visio](/fr/contact/), quand on me les demande : on tire d’abord, on explique ensuite.
+La meilleure façon de savoir quel genre de lecteur vous êtes, c’est de poser une carte devant vous, quelqu’un en face, et de voir ce qui vient. Si ce quelqu’un vous manque, [j’ai listé où le trouver](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/). Et gardez l’ordre : on tire d’abord, on explique ensuite.

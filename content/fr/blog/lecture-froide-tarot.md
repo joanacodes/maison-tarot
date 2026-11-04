@@ -73,8 +73,6 @@ On ne s’arrête pas de remarquer les choses sur commande, et je ne fais pas ex
 - *La pêche* : je ne pose aucune question, ni avant ni pendant le tirage. La personne ne me dit rien, et ne parle qu’une fois que j’ai fini.
 - *Le suivi des réactions* : je demande aux personnes de rester impassibles, sans rien laisser paraître, et on compare à la fin.
 - *Le rattrapage des ratés* : en gros, un tirage sur dix tombe à côté, d’après mes notes. Quand c’est raté, je le dis, je l’écris, et je ne tire pas de carte pour le rattraper.
-- *La lecture chaude* : à mes événements, les personnes lues sont tirées au sort le jour même, il n’y a donc personne à chercher à l’avance.
+- *La lecture chaude* : lors du direct où j’ai lu pour des inconnus, les personnes lues étaient tirées au sort sur le moment ; il n’y avait donc personne à chercher à l’avance.
 
 La limite honnête : le silence n’éteint pas tous les indices. Une voix, un visage en visio, une hésitation portent encore de l’information, et je ne peux pas promettre de ne jamais m’en servir. Ce que fait le silence, c’est rendre le reste vérifiable. J’explique tout le dispositif sur la [page méthode](/fr/methode/).
-
-Ce dispositif se regarde en direct aux [événements gratuits](/fr/evenements/) : personne n’y dit un mot avant d’être lu.

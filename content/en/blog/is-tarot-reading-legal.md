@@ -51,7 +51,7 @@ For you: legal doesn't mean vetted. Nobody checks a reader's competence before t
 
 If you think you've been taken in, there's no shame in it: these methods are built to work on intelligent people at the moment they're struggling. Stop paying, keep everything, report it (Trading Standards via Citizens Advice in the UK; SignalConso in France), and see a lawyer or a consumer association if you want your money back.
 
-For me: I don't sell readings. I sell lessons, on the terms set out in [my terms of sale](/terms/); my readings cost nothing and happen at public events. And a court case that's still running is something [I keep out of the cards](/disclaimers/#refusals). A legal question deserves a lawyer, not a card. What a reading can hold meanwhile is how you're living through the wait.
+For me: I sell nothing, and every reading I've given was free. And a court case that's still running is something [I keep out of the cards](/disclaimers/#refusals). A legal question deserves a lawyer, not a card. What a reading can hold meanwhile is how you're living through the wait.
 
 ## Before you consult anyone {#before-you-consult}
 

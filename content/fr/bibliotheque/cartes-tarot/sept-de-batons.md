@@ -85,4 +85,4 @@ Sans personne en face de vous, réfléchissez au Sept de Bâtons suivi du Cinq d
 
 Colline tenue, fenêtre éclairée tout près : « Vous tenez une position sans renfort depuis un moment, et ça vous fatigue plus que vous ne le montrez. L’aide dont vous avez besoin est plus proche que vous ne le pensez — vous passez peut-être déjà devant. »
 
-Je chercherais ensuite à savoir si la personne se sent seule sur sa colline et, si oui, qui pourrait être cette aide. Si elle se sent bien entourée, ma phrase a perdu sa colline, et je l’avoue sans fard. Pour voir ça se faire avec des inconnus et des cartes tirées au hasard, venez à l’un des [événements](/fr/evenements/) gratuits.
+Je chercherais ensuite à savoir si la personne se sent seule sur sa colline et, si oui, qui pourrait être cette aide. Si elle se sent bien entourée, ma phrase a perdu sa colline, et je l’avoue sans fard. Des aveux comme celui-là, j’en ai compté un pour dix lectures environ ; [la méthode](/fr/methode/) explique ce décompte.

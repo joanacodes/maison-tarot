@@ -75,4 +75,4 @@ And sometimes the kindest step is outside the cards altogether: ask the person. 
 4. Sum up the row in one sentence that starts with “I”, and say it aloud.
 5. Write it down, and reread it in a week.
 
-Which cards really talk about relationships? I’ve gathered [the cards that speak of love](/blog/tarot-cards-for-love/) in one place. And if you’d rather read this spread with someone who knows the lenses, you can ask me for a [one-to-one lesson by video](/contact/): for an hour, you do the reading, and I say what in it is right and what is wrong.
+Which cards really talk about relationships? I’ve gathered [the cards that speak of love](/blog/tarot-cards-for-love/) in one place. And to check your reading of this spread against the lenses, every card has its own page in [The Deck](/library/tarot-cards/).

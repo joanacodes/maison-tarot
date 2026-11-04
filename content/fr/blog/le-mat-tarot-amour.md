@@ -55,6 +55,6 @@ Le chien du Mat vous souffle une question plus tendre : « Qu’est-ce que je sa
 
 Inversé, le Mat, c’est le départ qui ne démarre pas, ou qui démarre sans regarder du tout. Retenu : vous aimeriez rencontrer quelqu’un, mais chaque premier pas ressemble à une falaise, alors vous restez sur le chemin et rien ne se passe. En excès : vous sautez dans chaque nouveauté, et le chien a cessé d’aboyer parce que personne ne l’écoute plus. Même lame, deux vitesses. Demandez-vous laquelle est la vôtre ce mois-ci, sans vous juger pour l’une ni pour l’autre.
 
-## Vos premières cartes, avec d’autres débutants autour {#premieres-cartes}
+## Vos premières cartes {#premieres-cartes}
 
-Les nouveaux départs sont un bon moment pour apprendre, en amour comme au tarot. Chaque personne que j’ai accompagnée vers la lecture a réussi au bout d’une à trois tentatives ; aucune n’a eu besoin d’un don, seulement d’accepter de dire ce qui venait. Si vous voulez tirer vos premières cartes avec d’autres personnes autour de vous — aucune question à poser, rien à préparer —, c’est à cela que servent [les événements gratuits](/fr/evenements/).
+Les nouveaux départs sont un bon moment pour apprendre, en amour comme au tarot. Chaque personne que j’ai accompagnée vers la lecture a réussi au bout d’une à trois tentatives ; aucune n’a eu besoin d’un don, seulement d’accepter de dire ce qui venait. Si vous voulez tirer vos premières cartes, [le parcours gratuit](/fr/apprendre-le-tarot/) vous en fait lire une dès aujourd’hui — aucune question à poser, rien à préparer.

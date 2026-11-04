@@ -5,7 +5,7 @@ translationKey: "post-learn-tarot-later-in-life"
 type: blog
 date: 2026-10-24
 categories: ["Learn"]
-tags: ["learn tarot later in life", "learning tarot at 50", "tarot for beginners", "is it too late to learn tarot", "learn tarot", "tarot lessons"]
+tags: ["learn tarot later in life", "learning tarot at 50", "tarot for beginners", "is it too late to learn tarot", "learn tarot"]
 image: "covers/learn-tarot-later-in-life.jpg"
 imageAlt: "Two older hands laying a tarot card on a wooden table beside a pair of reading glasses"
 imagePrompt: "Two older hands laying a single tarot card on a wooden table beside a pair of folded reading glasses and an open notebook. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
@@ -59,6 +59,6 @@ You also tend to know which questions belong elsewhere. Illness and death, pregn
 
 ## Where to start {#start}
 
-Pick the pace that suits you. [The free course](/learn-tarot/) takes one lens at a time, as slowly as you like. A [one-to-one lesson by video](/contact/), which you can ask for whenever you're ready, is sixty minutes at your own speed, with a card in your hands in the first minutes and room for every question you've been saving up.
+Pick the pace that suits you. [The free course](/learn-tarot/) takes one lens at a time, as slowly as you like. And for every question you've been saving up, [write to me](/contact/).
 
 Either way, the first step is the same: one card, one person who tells you nothing, and the courage to say what you see.

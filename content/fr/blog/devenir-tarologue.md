@@ -5,11 +5,11 @@ translationKey: "post-become-a-tarot-reader"
 type: "blog"
 date: 2026-09-12
 categories: ["Pour les tarologues"]
-tags: ["devenir tarologue", "tarologue professionnel", "vivre du tarot", "pour les tarologues", "enseigner le tarot", "événements tarot"]
+tags: ["devenir tarologue", "tarologue professionnel", "vivre du tarot", "pour les tarologues", "enseigner le tarot", "déontologie tarologue"]
 image: "covers/become-a-tarot-reader.jpg"
 imageAlt: "Une carte de visite vierge posée sur une table en bois, à côté d’un carnet fermé et d’un stylo."
 imagePrompt: "A blank white business card and a pen lying on a wooden table next to a closed notebook. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Devenez tarologue professionnel seulement quand vous pouvez répondre honnêtement à cinq questions. Connaissez-vous votre taux de ratés, compté dans un carnet plutôt qu'estimé de mémoire ? Quels sujets refuserez-vous, sachant que ce sont ceux pour lesquels on paie le plus ? Pouvez-vous dire « c'est raté » à quelqu'un qui a payé, sans rattraper le coup ? Savez-vous vous arrêter au bout de deux heures ? Et que vendez-vous : des lectures, ou la capacité de lire ? J'ai choisi la seconde. J'enseigne, et les lectures restent gratuites lors des événements, parce qu'une activité qui vit de lectures répétées a une raison de faire revenir les gens qui n'est pas bonne pour eux."
+summary: "Devenez tarologue professionnel seulement quand vous pouvez répondre honnêtement à cinq questions. Connaissez-vous votre taux de ratés, compté dans un carnet plutôt qu'estimé de mémoire ? Quels sujets refuserez-vous, sachant que ce sont ceux pour lesquels on paie le plus ? Pouvez-vous dire « c'est raté » à quelqu'un qui a payé, sans rattraper le coup ? Savez-vous vous arrêter au bout de deux heures ? Et que vendez-vous : des lectures, ou la capacité de lire ? Je n'ai jamais vendu de lecture, parce qu'une activité qui vit de lectures répétées a une raison de faire revenir les gens qui n'est pas bonne pour eux."
 ---
 On me pose cette question juste après une lecture qui a touché juste, dans la même phrase que « vous avez un don ». Je ne crois pas au don ; je crois que n'importe qui peut apprendre à lire, donc la question n'a jamais été de savoir si vous en êtes capable. La question, c'est ce que vous allez construire une fois la carte imprimée, et j'aimerais cinq réponses avant que quiconque en commande une boîte.
 
@@ -27,15 +27,15 @@ Maintenant, la partie qui gratte. Ce sont précisément les questions pour lesqu
 
 ## Pouvez-vous dire « c'est raté » à quelqu'un qui a payé ? {#rate-paye}
 
-Lors d'un événement gratuit, c'est facile. Rien ne s'est passé, je me suis trompée, je le dis, on passe à la suite. L'argent change l'incitation d'une façon qu'on sent dans la poitrine : un client qui a payé n'est pas venu entendre « non », et trois bouées de sauvetage sont déjà prêtes. « Ça prendra peut-être sens plus tard. » « C'est peut-être quelqu'un de votre entourage. » Une carte de plus, pour clarifier.
+Quand la lecture est gratuite, c'est facile. Rien ne s'est passé, je me suis trompée, je le dis, on passe à la suite. L'argent change l'incitation d'une façon qu'on sent dans la poitrine : un client qui a payé n'est pas venu entendre « non », et trois bouées de sauvetage sont déjà prêtes. « Ça prendra peut-être sens plus tard. » « C'est peut-être quelqu'un de votre entourage. » Une carte de plus, pour clarifier.
 
 Pas de recadrage, pas de carte de clarification. La version professionnelle de « c'est raté », c'est « ça n'a pas fait mouche, dites-moi où je me suis trompée », suivie d'un remboursement si c'était payant. Si vous n'arrivez pas à vous imaginer [le dire à voix haute](/fr/blog/tirage-faux-que-faire/) à quelqu'un qui tient un reçu, la carte de visite vous désapprendra l'honnêteté plus vite que n'importe quelle mauvaise habitude.
 
 ## Que vendez-vous : des lectures, ou la capacité de lire ? {#ce-que-vous-vendez}
 
-Je vends des cours en visio, quand on me les demande, en tête-à-tête (soixante minutes) ou en groupe. Je n'ai jamais vendu une lecture, et les lectures ont pourtant lieu en permanence, gratuites, tirées au sort lors des événements. C'est le choix sur lequel j'insisterais le plus.
+Je n'ai jamais vendu une lecture, pas même une des trois cents que j'ai faites pour des inconnus entre 2020 et 2023. C'est le choix sur lequel j'insisterais le plus.
 
-Une activité qui vit des lectures a besoin que les gens reviennent pour des lectures. Ce n'est pas une faute morale ; c'est de l'arithmétique, et elle façonne tout en silence, de la façon dont une séance se termine aux questions qu'on cesse de refuser pendant un mois creux. Une activité qui vit de l'enseignement a besoin que les gens repartent en sachant plus et en ayant moins besoin de vous. [Ce que je fais payer et ce que je donne](/fr/blog/ce-que-je-fais-payer/), c'est la forme de cette arithmétique.
+Une activité qui vit des lectures a besoin que les gens reviennent pour des lectures. Ce n'est pas une faute morale ; c'est de l'arithmétique, et elle façonne tout en silence, de la façon dont une séance se termine aux questions qu'on cesse de refuser pendant un mois creux. Une activité qui vit de l'enseignement a besoin que les gens repartent en sachant plus et en ayant moins besoin de vous. Je pousse cette arithmétique plus loin dans [un article sur le tarot devenu produit](/fr/blog/commercialisation-du-tarot/).
 
 J'ajoute la partie dont je ne suis pas fière. En 2021, je proposais aussi à la vente sauge, bougies et cartes « canalisées ». J'ai arrêté, parce que rien dans ce carton n'a jamais amélioré une lecture, et parce que la boutique, c'est là où l'argent est facile et où l'honnêteté part en premier. Si votre plan comprend une boutique, demandez-vous à quoi servent les objets.
 
@@ -55,4 +55,4 @@ Aucune des cinq questions ne se règle depuis un fauteuil. Donc, dans l'ordre :
 4. Rédigez votre liste de refus et imaginez-vous éconduire la personne qui vous aurait payé le plus.
 5. Ensuite seulement, décidez de ce que vous vendez.
 
-Des lectures gratuites, sans rien à vendre à la sortie, c’est ce qui se passe à [chaque événement](/fr/evenements/). Apportez un carnet, gardez votre question pour vous, et comptez-moi aussi.
+Et si vous voulez vérifier mon propre décompte avant de me croire, [la méthode](/fr/methode/) le publie, ratés compris.

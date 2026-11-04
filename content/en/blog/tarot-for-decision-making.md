@@ -62,4 +62,4 @@ The goal is to need the cards less for decisions, not more.
 - Don’t draw twice on the same decision. If you catch yourself reshuffling, the question isn’t open any more — the doubt is.
 - Keep a record. Decisions in one column, how they turned out in the other. After a few months you’ll trust yourself more than any spread.
 
-Before you lean on a reading, it helps to know its limits, and [the moments when a reading actually helps](/blog/when-to-get-a-tarot-reading/) sets them out. And if you’d rather learn to lay out a decision yourself, we can work on exactly that in a [one-to-one lesson](/contact/): an hour by video, on request.
+Before you lean on a reading, it helps to know its limits, and [the moments when a reading actually helps](/blog/when-to-get-a-tarot-reading/) sets them out. And if you’d rather learn to lay out a decision yourself, [building your own spread](/blog/build-your-own-tarot-spread/) takes four questions.

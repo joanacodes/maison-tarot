@@ -62,4 +62,4 @@ But the date matters much less than the state you arrive in. A calm Tuesday beat
 4. You’re ready to hear “that’s a miss” and not ask again.
 5. You plan to make the decision yourself afterwards.
 
-Four out of five, and it’s a good time. Fewer, and it can wait; you’ll hear the cards better for the pause. I don’t charge for readings: you’ll find them at the [free events](/events/), where the people read are drawn at random. Before you come, there’s a short guide to [reading etiquette before, during and after](/blog/tarot-reading-etiquette/).
+Four out of five, and it’s a good time. Fewer, and it can wait; you’ll hear the cards better for the pause. Whoever you sit down with, there’s a short guide to [reading etiquette before, during and after](/blog/tarot-reading-etiquette/).

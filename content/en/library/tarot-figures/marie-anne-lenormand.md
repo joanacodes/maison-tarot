@@ -64,7 +64,7 @@ If you read Lenormand, you’re using a German game with a French name on the bo
 
 The other lesson is about famous clients. A list of names proves publicity, not accuracy. I count my misses — about one reading in ten, by my own notebook — and I say so when it happens.
 
-And it helps to remember why people went to her: revolution, war, prison, divorce. Most people who ask the cards are worried about someone, and that deserves care more than a show. It’s why I say plainly [what a reading at Maison Tarot can and can’t do](/disclaimers/#readings).
+And it helps to remember why people went to her: revolution, war, prison, divorce. Most people who ask the cards are worried about someone, and that deserves care more than a show. It’s why I say plainly [what a reading can and can’t do](/disclaimers/#readings).
 
 ## Sources {#sources}
 

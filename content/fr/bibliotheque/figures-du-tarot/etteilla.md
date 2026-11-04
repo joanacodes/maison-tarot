@@ -59,7 +59,7 @@ Trois habitudes que partagent beaucoup de tarologues viennent de sa table : des 
 
 Pour les cartes inversées, je n’ajoute pas 78 nouveaux sens à retenir. À l’envers, une carte garde son nombre, son élément, ses couleurs ; seule son énergie se retient ou déborde, et [mon raccourci pour les cartes inversées](/fr/blog/cartes-inversees-tarot/) explique comment la lire ainsi.
 
-Et je nomme franchement une différence. Etteilla vendait des tirages ; c’était son métier, et beaucoup de tarologues honnêtes se font payer leur temps aujourd’hui. Mon choix est autre : j’enseigne, et les tirages que je fais sont gratuits, tirés au sort lors des [événements de Maison Tarot](/fr/evenements/).
+Et je nomme franchement une différence. Etteilla vendait des tirages ; c’était son métier, et beaucoup de tarologues honnêtes se font payer leur temps aujourd’hui. Mon choix est autre : je n’ai jamais vendu de tirage, et [ceux que j’ai faits pour des inconnus](/fr/methode/), environ trois cents, étaient tous gratuits.
 
 ## Sources {#sources}
 

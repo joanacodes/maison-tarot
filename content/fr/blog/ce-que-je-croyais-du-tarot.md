@@ -63,4 +63,4 @@ Une histoire pareille donne envie de voir chaque raté comme une réussite en re
 
 La surprise. Le moment qui m’a donné envie d’enseigner reste la raison pour laquelle j’enseigne : quelqu’un à qui j’apprends dit une chose juste sur une autre personne, et n’en revient pas de ses propres mots.
 
-Ma propre première lecture, celle pour laquelle je croyais avoir besoin d’une formation, m’avait fait cette même surprise. Si vous voulez la découvrir à votre tour, écrivez-moi pour [une heure de cours en tête-à-tête, par visio](/fr/contact/) : dès les premières minutes, vous lisez une carte que vous n’avez jamais étudiée.
+Ma propre première lecture, celle pour laquelle je croyais avoir besoin d’une formation, m’avait fait cette même surprise. Si vous voulez la découvrir à votre tour, prenez une carte que vous n’avez jamais étudiée et lisez-la pour quelqu’un qui ne vous a rien dit ; [voici où trouver cette personne](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).

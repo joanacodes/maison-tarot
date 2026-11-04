@@ -73,4 +73,4 @@ Trois tirages avant le déjeuner sur la même inquiétude, ce n’est pas de l�
 
 ## Que faire le deuxième mois {#le-deuxieme-mois}
 
-Choisissez dans cette liste l’erreur dans laquelle vous vous reconnaissez le plus, et ne changez que celle-là pendant un mois. Continuez le carnet. Et si vous vous demandez combien de temps prend l’ensemble, j’ai écrit [un calendrier honnête](/fr/blog/combien-de-temps-pour-apprendre-le-tarot/) : les premières lectures en quelques minutes, l’aisance en quelques mois. Si vous préférez vous exercer sur des gens qui ne vous diront rien, c’est à ça que servent les [événements gratuits](/fr/evenements/).
+Choisissez dans cette liste l’erreur dans laquelle vous vous reconnaissez le plus, et ne changez que celle-là pendant un mois. Continuez le carnet. Et si vous vous demandez combien de temps prend l’ensemble, j’ai écrit [un calendrier honnête](/fr/blog/combien-de-temps-pour-apprendre-le-tarot/) : les premières lectures en quelques minutes, l’aisance en quelques mois. Si vous préférez vous exercer sur des gens qui ne vous diront rien, [voici où les trouver](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/).
