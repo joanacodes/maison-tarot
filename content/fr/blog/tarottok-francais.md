@@ -39,4 +39,4 @@ Là où les critiques se trompent, c’est quand ils reprochent les tunnels à l
 
 ## Ce que j’aimerais que TarotTok soit {#ce-que-jaimerais}
 
-Davantage des formats que personne ne regarde : la carte du jour et les significations des cartes, souvent honnêtes. Moins de tirages sur le cœur des autres. Et plus de personnes prêtes à dire, face caméra, qu’un tas n’a rien donné. [Les événements gratuits](/fr/evenements/) sont l’endroit où j’essaie de le faire en public : des personnes tirées au sort, rien ne m’est dit avant, et le carnet reste ouvert.
+Davantage des formats que personne ne regarde : la carte du jour et les significations des cartes, souvent honnêtes. Moins de tirages sur le cœur des autres. Et plus de personnes prêtes à dire, face caméra, qu’un tas n’a rien donné. Mes propres ratés sont sur [la page de la méthode](/fr/methode/), comptés avec le reste.

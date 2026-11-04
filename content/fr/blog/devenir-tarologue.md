@@ -35,7 +35,7 @@ Pas de recadrage, pas de carte de clarification. La version professionnelle de �
 
 Je n'ai jamais vendu une lecture, pas même une des trois cents que j'ai faites pour des inconnus entre 2020 et 2023. C'est le choix sur lequel j'insisterais le plus.
 
-Une activité qui vit des lectures a besoin que les gens reviennent pour des lectures. Ce n'est pas une faute morale ; c'est de l'arithmétique, et elle façonne tout en silence, de la façon dont une séance se termine aux questions qu'on cesse de refuser pendant un mois creux. Une activité qui vit de l'enseignement a besoin que les gens repartent en sachant plus et en ayant moins besoin de vous. Je pousse cette arithmétique plus loin dans [un article sur le tarot devenu produit](/fr/blog/commercialisation-du-tarot/).
+Une activité qui vit des lectures a besoin que les gens reviennent pour des lectures. Ce n'est pas une faute morale ; c'est de l'arithmétique, et elle façonne tout en silence, de la façon dont une séance se termine aux questions qu'on cesse de refuser pendant un mois creux. Une activité qui vit de l'enseignement a besoin que les gens repartent en sachant plus et en ayant moins besoin de vous. Je pousse cette arithmétique plus loin en me demandant [si le tarot doit être gratuit](/fr/blog/commercialisation-du-tarot/).
 
 J'ajoute la partie dont je ne suis pas fière. En 2021, je proposais aussi à la vente sauge, bougies et cartes « canalisées ». J'ai arrêté, parce que rien dans ce carton n'a jamais amélioré une lecture, et parce que la boutique, c'est là où l'argent est facile et où l'honnêteté part en premier. Si votre plan comprend une boutique, demandez-vous à quoi servent les objets.
 

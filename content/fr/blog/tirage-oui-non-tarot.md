@@ -64,4 +64,4 @@ Certaines questions sont fermées parce qu’elles pèsent lourd : suis-je malad
 
 Jouez à pile ou face. Je suis sérieuse. Pendant que la pièce est en l’air, remarquez quel côté vous espérez. Ce petit sursaut, c’est l’information, et il ne coûte rien.
 
-Le tarot gagne à être pris avec légèreté, et une pièce est plus légère qu’un jeu de cartes. Gardez les cartes pour les questions qui méritent une scène. La différence s’entend aux [événements gratuits](/fr/evenements/) : venez avec une question fermée, gardez-la pour vous, et écoutez ce que la carte dit autour.
+Le tarot gagne à être pris avec légèreté, et une pièce est plus légère qu’un jeu de cartes. Gardez les cartes pour les questions qui méritent une scène. La différence s’entend vite : gardez une question fermée pour vous, tirez une carte, et écoutez ce qu’elle dit autour ; sa page dans [le Jeu](/fr/bibliotheque/cartes-tarot/) vous dira ce que vous avez manqué.

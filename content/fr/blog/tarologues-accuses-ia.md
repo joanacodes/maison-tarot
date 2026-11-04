@@ -62,6 +62,6 @@ Répondez à la question, pas au ton. Quelqu’un qui soupçonne un texte tout f
 
 Puis relisez vous-même le tirage, comme si un inconnu l’avait écrit. S’il aurait pu partir chez n’importe qui, l’accusation s’est trompée de coupable mais pas de problème, et c’est bon à savoir.
 
-## Où voir une lecture sans rien à soupçonner {#ou-voir}
+## Une lecture sans rien à soupçonner {#ou-voir}
 
-Je ne vends pas de tirages, ni écrits ni autres. Je lis lors d’événements gratuits, en direct, pour des personnes tirées au sort qui ne m’ont rien dit, et je dis à voix haute quand quelque chose ne tient pas. Pour voir de vos yeux une lecture où il n’y a aucun texte à mettre en doute, [venez à l’un d’eux](/fr/evenements/).
+Je ne vends pas de tirages, ni écrits ni autres. J’ai lu pour environ trois cents inconnus, en ligne ou en face à face, sans rien savoir d’eux avant, et je disais les ratés tels quels. [La Méthode](/fr/methode/) raconte comment. Une lecture faite ainsi, de vive voix, ne laisse aucun texte à mettre en doute.

@@ -75,4 +75,4 @@ Parfois, le geste le plus doux est hors des cartes : poser la question à la per
 4. Dites une seule phrase pour toute la ligne, à voix haute, en commençant par « je ».
 5. Notez-la, et relisez-la dans une semaine.
 
-Les cartes qui parlent vraiment de relations sont réunies dans [les cartes de l’amour](/fr/blog/cartes-amour-tarot/). Et si vous préférez faire ce tirage avec quelqu’un qui connaît les clés de lecture, demandez-moi un [cours individuel par visio](/fr/contact/) : vous lisez vos cartes, et je vous dis ce qui tombe juste et ce qui tombe à côté.
+Les cartes qui parlent vraiment de relations sont réunies dans [les cartes de l’amour](/fr/blog/cartes-amour-tarot/). Et pour lire ce tirage avec les clés de lecture, apprenez-les dans [le parcours gratuit](/fr/apprendre-le-tarot/) : l’élément, le nombre, la couleur, comme au point 3.

@@ -17,7 +17,7 @@ Maison Tarot is written so that someone curious can start from nothing, but much
 
 If you've been reading for a while, you probably don't need another list of meanings. What helps at that stage is usually something else: a fresh way into cards you think you know, a way to find out how often you're right, and people in front of whom you can try.
 
-That's what this place is built around. It's also worth saying what it isn't. There are no levels, no certificates and no ranks among readers, and nobody here has the final word. If you're after a diploma or a path into selling readings, Maison Tarot won't give you that: I teach reading, not the business of it.
+The first two are what this place is built around; for the third, it tells you where to look. It's also worth saying what it isn't. There are no levels, no certificates and no ranks among readers, and nobody here has the final word. If you're after a diploma or a path into selling readings, Maison Tarot won't give you that: I teach reading, not the business of it.
 
 ## The course and The Deck: a second way into cards you know {#library}
 

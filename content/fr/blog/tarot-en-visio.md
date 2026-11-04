@@ -43,7 +43,7 @@ Rarement la lecture elle-même. Plutôt le cadre.
 
 ## Les appels de groupe et les lives {#appels-de-groupe}
 
-Une partie de mes lectures s’est faite devant d’autres personnes : en appels de groupe, et pendant un live. L’un des avis que j’ai reçus sur Facebook vient d’une personne lue pendant un live. Le principe ne change pas : elle ne me dit rien, je dis ce qui vient, elle dit si ça a tenu. C’est ainsi que fonctionnent aujourd’hui mes événements gratuits en ligne.
+Une partie de mes lectures s’est faite devant d’autres personnes : en appels de groupe, et pendant un live. L’un des avis que j’ai reçus sur Facebook vient d’une personne lue pendant un live. Le principe ne change pas : elle ne me dit rien, je dis ce qui vient, elle dit si ça a tenu.
 
 À l’extrême de la distance, il y a la vidéo « pick a card », enregistrée par quelqu’un qui ne vous a jamais rencontré. L’une d’elles m’a fait sangloter, parce qu’elle mettait pour la première fois des mots sur ma situation. J’ai écrit sur [ce que valent les tirages pick-a-card](/fr/blog/tirage-pick-a-card/), et sur leurs limites.
 
@@ -55,6 +55,6 @@ Une partie de mes lectures s’est faite devant d’autres personnes : en appels
 4. Gardez un visage neutre si vous pouvez ; réagissez à la fin.
 5. Notez ce qui a été dit. Les confirmations arrivent parfois des jours plus tard.
 
-Mes [cours](/fr/contact/) ont lieu en visio, quand vous me les demandez, en tête-à-tête pendant une heure ou en groupe. Je n’y lis pas pour vous, je vous apprends à lire : vous lisez la carte, je vous signale ce qui est exact et ce qui ne colle pas, puis viennent les clés de lecture. Pour savoir ce qu’un écran fait à une lecture, c’est une bonne façon de le découvrir du côté de celui qui lit.
+Pour savoir ce qu’un écran fait à une lecture, le mieux reste de le découvrir du côté de celui qui lit. [Le parcours gratuit](/fr/apprendre-le-tarot/) vous apprend à lire une carte ; il ne vous reste qu’à la montrer à la caméra.
 
 Et si vous apprenez et cherchez des gens sur qui vous entraîner, c’est en ligne que j’ai trouvé les miens, grâce à un groupe Discord, des groupes Facebook et une application de correspondance. J’ai rassemblé [mes pistes pour dénicher des gens à lire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/), des personnes ravies de ne rien vous dire.

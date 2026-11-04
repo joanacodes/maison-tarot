@@ -139,4 +139,4 @@ Ce que je ne fais pas, c’est tirer une troisième carte pour trancher. Une car
 
 Pendant une semaine, tirez deux cartes chaque matin au lieu d’une. Notez les cinq étapes sur une ligne — nombre, élément, couleurs, énergie, phrase — et la phrase que vous diriez. Le soir, regardez si la journée lui a donné raison.
 
-Le jour où vous lirez vos paires pour quelqu’un d’autre, demandez-lui de ne rien vous dire avant : c’est [la règle du silence](/fr/blog/regle-du-silence-tarot/), et c’est elle qui rend votre phrase vérifiable.
+Le jour où vous lirez vos paires pour quelqu’un d’autre, ne lui posez aucune question avant de parler : c’est [la règle du silence](/fr/blog/regle-du-silence-tarot/), sans laquelle aucune phrase ne se vérifie.

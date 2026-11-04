@@ -65,4 +65,4 @@ Ce carnet montre aussi ce qu’aucune lecture isolée ne montre : à quelle fré
 
 Prenez n’importe quel cahier, celui du supermarché fera l’affaire, et tracez le trait ce soir. Tirez les cartes pour dix personnes qui se taisent jusqu’à la fin de la lecture, remplissez les deux colonnes, mettez une marque à chaque fois, et comptez. Dix suffisent pour voir ce que vous faites quand vous ratez.
 
-Si vous ne savez pas encore pour qui tirer, voici [où j’ai trouvé des personnes prêtes à ne rien me dire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/). Et pour vous faire la main avant, chaque carte du [Jeu](/fr/bibliotheque/cartes-tarot/) se termine sur un exemple de tirage : écrivez votre colonne de gauche, puis comparez avec la phrase que j’en tire.
+Si vous ne savez pas encore pour qui tirer, voici [où j’ai trouvé des personnes prêtes à ne rien me dire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/). Et pour vous faire la main avant, prenez les exemples de tirage du [Jeu](/fr/bibliotheque/cartes-tarot/), un par carte : écrivez votre colonne de gauche, puis comparez avec la phrase que j’en tire.
