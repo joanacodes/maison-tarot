@@ -5,10 +5,9 @@ description: "Write to Maison Tarot: one-to-one tarot lessons by video, one hour
 translationKey: contact
 h1: "Contact"
 lede: "For a one-to-one lesson, or for anything else, write to me:"
-# Les anciennes pages Sessions et Ateliers redirigent ici : une leçon se demande désormais par écrit.
+# L’ancienne page Sessions redirige ici : une leçon se demande désormais par écrit. (Ateliers → Événements.)
 aliases:
   - "/sessions/"
-  - "/workshops/"
 ---
 **[hello@maisontarot.co.uk](mailto:hello@maisontarot.co.uk)**
 

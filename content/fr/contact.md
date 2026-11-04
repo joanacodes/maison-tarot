@@ -5,10 +5,9 @@ description: "Écrire à Maison Tarot : cours de tarot particuliers en visio, un
 translationKey: contact
 h1: "Contact"
 lede: "Pour un cours particulier, ou pour tout le reste, écrivez-moi :"
-# Les anciennes pages Sessions et Ateliers redirigent ici : un cours se demande désormais par écrit.
+# L’ancienne page Sessions redirige ici : un cours se demande désormais par écrit. (Ateliers → Événements.)
 aliases:
   - "/sessions/"
-  - "/ateliers/"
 ---
 **[bonjour@maisontarot.fr](mailto:bonjour@maisontarot.fr)**
 
