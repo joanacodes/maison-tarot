@@ -61,6 +61,6 @@ None of these questions rules a certificate in or out. A course that issues one 
 
 ## Where to start {#start}
 
-To be clear about my own house: Maison Tarot gives no certificate, and [its course](/learn-tarot/) is free. It’s a place to learn, with one-to-one lessons by video for anyone who asks, and events now and then.
+To be clear about my own house: Maison Tarot gives no certificate, and [its course](/learn-tarot/) is free. It’s a place to learn, with lessons by video for anyone who asks, on their own or as a group, and events now and then.
 
 Before paying for any course, wherever it is, watch the teacher read. The [free events](/events/) at Maison Tarot are one place to do that: readings for people drawn at random, who tell me nothing first, so you can see a method at work and judge it for yourself. If you’re on the other side of the table and building your own practice, [how to do it without becoming a guru](/blog/tarot-practice-without-guru/) is the companion to this page.

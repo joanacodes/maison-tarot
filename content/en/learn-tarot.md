@@ -58,6 +58,6 @@ Three hundred strangers got a free reading from me, none of them saying a word a
 
 ## When you want someone in front of you {#in-front}
 
-Reading alone teaches a lot; reading in front of someone teaches faster. The [events](/events/) are free, and that's where the readings happen, in front of everyone. If you'd like an hour one-to-one by video, [write to me](/contact/).
+Reading alone teaches a lot; reading in front of someone who tells you what holds teaches faster. That's what a lesson is, one to one or in a group: [write to me](/contact/). The [events](/events/) are free, and that's where the readings happen, in front of everyone.
 
 And if you'd rather read quietly first: [the Readers' Guide](/guide/) holds the five lenses in a few pages, free, always.

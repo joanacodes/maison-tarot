@@ -63,6 +63,6 @@ Rien dans cette liste ne demande ce que vous croyez. Elle demande comment vous t
 
 ## Par où commencer {#commencer}
 
-Un cours qui part des clés de lecture, ça se vit : [je le donne en tête-à-tête et en visio](/fr/contact/), à la demande, avec une carte posée devant vous avant la moindre explication.
+Un cours qui part des clés de lecture, ça se vit : [je le donne en visio](/fr/contact/), à vous seul ou à un groupe, à la demande, avec une carte posée devant vous avant la moindre explication.
 
 Ou commencez demain, chez vous. Demandez à un ami de ne rien vous dire, tendez-lui une carte, et demandez-lui quelle couleur il voit en premier. Puis écoutez.

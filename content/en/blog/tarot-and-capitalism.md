@@ -59,7 +59,7 @@ I can afford that because lessons pay. Not every reader has that option, and jud
 
 ## My answer: lessons paid, readings free {#my-answer}
 
-What I sell is teaching: one-to-one lessons by video, sixty minutes each, given on request. Readings happen at free events, drawn at random, in front of everyone.
+What I sell is teaching: one-to-one lessons by video, sixty minutes each, and group lessons, all given on request. Readings happen at free events, drawn at random, in front of everyone.
 
 The reason is the incentive again. If readings paid my rent, I’d depend on people coming back for more of them. Lessons work the other way: they’ve done their job when a student needs me less. And at a free event, saying “that’s a miss” costs me nothing, so I say it every time.
 

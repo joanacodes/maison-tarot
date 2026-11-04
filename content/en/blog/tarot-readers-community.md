@@ -1,6 +1,6 @@
 ---
 title: "A place for tarot readers: why Maison Tarot isn’t only for the curious"
-description: "A place for tarot readers who already read: a free course built on lenses, a method to measure yourself against, open events and one-to-one lessons on request, with no ranks."
+description: "A place for tarot readers who already read: a free course built on lenses, a method to measure yourself against, open events and lessons for one or several, with no ranks."
 translationKey: "post-tarot-readers-community"
 type: blog
 date: 2026-10-24
@@ -9,9 +9,9 @@ tags: ["tarot readers community", "tarot for experienced readers", "tarot practi
 image: "covers/tarot-readers-community.jpg"
 imageAlt: "A long wooden table with chairs pulled out, card decks and notebooks left at different places as if people had just stepped away"
 imagePrompt: "A long wooden table with several chairs pulled out, card decks and open notebooks left at different places as if people had just stepped away. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Maison Tarot is written so that a beginner can start from nothing, but much of it is for people who already read. The free course gives you lenses — colours, elements, numbers, energies, modes — to lay over cards you think you know. The method gives you something to measure yourself against: the silence rule, a notebook, misses counted. In one-to-one lessons by video, given on request, you read a card you haven’t studied and hear what landed; free events let you watch readings happen or sit in the other chair. There’s no forum, no membership and no ranks among readers."
+summary: "Maison Tarot is written so that a beginner can start from nothing, but much of it is for people who already read. The free course gives you lenses — colours, elements, numbers, energies, modes — to lay over cards you think you know. The method gives you something to measure yourself against: the silence rule, a notebook, misses counted. In lessons by video, given on request to one reader or a group, you read a card you haven’t studied and hear what landed; free events let you watch readings happen or sit in the other chair. There’s no forum, no membership and no ranks among readers."
 ---
-Maison Tarot is written so that someone curious can start from nothing, but much of it is for people who already read. There's no forum here and no membership. There's a free course, The Deck, a method you can measure yourself against, one-to-one lessons where you read blind, and events where readings happen in the open.
+Maison Tarot is written so that someone curious can start from nothing, but much of it is for people who already read. There's no forum here and no membership. There's a free course, The Deck, a method you can measure yourself against, lessons where your reading gets checked, one to one or as a group, and events where readings happen in the open.
 
 ## What's here for someone who already reads {#whats-here}
 
@@ -35,9 +35,9 @@ The [method](/method/) is the part experienced readers tend to argue with, and t
 
 My notebook says about nine readings in ten held, and I publish the misses with the hits. What I'd offer a reader who already reads isn't my number, though; it's the notebook. Keep one for a month and you'll know your own rate, which is worth more to you than mine.
 
-## One-to-one lessons: reading blind, with someone checking {#lessons}
+## Lessons: practice, with someone checking {#lessons}
 
-Lessons are one to one and by video, an hour long, whenever [a reader asks for one](/contact/). Within minutes there's a card in front of you that you don't know: you read it first, I read it after, and we compare. There's no level to pass first.
+Lessons are by video, whenever [a reader asks for one](/contact/), and they can be one to one, for an hour, or in a group. Within minutes there's a card in front of you that you don't know. You read it, I tell you which parts are right and which aren't, and then I teach the lenses. There's no level to pass first.
 
 For a beginner, reading that card is a first. For a reader, it's practice under a little pressure, with someone across the screen who can tell you what landed and what didn't. Giving that kind of feedback is a skill of its own, and I've written about [how to give feedback to another reader kindly](/blog/feedback-to-tarot-reader/).
 
@@ -45,7 +45,7 @@ I teach for one moment in particular: someone hits on a truth and can't believe 
 
 ## Events: where readings happen in the open {#events}
 
-The [events](/events/) are free. At online reading nights, names are picked at random and those people are read in turn while the rest watch, without my knowing anything about them. At in-person meetups, in Paris and the cities Maison Tarot visits, we read, compare and talk. Webinars spend an hour on a single lens and end with questions.
+The [events](/events/) are free. At online reading nights, names are picked at random and those people are read in turn while the rest watch, without my knowing anything about them. Webinars spend an hour on a single lens and end with questions.
 
 For a reader, watching teaches as much as reading. You see someone handle a hard card, a miss or a question they don't read on, in real time. And sitting in the other chair now and then reminds you what it feels like to be read. If you're thinking of reading for a group yourself, [what changes when twenty people are watching](/blog/reading-tarot-in-public/) is the companion piece.
 

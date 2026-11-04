@@ -45,4 +45,4 @@ I'm not saying nobody has unusual perception. I've had experiences I can't expla
 
 It's a Maison Tarot principle and it's the reason I teach rather than read. If reading required a gift, teaching it would be fraud. It doesn't, so I teach it, and I count what my students do the same way I count what I do. Their notebooks look like mine.
 
-For a first try in front of other people, there are the [free events](/events/) — you'll be read, and then, if you want, you'll read. Ten minutes. No gift required, and none granted.
+To see it done in front of other people, there are the [free events](/events/): if you're drawn, you'll be read, in about ten minutes. No gift required, and none granted.

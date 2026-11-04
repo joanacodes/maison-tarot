@@ -64,4 +64,4 @@ Some closed questions are closed because they’re heavy: am I ill, will she pul
 
 Flip a coin. I mean it. While it’s in the air, notice which side you’re hoping for. That flicker is the information, and it costs nothing.
 
-Tarot is worth taking lightly, and a coin is lighter than a deck. Keep the cards for the questions that deserve a scene. The difference is easiest to hear in person: bring a closed question to one of the [free events](/events/), keep it to yourself, and listen to what the card says around it.
+Tarot is worth taking lightly, and a coin is lighter than a deck. Keep the cards for the questions that deserve a scene. The difference is easiest to hear live: bring a closed question to one of the [free events](/events/), keep it to yourself, and listen to what the card says around it.

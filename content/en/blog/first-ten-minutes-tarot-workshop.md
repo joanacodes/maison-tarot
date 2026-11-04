@@ -51,7 +51,7 @@ Then look again at the card you drew first. It’s the same picture, and it isn�
 
 ## The format, in practice {#format}
 
-A lesson lasts an hour, one to one, by video, and it’s given on request. No levels, no certificate either. Colours is the usual place to start, because it’s the fastest lens to see, and if you’d rather begin alone, the lenses are laid out in order in [the free course](/learn-tarot/).
+Lessons are by video and given on request. One to one, a lesson lasts an hour; it can also be given to a group. No levels, no certificate either. Colours is the usual place to start, because it’s the fastest lens to see, and if you’d rather begin alone, the lenses are laid out in order in [the free course](/learn-tarot/).
 
 You’ll need a Rider-Waite-Smith deck — no deck yet? Say so when you write to me. What you won’t do: memorise 78 meanings, cleanse your deck with sage, or learn to sell readings.
 

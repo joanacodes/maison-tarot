@@ -33,7 +33,7 @@ Pas de recadrage, pas de carte de clarification. La version professionnelle de �
 
 ## Que vendez-vous : des lectures, ou la capacité de lire ? {#ce-que-vous-vendez}
 
-Je vends des cours particuliers : soixante minutes en visio, quand on me les demande. Je n'ai jamais vendu une lecture, et les lectures ont pourtant lieu en permanence, gratuites, tirées au sort lors des événements. C'est le choix sur lequel j'insisterais le plus.
+Je vends des cours en visio, quand on me les demande, en tête-à-tête (soixante minutes) ou en groupe. Je n'ai jamais vendu une lecture, et les lectures ont pourtant lieu en permanence, gratuites, tirées au sort lors des événements. C'est le choix sur lequel j'insisterais le plus.
 
 Une activité qui vit des lectures a besoin que les gens reviennent pour des lectures. Ce n'est pas une faute morale ; c'est de l'arithmétique, et elle façonne tout en silence, de la façon dont une séance se termine aux questions qu'on cesse de refuser pendant un mois creux. Une activité qui vit de l'enseignement a besoin que les gens repartent en sachant plus et en ayant moins besoin de vous. [Ce que je fais payer et ce que je donne](/fr/blog/ce-que-je-fais-payer/), c'est la forme de cette arithmétique.
 

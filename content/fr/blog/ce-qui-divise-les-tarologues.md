@@ -39,7 +39,7 @@ Ma position : je ne purifie pas, et j’ai moi-même vendu de la sauge ; j’exp
 
 Certains tarologues font payer leurs lectures et y voient un travail qualifié comme un autre, ce qu’il est : il demande du temps, de l’attention, de la pratique, et il fatigue. D’autres pensent qu’une lecture ne devrait jamais se vendre, ou seulement contre une participation libre. Ceux qui font payer répondent, à juste titre, qu’une lecture gratuite n’est pas gratuite pour celui qui lit : le temps vient de quelque part, et le loyer aussi.
 
-Ma position : au milieu, d’une façon précise. Je fais payer les cours, donnés en tête-à-tête par visio quand on me les demande, et je donne les lectures pendant les événements. Je n’ai jamais vendu une lecture. Ce n’est pas un jugement sur ceux qui le font. C’est une question d’intérêt : je préfère être payée pour vous rendre plus autonome que pour votre prochaine question.
+Ma position : au milieu, d’une façon précise. Je fais payer les cours, donnés par visio, individuellement ou en groupe, quand on me les demande, et je donne les lectures pendant les événements. Je n’ai jamais vendu une lecture. Ce n’est pas un jugement sur ceux qui le font. C’est une question d’intérêt : je préfère être payée pour vous rendre plus autonome que pour votre prochaine question.
 
 **Ce que je surveillerais, ce n’est pas si un tarologue fait payer, mais si son prix le récompense de vous laisser dans le doute.** Le paiement à la question et l’abonnement qui se renouvelle tout seul, oui ; un prix annoncé pour une heure annoncée, non. Je raconte comment je m’y prends dans [ce que je facture, et ce que j’offre](/fr/blog/ce-que-je-fais-payer/).
 

@@ -1,6 +1,6 @@
 ---
 title: "Ce que je fais payer (les cours) et ce que je donne (les lectures)"
-description: "Ce que je fais payer au tarot (des cours particuliers en visio, sur demande), pourquoi je donne les lectures, et si un tarologue doit se faire payer."
+description: "Ce que je fais payer au tarot (des cours en visio, seul ou en groupe, sur demande), pourquoi je donne les lectures, et si un tarologue doit se faire payer."
 translationKey: "post-what-i-charge-for"
 type: blog
 date: 2026-10-24
@@ -9,23 +9,23 @@ tags: ["tarologue payant", "tirage tarot payant", "tirage tarot gratuit", "cours
 image: "covers/what-i-charge-for.jpg"
 imageAlt: "Une longue table en bois aux chaises rentrées, un jeu de cartes et un carnet posés à chaque place"
 imagePrompt: "A long wooden table with empty chairs pulled in, a deck of cards and an open notebook laid at each place, ready for a class. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Je fais payer les cours et je donne les lectures. Un cours, c’est une heure à deux, en visio, que l’on me demande par la page contact, où figure aussi son prix. Les lectures ont lieu gratuitement pendant les événements, et je n’en ai jamais vendu. Ce n’est pas un jugement sur les tarologues qui se font payer : lire est un travail, et un prix honnête est juste. C’est une question d’intérêt : vivre des lectures, c’est avoir besoin que vous reveniez ; vivre de l’enseignement, c’est avoir besoin que vous ayez moins besoin de moi."
+summary: "Je fais payer les cours et je donne les lectures. Un cours se donne en visio, à une personne ou à un groupe, et se demande par la page contact, où figure le prix de l’heure en tête-à-tête. Les lectures ont lieu gratuitement pendant les événements, et je n’en ai jamais vendu. Ce n’est pas un jugement sur les tarologues qui se font payer : lire est un travail, et un prix honnête est juste. C’est une question d’intérêt : vivre des lectures, c’est avoir besoin que vous reveniez ; vivre de l’enseignement, c’est avoir besoin que vous ayez moins besoin de moi."
 ---
-Je fais payer les cours, et je donne les lectures. Un cours particulier coûte de l’argent ; une lecture pendant un de mes événements, non, et je n’en ai jamais vendu une seule. Voici ce qu’il y a de chaque côté de cette ligne, pourquoi je l’ai tracée là, et ce que je pense des tarologues qui la tracent ailleurs.
+Je fais payer les cours, et je donne les lectures. Un cours coûte de l’argent ; une lecture pendant un de mes événements, non, et je n’en ai jamais vendu une seule. Voici ce qu’il y a de chaque côté de cette ligne, pourquoi je l’ai tracée là, et ce que je pense des tarologues qui la tracent ailleurs.
 
 ## Ce que je fais payer {#ce-que-je-fais-payer}
 
-Une seule chose, et c’est de l’enseignement : le cours particulier, en visio.
+Une seule chose, et c’est de l’enseignement : le cours, en visio, que vous veniez seul ou à plusieurs.
 
-Le cours se fait à deux, pendant une heure, dans votre fuseau horaire, et seulement quand vous me le demandez. Vous ne me donnez aucun contexte, on tire, vous lisez d’abord, je lis après vous, et on compare. Quand ça ne colle pas, on cherche pourquoi.
+Seul avec moi, il dure une heure. Il a lieu dans votre fuseau horaire, et seulement quand vous me le demandez. Vous lisez une carte, souvent une que vous n’avez jamais étudiée, et je vous dis où vous avez vu juste et où vous vous êtes trompé.
 
-La première carte arrive avant la moindre théorie. Vous repartez avec les clés de lecture utilisées, par écrit, sans abonnement ni suite obligatoire. Il n’y a ni niveaux ni certificat.
+La première carte arrive avant la moindre théorie ; les clés de lecture du parcours viennent ensuite. Vous repartez sans abonnement ni suite obligatoire, et il n’y a ni niveaux ni certificat.
 
 Le prix, TTC, figure sur [la page contact](/fr/contact/), d’où l’on demande aussi un cours. Je préfère que vous le lisiez là plutôt que dans un article qui risque de vieillir.
 
 ## Ce que je donne {#ce-que-je-donne}
 
-Les lectures. Elles ont lieu pendant les événements : des soirées en ligne où quelques personnes sont tirées au sort et lues l’une après l’autre, sans m’avoir rien dit ; des rencontres en personne ; des webinaires sur une clé de lecture, avec des questions à la fin.
+Les lectures. Elles ont lieu pendant les événements, en ligne : des soirées où quelques personnes sont tirées au sort et lues l’une après l’autre, sans m’avoir rien dit, et des webinaires sur une clé de lecture, avec des questions à la fin.
 
 C’est comme ça depuis le début. Les [lectures à l’aveugle que j’ai comptées](/fr/blog/le-tarot-marche-t-il-300-tirages/) étaient toutes gratuites, parce que je voulais savoir si ça marchait, pas en vivre.
 

@@ -1,10 +1,10 @@
 ---
 title: "Learn tarot online, wherever you are: free to start, one to one by video"
-description: "Learn tarot online with Maison Tarot, in any time zone: a free course, the 78 cards and their lenses, free live events, and video lessons on request, one to one or in a group."
+description: "Learn tarot online with Maison Tarot, in any time zone: a free course, the 78 cards and their lenses, free live events, and video lessons when you ask, alone or with others."
 translationKey: learn-online
 eyebrow: "online, from anywhere"
 h1: "Learn tarot <em>online</em>, wherever you are."
-lede: "The course is free and keeps no hours. The events are free, live and online. Lessons with me are by video, on request, one to one or in a group. Wherever you are, the table is a screen."
+lede: "The course is free and keeps no hours. The events are free, live and online. Lessons with me happen by video when you ask, just you or a whole group. Wherever you are, the table is a screen."
 navTitle: "Online lessons"
 aliases:
   - "/usa/"
@@ -66,7 +66,7 @@ The [free course](/learn-tarot/) runs on your clock: you follow it at your own p
 
 I teach from Paris, so my free readings nights and webinars keep Paris time. An event at 8 pm in Paris starts at 7 pm in London and, for most of the year, at 2 pm in New York and 11 am in Los Angeles.
 
-When you'd like me on the other side of the screen, [write to me for a lesson](/contact/). It happens by video, one to one or in a group, arranged on request at an hour that works where you are.
+When you'd like me on the other side of the screen, [write to me for a lesson](/contact/). Just you or several of you, at an hour we set together that works where you are.
 
 ## What it costs {#price}
 

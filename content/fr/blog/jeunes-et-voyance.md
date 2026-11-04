@@ -64,4 +64,4 @@ Pas des interdits, quelques repères.
 
 ## Apprendre plutôt que consulter {#apprendre}
 
-Si le tarot vous attire, le plus beau cadeau à vous faire est d’apprendre à le lire vous-même plutôt que de payer quelqu’un pour le faire. C’est moins cher, c’est plus honnête, et vous découvrirez assez vite ce que vous savez déjà. Tout commence sur [la page pour apprendre le tarot](/fr/apprendre-le-tarot/) ; pour essayer à plusieurs sans rien payer, il y a [les événements gratuits](/fr/evenements/).
+Si le tarot vous attire, le plus beau cadeau à vous faire est d’apprendre à le lire vous-même plutôt que de payer quelqu’un pour le faire. C’est moins cher, c’est plus honnête, et vous découvrirez assez vite ce que vous savez déjà. Tout commence sur [la page pour apprendre le tarot](/fr/apprendre-le-tarot/) ; pour voir une lecture se faire en direct, sans rien payer, il y a [les événements gratuits](/fr/evenements/).

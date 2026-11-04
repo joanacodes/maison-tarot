@@ -69,4 +69,4 @@ La règle vaut pour vous autant que pour moi, et c’est l’exercice le plus ut
 5. Sur deux colonnes, notez chacune de vos phrases et, en regard, ce qu’elle en dit.
 6. Ce qui n’a pas été confirmé reste noté comme un raté : pas de deuxième carte pour rattraper.
 
-Faites-le dix fois et vous saurez quelque chose sur vous que personne ne peut vous raconter. Si vous préférez vous lancer avec quelqu’un à côté, c’est exactement ce qu’on fait aux [événements gratuits](/fr/evenements/) : on tire au sort, on ne dit rien, et on compare après.
+Faites-le dix fois et vous saurez quelque chose sur vous que personne ne peut vous raconter. Si vous préférez d’abord la voir à l’œuvre, c’est exactement ce qu’on fait aux [événements gratuits](/fr/evenements/) : on tire au sort, on ne dit rien, et on compare après.

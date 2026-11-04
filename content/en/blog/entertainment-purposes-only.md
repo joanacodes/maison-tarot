@@ -17,7 +17,7 @@ summary: "‘For entertainment purposes only’ means a reader promises no outco
 
 It’s a disclaimer: a statement that the service guarantees no result and doesn’t replace medical, legal, financial or psychological advice. You’ll find it at the bottom of readers’ websites, on price lists and booking pages, usually in a smaller font than everything else.
 
-At Maison Tarot it sits at the top of [the disclaimers page](/disclaimers/#entertainment): one-to-one lessons and free readings alike are for entertainment purposes only, no outcome is guaranteed, and none of it stands in for a doctor, a lawyer, a financial adviser or a therapist.
+At Maison Tarot it sits at the top of [the disclaimers page](/disclaimers/#entertainment): lessons, whether one to one or in groups, and free readings alike are for entertainment purposes only, no outcome is guaranteed, and none of it stands in for a doctor, a lawyer, a financial adviser or a therapist.
 
 What it doesn’t mean is “this is a joke”. A film is entertainment, and a good one can change how you see your week. A reading can do the same: it holds your attention for a while, shows you something, and then it stops. The English word comes from the French *entretenir*, to hold together, and I like that meaning better than the one with a laugh track.
 

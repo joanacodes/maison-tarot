@@ -1,6 +1,6 @@
 ---
 title: "Where to find people to read tarot for (who'll tell you nothing)"
-description: "Where to find people to read tarot for while you learn: online groups, letters to strangers, friends who play by the rules, free events, and how to ask with consent."
+description: "Where to find people to read tarot for while you learn: online groups, letters to strangers, friends who play by the rules, a lesson, and how to ask with consent."
 translationKey: "post-where-to-find-people-to-read-for"
 type: blog
 date: 2026-10-24
@@ -9,9 +9,9 @@ tags: ["people to read tarot for", "tarot practice", "free tarot readings", "tar
 image: "covers/where-to-find-people-to-read-for.jpg"
 imageAlt: "A phone on a wooden table showing a blurred group chat, next to a tarot deck and a notebook"
 imagePrompt: "A phone lying on a wooden table showing a blurred group chat, next to a squared tarot deck and a closed notebook. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "You can find people to read tarot for in online groups where people ask for readings (Discord servers, Facebook tarot groups), in pen-pal apps where you can write to strangers, among friends willing to play by the rules, and at free events where readers practise together. Wherever you find them, two conditions stay the same: they say yes before you read, and they tell you nothing — no question, no context — then confirm or not afterwards. That’s what turns a favour into real practice."
+summary: "You can find people to read tarot for in online groups where people ask for readings (Discord servers, Facebook tarot groups), in pen-pal apps where you can write to strangers, and among friends willing to play by the rules. Wherever you find them, two conditions stay the same: they say yes before you read, and they tell you nothing — no question, no context — then confirm or not afterwards. That’s what turns a favour into real practice."
 ---
-People to read for are easier to find than you’d think: online groups where people ask for readings, strangers who want a message, friends willing to play by the rules, free events. Wherever you find them, two conditions don’t change. They say yes before you read, and they tell you nothing until you’ve finished.
+People to read for are easier to find than you’d think: online groups where people ask for readings, strangers who want a message, friends willing to play by the rules. Wherever you find them, two conditions don’t change. They say yes before you read, and they tell you nothing until you’ve finished.
 
 ## Online groups where people ask for readings {#online-groups}
 
@@ -49,9 +49,9 @@ You can keep it to one sentence: “I’m learning tarot and practising with vol
 
 **Consent and silence are the two things that turn a favour into practice.** Without them, you’re having a pleasant conversation; with them, you’re learning something about how you read.
 
-## Free events where readers meet {#events}
+## Lessons, and free events to watch first {#events}
 
-If you’d rather practise somewhere set up for it, Maison Tarot runs [free events](/events/), online and in person. The in-person meetups are where we read, compare and talk. The online evenings are for watching first: a few people drawn at random each get a reading in front of the others, which is a good way to see the silence rule at work before you try it yourself.
+If you’d rather practise somewhere set up for it, that’s what a [lesson](/contact/) is for, whether it’s just you or a group: you read, and I tell you where you’re right and where you’re wrong. The [free events](/events/) are for watching first. They’re online: a few people drawn at random each get a reading in front of the others, which is a good way to see the silence rule at work before you try it yourself.
 
 ## Before the first person sits down {#before-you-start}
 

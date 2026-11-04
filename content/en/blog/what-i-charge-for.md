@@ -1,6 +1,6 @@
 ---
 title: "What I charge for (lessons) and what I give away (readings)"
-description: "What I charge for as a tarot teacher — an hour’s one-to-one lesson by video — and why readings stay free at events. Plus: should tarot readers charge at all?"
+description: "What I charge for as a tarot teacher — lessons by video, for one person or a group — and why readings stay free at events. Plus: should tarot readers charge at all?"
 translationKey: "post-what-i-charge-for"
 type: blog
 date: 2026-10-24
@@ -9,23 +9,23 @@ tags: ["should tarot readers charge", "paid tarot reading", "free tarot reading"
 image: "covers/what-i-charge-for.jpg"
 imageAlt: "A long wooden table with empty chairs pulled in, a deck of cards and a notebook laid at each place"
 imagePrompt: "A long wooden table with empty chairs pulled in, a deck of cards and an open notebook laid at each place, ready for a class. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "I charge for lessons and give readings away. A lesson is one hour by video, one-to-one, given on request; its price is on the contact page. Readings happen free at events, drawn at random, and I have never sold one. That isn’t a judgement on readers who charge: reading is work, and an honest price is fair. It’s a choice about incentives. A practice that lives on readings needs you to come back; one that lives on teaching needs you to need it less."
+summary: "I charge for lessons and give readings away. Lessons are given on request, by video, one-to-one or to a group; the price of a one-to-one hour is on the contact page. Readings happen free at events, drawn at random, and I have never sold one. That isn’t a judgement on readers who charge: reading is work, and an honest price is fair. It’s a choice about incentives. A practice that lives on readings needs you to come back; one that lives on teaching needs you to need it less."
 ---
 I charge for lessons, and I give readings away. A lesson costs money; a reading at one of my events doesn’t, and I have never sold one. Here’s exactly what sits on each side of that line, why I drew it there, and what I think of readers who draw it somewhere else.
 
 ## What I charge for {#what-i-charge-for}
 
-One thing: teaching, one-to-one.
+One thing: teaching, one-to-one or in a group.
 
-A lesson is one hour by video, in your time zone, and it happens on request, whenever you write to ask for one. You tell me nothing, we draw, you read first, I read after you, and we compare. When it doesn’t fit, we look at why. You leave with the lenses we used, in writing, and with no subscription or follow-up you’re obliged to take.
+A lesson is by video, in your time zone, and it happens on request, whenever you write to ask for one; one-to-one, it lasts an hour. It’s practice. Within the first minutes you’re reading a card you’ve never studied, and I tell you what you got right and what you got wrong.
 
-What I teach is the lenses, a way into any card that doesn’t start from seventy-eight memorised meanings, and you put them to work straight away: within the first minutes you’re reading a card you’ve never studied. There are no levels and no certificate.
+Then I teach the lenses the free course lays out, a way into any card that doesn’t start from seventy-eight memorised meanings. There are no levels, no certificate, and no subscription or follow-up you’re obliged to take.
 
-Its price, tax included, is on the contact page. I’d rather you read it there than in an article that might go out of date. Nothing else here has a price.
+The one-to-one price, tax included, is on the contact page. I’d rather you read it there than in an article that might go out of date. Nothing else here has a price.
 
 ## What I give away {#what-i-give-away}
 
-Readings. They happen at events: online evenings where a few people are drawn at random and read one after another, having told me nothing; meetups in person; webinars on one lens with questions at the end.
+Readings. They happen at events: online evenings where a few people are drawn at random and read one after another, having told me nothing, and webinars on one lens with questions at the end.
 
 It has been that way from the start. The [blind readings I counted](/blog/does-tarot-work-300-readings/) were all free, because I wanted to know whether reading worked, not to earn from it.
 

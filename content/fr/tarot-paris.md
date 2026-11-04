@@ -23,7 +23,7 @@ aliases:
   - "/france/tarot-paris/"
 faq:
 - q: Les cours ont-ils lieu en personne à Paris ?
-  a: "Non, même à Paris : les cours se font en visio, sur demande, en tête-à-tête ou en groupe, et les événements gratuits ont lieu en ligne, à l’heure de Paris."
+  a: "Non, même à Paris : les cours se font en visio, sur demande, seul ou à plusieurs, et les événements gratuits ont lieu en ligne, à l’heure de Paris."
 - q: Les prix sont-ils en euros ?
   a: "Oui, sur le site français : un cours particulier d’une heure en visio coûte 60 € TTC. Le parcours, le Jeu et les événements sont gratuits."
 - q: Peut-on se faire tirer les cartes à Paris ?

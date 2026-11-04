@@ -66,4 +66,4 @@ Le carnet attrape aussi le travers inverse : le lecteur qui n’écrit jamais un
 
 Et si, après une période honnête, la plupart des tirages ratent encore, vous êtes libre d’arrêter, ou de continuer pour le plaisir des images. Ni l’un ni l’autre n’est un échec.
 
-Le moyen le plus rapide de remplir le carnet, c’est de lire pour des inconnus qui gardent leur histoire pour eux, comme aux [événements gratuits](/fr/evenements/) : des cartes tirées au sort, aucune explication avant, et on compare après.
+Le moyen le plus rapide de remplir le carnet, c’est de lire pour des inconnus qui gardent leur histoire pour eux. Les [événements gratuits](/fr/evenements/) montrent comment s’y prendre : des cartes tirées au sort, aucune explication avant, et chaque lecture vérifiée après.

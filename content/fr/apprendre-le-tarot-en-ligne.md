@@ -40,13 +40,13 @@ aliases:
 
 Tout commence par [le parcours](/fr/apprendre-le-tarot/), gratuit : les cinq clés de lecture l’une après l’autre, à votre rythme. Il n’a pas d’horaire, donc pas de fuseau. [Le Jeu](/fr/bibliotheque/cartes-tarot/) prend le relais : les 78 cartes lues par leurs clés, avec les symboles, l’Arbre de Vie, l’histoire et les figures du tarot.
 
-Si vous voulez qu’on regarde ensemble votre façon de lire, je donne des cours en visio, sur demande, en tête-à-tête ou en groupe. [Écrivez-moi](/fr/contact/), et on cherche une heure qui tombe bien des deux côtés de l’écran.
+Si vous voulez qu’on regarde ensemble votre façon de lire, je donne des cours en visio, sur demande, à une personne ou à un groupe. [Écrivez-moi](/fr/contact/), et on cherche une heure qui tombe bien des deux côtés de l’écran.
 
 J’enseigne depuis Paris. Bruxelles, Genève, Luxembourg et Monaco sont à la même heure ; à Montréal, une soirée de lectures prévue à 20 h à Paris commence à 14 h.
 
 ## Ce que ça coûte {#prix}
 
-Le parcours, le Jeu et les événements ne coûtent rien. Ce qui se paie, ce sont les cours : une heure en tête-à-tête, en visio, coûte 60 € TTC. Le prix est en euros sur le site français et en livres sur le site anglais.
+Le parcours, le Jeu et les événements ne coûtent rien. Ce qui se paie, ce sont les cours : l’heure seul à seul coûte 60 € TTC. Le prix est en euros sur le site français et en livres sur le site anglais.
 
 ## Les lectures sont gratuites, et en ligne {#lectures}
 

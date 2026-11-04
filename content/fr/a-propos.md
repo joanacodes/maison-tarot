@@ -31,4 +31,4 @@ Et parce qu’une partie de ce qu’on apporte aux cartes n’est pas pour les c
 
 ## Me contacter
 
-Les cours particuliers en visio se demandent par la page [contact](/fr/contact/), comme tout le reste ; vous pouvez aussi écrire à {{< lang-email >}}.
+Les cours en visio, pour une personne ou pour un groupe, se demandent par la page [contact](/fr/contact/), comme tout le reste ; vous pouvez aussi écrire à {{< lang-email >}}.

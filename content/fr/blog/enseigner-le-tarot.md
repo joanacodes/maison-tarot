@@ -68,4 +68,4 @@ Enseignez-les avant que la pratique ne devienne une habitude, parce qu’elles s
 
 Si vous initiez une amie ce week-end, commencez par une carte et les trois questions ci-dessus, et laissez-vous trois essais avant de conclure quoi que ce soit. Quand vos élèves auront besoin de personnes sur qui s’exercer, vous pouvez [organiser ensemble une soirée de tirages gratuits en ligne](/fr/blog/soiree-tirage-gratuit/).
 
-Mon enseignement, vu de l’intérieur, tient en deux choses : [le parcours gratuit](/fr/apprendre-le-tarot/), qui prend les clés de lecture une à une, et des [cours particuliers de soixante minutes en visio](/fr/contact/), que je donne quand on me les demande.
+Mon enseignement, vu de l’intérieur, tient en deux choses : [le parcours gratuit](/fr/apprendre-le-tarot/), qui prend les clés de lecture une à une, et des [cours en visio](/fr/contact/), seul à seul pendant soixante minutes ou en groupe, que je donne quand on me les demande.

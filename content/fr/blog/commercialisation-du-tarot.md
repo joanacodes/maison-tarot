@@ -57,7 +57,7 @@ Je peux me le permettre parce que les cours, eux, sont payants. Tout le monde n�
 
 ## Ma réponse : les cours payants, les tirages gratuits {#ma-reponse}
 
-Je vends des cours, et sous une seule forme : soixante minutes à deux, par visio, à la demande. Les tirages, eux, ont lieu aux événements gratuits, tirés au sort, devant tout le monde.
+Je vends des cours, par visio et à la demande, à une personne seule pendant soixante minutes ou à un groupe. Les tirages, eux, ont lieu aux événements gratuits, tirés au sort, devant tout le monde.
 
 Toujours pour une question d’intérêt. Une pratique qui vit des tirages a besoin qu’on revienne pour des tirages. Une pratique qui vit de l’enseignement, elle, réussit quand vous repartez plus capable, et que vous pouvez davantage vous passer de moi. Et à un événement gratuit, dire « celui-là est raté » ne me coûte rien, alors je le dis à chaque fois.
 

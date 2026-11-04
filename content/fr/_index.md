@@ -36,7 +36,7 @@ offers:
     alt: "Les 78 cartes disposées en cinq rangées"
     details:
       - { q: "Sur une page de carte", a: "Son tableau de clés, ce que montre le dessin, ce que j’en lis, et un exemple de la carte dans un tirage." }
-      - { q: "Le bonus", a: "Trente symboles, l’Arbre de vie, l’histoire des cartes et celles et ceux qui les ont transformées." }
+      - { q: "Le bonus", a: "Trente symboles, l’Arbre de vie, l’histoire du jeu et les personnes qui l’ont transformé." }
   - kicker: "lectures gratuites · en ligne"
     title: "Événements"
     text: "Soirées de lectures gratuites et webinaires, en ligne ; les ateliers y sont annoncés aussi. C’est là que les lectures ont lieu — et elles ne se vendent pas."

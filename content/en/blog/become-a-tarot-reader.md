@@ -33,7 +33,7 @@ At a free event this is easy. Nothing happened, I got it wrong, I say so, we mov
 
 ## What are you selling: readings, or the ability to read? {#what-you-sell}
 
-I sell lessons: an hour by video, one to one, on request. I have never sold a reading, and readings still happen constantly, free, drawn at random at events. This is the choice I'd press you hardest on.
+I sell lessons, by video and on request: an hour one to one, or a group lesson. I have never sold a reading, and readings still happen constantly, free, drawn at random at events. This is the choice I'd press you hardest on.
 
 Sell readings, and your income depends on the same people booking again. That isn't a moral failing; it's arithmetic, and it quietly shapes everything, from how a session ends to which questions you stop refusing in a slow month. A practice that lives on teaching needs people to leave knowing more and needing you less. [What I charge for, and what I give away](/blog/what-i-charge-for/), is the shape of that arithmetic.
 

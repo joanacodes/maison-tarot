@@ -58,6 +58,6 @@ Trois cents tirages gratuits, chaque fois sans connaître ni la question ni la v
 
 ## Quand vous voulez quelqu’un en face {#en-face}
 
-Lire seul apprend beaucoup ; lire devant quelqu’un apprend plus vite. Les [événements](/fr/evenements/) sont gratuits, et c’est là que les lectures ont lieu, devant tout le monde. Pour une heure en tête-à-tête, en visio, [écrivez-moi](/fr/contact/).
+Lire seul apprend beaucoup ; lire devant quelqu’un qui vous dit ce qui tient apprend plus vite. C’est ce qu’est un cours, seul avec moi ou en groupe : [écrivez-moi](/fr/contact/). Les [événements](/fr/evenements/) sont gratuits, et c’est là que les lectures ont lieu, devant tout le monde.
 
 Et si vous préférez d’abord lire tranquillement : [le Guide du lecteur](/fr/guide/) tient les cinq clés en quelques pages, gratuitement, pour toujours.

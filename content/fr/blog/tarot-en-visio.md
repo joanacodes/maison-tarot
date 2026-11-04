@@ -55,6 +55,6 @@ Une partie de mes lectures s’est faite devant d’autres personnes : en appels
 4. Gardez un visage neutre si vous pouvez ; réagissez à la fin.
 5. Notez ce qui a été dit. Les confirmations arrivent parfois des jours plus tard.
 
-Mes [cours particuliers](/fr/contact/) ont lieu en visio, une heure à chaque fois, quand vous me les demandez. Je n’y lis pas pour vous, je vous apprends à lire : vous ouvrez la lecture de la carte, je donne la mienne ensuite, et nous confrontons les deux. Pour savoir ce qu’un écran fait à une lecture, c’est une bonne façon de le découvrir des deux côtés.
+Mes [cours](/fr/contact/) ont lieu en visio, quand vous me les demandez, en tête-à-tête pendant une heure ou en groupe. Je n’y lis pas pour vous, je vous apprends à lire : vous lisez la carte, je vous signale ce qui est exact et ce qui ne colle pas, puis viennent les clés de lecture. Pour savoir ce qu’un écran fait à une lecture, c’est une bonne façon de le découvrir du côté de celui qui lit.
 
 Et si vous apprenez et cherchez des gens sur qui vous entraîner, c’est en ligne que j’ai trouvé les miens, grâce à un groupe Discord, des groupes Facebook et une application de correspondance. J’ai rassemblé [mes pistes pour dénicher des gens à lire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/), des personnes ravies de ne rien vous dire.

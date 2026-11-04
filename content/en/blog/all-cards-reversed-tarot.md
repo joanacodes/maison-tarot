@@ -65,4 +65,4 @@ And if you notice you’re asking again and again, hoping for an upright spread 
 4. Write one sentence for the whole spread.
 5. Put the deck away until tomorrow, and reread the sentence in the evening.
 
-Once your own deck behaves, try other people’s cards: at the [free events](/events/), someone tells you nothing, you read, and you compare after.
+Once your own deck behaves, try other people’s cards: in a [lesson](/contact/), you read and I tell you what holds and what doesn’t.

@@ -19,7 +19,7 @@ Vous vous inscrivez. Le soir, quelques personnes sont tirées au sort — six, e
 
 Puis vous me dites si ça a pris. Si oui, tant mieux. Sinon, je dis « celle-là est ratée », ça va dans le carnet, et on passe à la personne suivante. Les autres regardent, posent des questions, apprennent — c’est le but de le faire en public. C’est une lecture, mais c’est aussi une leçon.
 
-Personne ne se voit rien vendre. Il n’y a pas de « réservez une lecture privée pour aller plus loin », parce que la Maison ne vend pas de lectures du tout — elle vend des [leçons particulières, en visio et sur demande](/fr/contact/), et vous en entendrez parler exactement une fois, à la fin, par la personne qui a passé la soirée à dire à des inconnus où elle s’est trompée.
+Personne ne se voit rien vendre. Il n’y a pas de « réservez une lecture privée pour aller plus loin », parce que la Maison ne vend pas de lectures du tout — elle vend des [leçons en visio, sur demande, particulières ou en groupe](/fr/contact/), et vous en entendrez parler exactement une fois, à la fin, par la personne qui a passé la soirée à dire à des inconnus où elle s’est trompée.
 
 ## Ce qui est refusé, même gratuitement {#refuse}
 
@@ -40,4 +40,4 @@ Ailleurs, une lecture gratuite est souvent le premier coup : elle finit sur quel
 
 ## Où sont les lectures {#ou}
 
-Les prochains événements gratuits sont sur la [page Événements](/fr/evenements/), en ligne et parfois en personne, et le [Guide du lecteur](/fr/guide/) vous prévient quand un nouveau est programmé. Si vous préférez apprendre à le faire vous-même plutôt qu’être lu·e — c’est à ça que sert la Maison, et ça commence par [une carte, aujourd’hui](/fr/apprendre-le-tarot/).
+Les prochains événements gratuits, en ligne, sont sur la [page Événements](/fr/evenements/), et le [Guide du lecteur](/fr/guide/) vous prévient quand un nouveau est programmé. Si vous préférez apprendre à le faire vous-même plutôt qu’être lu·e — c’est à ça que sert la Maison, et ça commence par [une carte, aujourd’hui](/fr/apprendre-le-tarot/).

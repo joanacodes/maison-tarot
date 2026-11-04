@@ -100,4 +100,4 @@ Vous n’avez pas besoin de croire mes chiffres : voici comment obtenir les vôt
 4. Sur les phrases survivantes, notez lesquelles ont été confirmées, et lesquelles non.
 5. Faites-le dix fois avant de tirer la moindre conclusion sur vous-même.
 
-Mettre côte à côte l’impression d’avoir vu juste et le score inscrit sur le papier, voilà ce qu’un lecteur peut s’offrir de plus utile. Si vous préférez le faire avec quelqu’un à côté, passez à [un de mes événements gratuits](/fr/evenements/) : le hasard désigne les personnes lues, et on compare à la fin.
+Mettre côte à côte l’impression d’avoir vu juste et le score inscrit sur le papier, voilà ce qu’un lecteur peut s’offrir de plus utile. Vous pouvez aussi regarder ces vérifications en direct, à [un de mes événements gratuits](/fr/evenements/) : le hasard désigne les personnes lues, et chaque lecture est comparée à la fin.

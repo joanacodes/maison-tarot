@@ -55,6 +55,6 @@ At the far end of distance there’s the pick-a-card video, recorded by someone 
 4. Keep a straight face if you can; react at the end.
 5. Write down what was said. Confirmations sometimes come days later.
 
-I teach one-to-one by video, sixty minutes at a time, whenever someone [asks me for a lesson](/contact/). It isn’t a reading: your reading of the card comes first, mine second, and then we set the two side by side. If you want to see what a screen does to a reading, that’s a good way to find out from both sides.
+I teach over video whenever someone [asks me for a lesson](/contact/), either one to one, for sixty minutes, or in a group. It isn’t a reading, it’s practice: you read the card, I tell you where you were right and where you weren’t, then I teach the lenses. If you want to see what a screen does to a reading, reading through one yourself is a good way to find out.
 
 And if you’re learning and need people to practise on, online is where I found mine, through a Discord group, Facebook groups and a pen-pal app. I’ve written up [where to find people to read for](/blog/where-to-find-people-to-read-for/), people who will happily tell you nothing.

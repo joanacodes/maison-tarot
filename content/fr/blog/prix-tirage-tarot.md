@@ -58,7 +58,7 @@ Certaines choses se vendent comme un supplément et ne devraient pas :
 
 ## Ce que je fais payer, et ce que je ne fais pas payer {#mes-prix}
 
-Je ne vends pas de tirages, donc je suis en dehors de ce marché. Je vends des cours — des leçons individuelles d’une heure, en visio, à la demande — et les tirages sont gratuits aux événements. Le détail, prix compris, est dans [ma page sur ce que je vends et ce que j’offre](/fr/blog/ce-que-je-fais-payer/), et j’explique pourquoi j’ai fait ce choix [dans un article sur le tarot devenu produit](/fr/blog/commercialisation-du-tarot/).
+Je ne vends pas de tirages, donc je suis en dehors de ce marché. Je vends des cours — des leçons en visio, à la demande, individuelles pendant une heure ou en groupe — et les tirages sont gratuits aux événements. Le détail, prix compris, est dans [ma page sur ce que je vends et ce que j’offre](/fr/blog/ce-que-je-fais-payer/), et j’explique pourquoi j’ai fait ce choix [dans un article sur le tarot devenu produit](/fr/blog/commercialisation-du-tarot/).
 
 Une limite honnête : aucune grille tarifaire ne vous dira ce qu’un tirage vaut pour vous. Ça dépend de ce que vous en faites ensuite, et un tirage n’est pas une raison d’agir.
 

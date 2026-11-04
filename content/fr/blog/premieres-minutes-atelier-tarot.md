@@ -39,7 +39,7 @@ Quelque chose vient. Vous le dites, avec un peu de surprise, sans trop savoir d�
 
 Rien ne vient. Ça arrive aussi, et c’est le plus souvent la pression : vous voulez bien faire, alors la porte reste fermée. Décrivez plutôt ce qu’il y a sur la carte — les couleurs, le personnage, le décor. Ça compte déjà, et on en parle ensemble. J’ai écrit un article pour [les jours où la carte reste muette](/fr/blog/je-ne-ressens-rien-tarot/).
 
-Personne n’est noté. Vous vous tromperez pendant l’heure, et nous regarderons chaque erreur ensemble : ce sont elles qui font le plus progresser. Quand je lis à mon tour, vous vous entraînerez à me dire ce qui a résonné pour vous — [faire un retour avec bienveillance](/fr/blog/faire-un-retour-a-un-tarologue/) fait partie du travail.
+Personne n’est noté. Vous vous tromperez pendant l’heure, et je vous dirai où, sans oublier ce que vous avez vu juste : ce sont les erreurs qui font le plus progresser. Un retour précis, sans détour et sans dureté, fait partie du travail ; j’explique comment je m’y prends dans [faire un retour avec bienveillance](/fr/blog/faire-un-retour-a-un-tarologue/).
 
 ## Puis la clé de lecture arrive {#puis-la-cle}
 
@@ -51,7 +51,7 @@ Entre le début et la fin de l’heure, la curiosité reste la même. Ce qui cha
 
 ## Le format, concrètement {#format}
 
-Un cours dure une heure, en tête-à-tête et en visio, et il a lieu quand vous me le demandez. Pas de niveaux, pas de certificat, pas d’ordre imposé. On commence en général par les couleurs, parce que c’est la clé de lecture qui se voit le plus vite.
+Un cours se fait en visio, seul avec moi ou en groupe, et il a lieu quand vous me le demandez ; en tête-à-tête, il dure une heure. Pas de niveaux, pas de certificat, pas d’ordre imposé. On commence en général par les couleurs, parce que c’est la clé de lecture qui se voit le plus vite.
 
 Venez avec un Rider-Waite-Smith. En revanche, on n’y apprend ni 78 significations par cœur, ni à purifier ses cartes à la sauge, ni à vendre des tirages.
 
@@ -59,4 +59,4 @@ Venez avec un Rider-Waite-Smith. En revanche, on n’y apprend ni 78 significati
 
 Si vous voulez goûter à ces premières minutes chez vous, tirez une carte ce soir et suivez à voix haute les trois temps décrits plus haut. [Comment lire le tarot quand on débute](/fr/blog/apprendre-a-lire-le-tarot-debutant/) vous donne la phrase à vous dire avant de commencer. Et si vous préférez regarder avant d’essayer, rejoignez un [événement gratuit](/fr/evenements/) : on y tire les cartes devant du monde.
 
-Quand vous aurez envie de l’heure entière, passez par [la page contact](/fr/contact/) : je donne ces cours particuliers en visio, sur demande. Pour avancer seul en attendant, [les pages Apprendre le tarot](/fr/apprendre-le-tarot/) reprennent gratuitement les clés une à une. Venez avec un jeu et votre curiosité ; c’est en forgeant qu’on devient forgeron.
+Quand vous aurez envie de l’heure entière, passez par [la page contact](/fr/contact/) : je donne ces cours en visio, sur demande. Pour avancer seul en attendant, [les pages Apprendre le tarot](/fr/apprendre-le-tarot/) reprennent gratuitement les clés une à une. Venez avec un jeu et votre curiosité ; c’est en forgeant qu’on devient forgeron.

@@ -64,4 +64,4 @@ Not rules; a few landmarks.
 
 ## Learn rather than consult {#learn}
 
-If tarot draws you in, the best present you can give yourself is to learn to read it rather than pay someone to do it for you. It costs less, it's more honest, and you'll find out quickly how much you already know. Everything starts on [the learn tarot page](/learn-tarot/); and if you'd like to try it with other people, for free, there are [the events](/events/).
+If tarot draws you in, the best present you can give yourself is to learn to read it rather than pay someone to do it for you. It costs less, it's more honest, and you'll find out quickly how much you already know. Everything starts on [the learn tarot page](/learn-tarot/); and if you'd like to watch it done live, for free, there are [the events](/events/).

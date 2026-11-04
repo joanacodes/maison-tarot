@@ -68,4 +68,4 @@ The rule applies to you as much as to me, and it's the most useful exercise I kn
 5. Keep two columns: what you said, what they confirmed.
 6. If it's a miss, write "miss". No second card to rescue it.
 
-Do it ten times and you'll know something about yourself nobody else can tell you. If you'd rather start with someone beside you, that's how the [free events](/events/) work: names drawn at random, nothing said, and we compare afterwards.
+Do it ten times and you'll know something about yourself nobody else can tell you. If you'd rather see it done first, that's how the [free events](/events/) work: names drawn at random, nothing said, and we compare afterwards.
