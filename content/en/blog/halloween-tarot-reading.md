@@ -52,7 +52,7 @@ There’s usually a gentler question underneath — “how do I look after mysel
 
 Where it happens changes what to expect. At a party, other people are listening, so a careful reader keeps it light, and you can ask to step aside or stop. At a fair or a stall, decide what you’re willing to spend before you sit down, and notice whether the reader gives you room to say “no, that doesn’t fit”.
 
-Online, at a free event, you may be one of several people read in front of the others. I’ve written [a short guide for anyone about to be read for free](/blog/before-a-free-online-reading/): how it works at Maison Tarot, and what to watch for elsewhere.
+Online, at a free reading night, you may be one of several people read in front of the others. If the free reading ends on something only the reader can fix, for a price, that’s a hook: [the red flags of a fake reader](/blog/how-to-spot-a-fake-tarot-reader/) list the others.
 
 Wherever you are, two signs tell you it isn’t a reading but a sale: urgency (“we need to go deeper, today”) and a curse that only this person can lift.
 

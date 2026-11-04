@@ -59,7 +59,7 @@ Honesty is what makes a free night worth more than a paid one that hides its mis
 - Sell nothing: no closing pitch for a paid one-to-one reading. If you teach, mention it once, at the end, after an evening of saying where you got it wrong.
 - Write it down afterwards: what you said, and what was confirmed.
 
-People who’ve been to a free reading elsewhere sometimes arrive braced for a pitch. [What to know before a free online reading](/blog/before-a-free-online-reading/) is the page I’d send them before the night, so they know what to expect.
+People who’ve been to a free reading elsewhere sometimes arrive braced for a pitch. Tell them before the night that nothing will be sold, and point them to [the red flags of a fake reader](/blog/how-to-spot-a-fake-tarot-reader/), so they can check for themselves.
 
 ## Your first night {#next-step}
 

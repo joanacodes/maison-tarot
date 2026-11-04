@@ -11,7 +11,7 @@ imageAlt: "Une petite table en bois et deux chaises au fond d’une salle nue, d
 imagePrompt: "A small wooden table with two chairs at the front of a plain room, several rows of empty chairs facing it, a deck of cards resting on the table. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
 summary: "Quand vingt personnes regardent, les cartes ne changent pas, mais trois choses changent. Le consentement se donne deux fois : pour être lu, et pour être lu devant les autres. Ce qui se dit à voix haute demande un tri : les grandes lignes du tirage vont à la salle, les détails privés à la personne, quand elle le choisit. Et décliner une question doit se faire assez gentiment pour que personne ne se sente grondé en public. Le trac est normal : ralentissez, décrivez la carte avant de l’interpréter, et dites un raté à voix haute."
 ---
-Lire devant vingt personnes ne change pas les cartes. Ça change la salle : qui a accepté quoi, ce qui peut se dire à voix haute, et le calme qu’il faut garder pendant que le corps, parfois, ne suit pas. J’ai lu en public en direct sur Facebook et aux événements gratuits de Maison Tarot ; voici ce que je garde en tête.
+Lire devant vingt personnes ne change pas les cartes. Ça change la salle : qui a accepté quoi, ce qui peut se dire à voix haute, et le calme qu’il faut garder pendant que le corps, parfois, ne suit pas. J’ai lu en public en direct sur Facebook et en appel de groupe ; voici ce que je garde en tête.
 
 ## Ce qu’un public change {#ce-qui-change}
 
@@ -25,7 +25,7 @@ En public, la règle du silence sert plus que partout ailleurs. La personne lue 
 
 Où que l’on soit, un oui passe avant la première carte. En public, le consentement se donne deux fois : pour être lu, et pour être lu devant les autres. Une lecture devant d’autres est une lecture devant d’autres : vérifiez que la personne est à l’aise avec ça avant la première carte.
 
-Aux événements de Maison Tarot, les gens s’inscrivent et sont tirés au sort : ils ont donc choisi d’y être. Je vérifie quand même à la table, avec une phrase qui rend le « non » facile : « Ça vous va d’être lue ici, devant tout le monde ? Aucun souci si ce n’est pas le cas. »
+Quand les gens s’inscrivent et sont tirés au sort, ils ont choisi d’y être. Vérifiez quand même à la table, avec une phrase qui rend le « non » facile : « Ça vous va d’être lue ici, devant tout le monde ? Aucun souci si ce n’est pas le cas. »
 
 Je ne lis pas quelqu’un du public qui ne s’est pas proposé, même pour rire : ce serait comme fouiller dans sa chambre. Et quelqu’un qui ne se sait pas observé ne s’ouvre pas : on n’en saisit que des bribes, et on serait tenté d’en faire tout un récit.
 
@@ -65,4 +65,4 @@ Les mains peuvent trembler, le cœur s’emballer, la voix accélérer. C’est 
 
 ## Avant votre premier tirage en public {#avant}
 
-Annoncez les règles dès le début : la personne ne dit rien d’elle avant, certains sujets restent hors de la table, les ratés arrivent et vous le direz, et chacun peut arrêter à tout moment. La salle sait à quoi s’attendre, et vous aussi. Pour voir comment ça se passe avant d’essayer, venez regarder un [événement gratuit](/fr/evenements/) ; le jour où vous voudrez organiser le vôtre, voici [comment animer une soirée de tirages gratuits en ligne](/fr/blog/soiree-tirage-gratuit/).
+Annoncez les règles dès le début : la personne ne dit rien d’elle avant, certains sujets restent hors de la table, les ratés arrivent et vous le direz, et chacun peut arrêter à tout moment. La salle sait à quoi s’attendre, et vous aussi. Et le jour où vous voudrez organiser vos propres tirages en public, voici [comment animer une soirée de tirages gratuits en ligne](/fr/blog/soiree-tirage-gratuit/).

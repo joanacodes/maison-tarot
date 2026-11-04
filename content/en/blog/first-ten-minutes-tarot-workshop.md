@@ -1,4 +1,6 @@
 ---
+# Hidden (Nov 2026): it described the lessons, no longer offered. Its address leads to Learn. To bring it back: draft: false, and remove the alias from learn-tarot.md.
+draft: true
 title: "The first ten minutes of a tarot lesson: a card before any explanation"
 description: "Why I put a card in your hands before any explanation when I teach tarot, what those first ten minutes ask of you, and why nobody fails them."
 translationKey: "post-first-ten-minutes-tarot-workshop"

@@ -1,4 +1,6 @@
 ---
+# Hidden (Nov 2026): it was about the lessons and free readings, which are no longer offered. Its address leads to About. To bring it back: draft: false, and remove the alias from about.md.
+draft: true
 title: "What I charge for (lessons) and what I give away (readings)"
 description: "What I charge for as a tarot teacher — lessons by video, for one person or a group — and why readings stay free at events. Plus: should tarot readers charge at all?"
 translationKey: "post-what-i-charge-for"

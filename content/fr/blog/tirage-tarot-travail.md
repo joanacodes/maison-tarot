@@ -67,4 +67,4 @@ Cette ligne ne compte que des arcanes mineurs. Quand l’un des arcanes majeurs 
 
 Notez votre décision à côté du tirage, avec la date. Dans trois mois, relisez les deux : les cartes, et ce que vous avez fait. C’est comme ça qu’on apprend ce que valent ses lectures — non pas en se demandant si les cartes « avaient raison », mais si elles vous ont aidé à voir.
 
-Si vous avez choisi de partir, [un tirage en cinq cartes pour votre premier mois](/fr/blog/tirage-nouveau-travail/) prend le relais. Et pour relire votre propre tirage devant quelqu’un qui maîtrise les clés de lecture et vous dit ce qui tient, écrivez-moi : je donne des [cours individuels d’une heure, par visio](/fr/contact/), sur demande.
+Si vous avez choisi de partir, [un tirage en cinq cartes pour votre premier mois](/fr/blog/tirage-nouveau-travail/) prend le relais. Et pour relire votre propre tirage carte par carte, [le Jeu](/fr/bibliotheque/cartes-tarot/) donne à chacune sa page, avec ses clés de lecture.

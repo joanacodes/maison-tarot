@@ -1,4 +1,6 @@
 ---
+# Hidden (Nov 2026): it described the free events, now hidden. Its address leads to the fake-reader article. To bring it back: draft: false, and remove the alias there.
+draft: true
 title: "What to know before a free online tarot reading (and how Maison Tarot’s events work)"
 description: "Free online readings at Maison Tarot: you tell the reader nothing, a few people are drawn at random, each gets one reading in front of the others, and the misses are said out loud. What to expect, what’s refused, what to do with what you hear — and how to recognise a “free reading” elsewhere that is really a hook."
 translationKey: post-free

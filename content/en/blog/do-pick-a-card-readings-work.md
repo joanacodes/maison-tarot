@@ -37,7 +37,7 @@ Three things, in my experience of watching a lot of them since.
 
 **Specificity over flattery.** The bad ones tell every pile that they're special, that someone is thinking about them, that abundance is coming. That's [Barnum](/blog/why-tarot-readings-feel-accurate/), spread across four piles. The good ones commit to something — "you left a job you were good at and you're pretending it was a relief" — and accept that three piles out of four won't relate.
 
-**No funnel.** The video that changed me sold me nothing. No "book a personal reading for what this means for you", no "extended version on Patreon". [The moment a free reading exists to lead somewhere](/blog/before-a-free-online-reading/), it stops being a gift.
+**No funnel.** The video that changed me sold me nothing. No "book a personal reading for what this means for you", no "extended version on Patreon". [The moment a free reading exists to lead somewhere](/blog/how-to-spot-a-fake-tarot-reader/), it stops being a gift.
 
 **The reader's willingness to be wrong out loud.** "If this isn't you, that's fine, skip to the next pile." The ones who say it are the ones worth watching.
 

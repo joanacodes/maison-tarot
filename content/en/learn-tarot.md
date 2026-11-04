@@ -4,6 +4,7 @@ description: "Learn to read the Rider-Waite-Smith tarot with five lenses — col
 translationKey: learn
 # Mènent ici : l'ancien index de la Bibliothèque, et les pages de ville et « en ligne » masquées (nov. 2026), avec leurs anciennes adresses.
 aliases:
+  - "/blog/first-ten-minutes-tarot-workshop/"
   - "/library/"
   - "/tarot-london/"
   - "/uk/"

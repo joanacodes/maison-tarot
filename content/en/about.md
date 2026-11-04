@@ -6,6 +6,9 @@ eyebrow: "about"
 h1: "A house, a teacher, and no <em>gift</em>."
 lede: "Maison Tarot is a house: a school, a library, a tea room, a place that smells of wood and plants. I live in it. I welcome you, teach you to read, and count my misses."
 navTitle: "About"
+# A hidden article about the old offer leads here.
+aliases:
+  - "/blog/what-i-charge-for/"
 ---
 ## Who I am
 
