@@ -33,6 +33,11 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 - **Sign colours, aligned.** The table on the astrology page gave eight signs different colours from their own pages; Virgo, for instance, was "beige, brown" in the table and "blue, grey" on its page. The table now follows the sign pages, which come from your notes.
 - **Depression.** Your notes ask that nothing about depression be used. Pisces and Black listed it among their keywords; they no longer do, in either language. Two of your published articles, *Tarot and mental health* and *Shadow work for beginners*, name depression as a reason to see a professional. They're yours, and unchanged.
 - **Covers that still show a group.** Three articles still picture a table set for several people: *What I charge for*, *A place for tarot readers who already read* and *The first ten minutes*. You may want new pictures for them. The last one's address still contains "workshop": addresses never change, so Google keeps what it knows.
+- **Lesson details to confirm.** A few articles say what a lesson covers, in words that fit your description but go a little further. Tell me if any isn't how you teach:
+  - *The first ten minutes* (EN) and *Les premières minutes d'un cours* (FR): lessons usually start with colours, and you bring a Rider-Waite-Smith deck;
+  - *Tirage nouveau travail*: in an hour, a lesson goes through the rank, the element and the number;
+  - *Décision et tarot*: a lesson teaches you to lay out a decision;
+  - *Affirmations ou positivité toxique*: a lesson teaches you to say a hard thing gently.
 - **Legal texts keep their legal wording.** The terms of sale and the disclaimers kept their exact sentences, even where another page quotes them.
 - **Without sales** a legal notice would still be required. A private person with a non-commercial site may stay anonymous by giving their details to the host only, but selling lessons is a professional activity, so the notice names you. It now shows your business address, never your home.
 
