@@ -12,7 +12,7 @@ hreflangRegion: fr-FR
 areaServed:
 - Paris, France
 h1: Le tarot à <em>Paris</em>
-intro: "C’est à Paris que je vis et que j’enseigne. Presque tout se passe en ligne : le parcours et les soirées de lectures sont gratuits, et un cours particulier en visio se demande quand vous le souhaitez."
+intro: "C’est à Paris que je vis et que j’enseigne. Tout se passe en ligne : le parcours et les soirées de lectures sont gratuits, et un cours particulier en visio se demande quand vous le souhaitez."
 navTitle: Paris
 tags:
 - tarot Paris
@@ -23,11 +23,11 @@ aliases:
   - "/france/tarot-paris/"
 faq:
 - q: Les cours ont-ils lieu en personne à Paris ?
-  a: "Non, même à Paris : les cours particuliers se font en visio, sur demande. Les événements gratuits ont lieu en ligne, à l’heure de Paris, à part une rencontre en personne de temps en temps, annoncée sur la page des événements."
+  a: "Non, même à Paris : les cours se font en visio, sur demande, en tête-à-tête ou en groupe, et les événements gratuits ont lieu en ligne, à l’heure de Paris."
 - q: Les prix sont-ils en euros ?
   a: "Oui, sur le site français : un cours particulier d’une heure en visio coûte 60 € TTC. Le parcours, le Jeu et les événements sont gratuits."
 - q: Peut-on se faire tirer les cartes à Paris ?
-  a: Pas contre paiement. Les lectures ont lieu pendant des événements gratuits, en ligne ou lors d’une rencontre.
+  a: Pas contre paiement. Les lectures ont lieu pendant des événements gratuits, en ligne.
 local:
   shops: []
   events: []
@@ -42,7 +42,7 @@ Pour une heure avec moi, demandez un cours particulier depuis la [page contact](
 
 ## Se retrouver {#se-retrouver}
 
-Les événements sont gratuits et se passent surtout en ligne : des soirées de lectures et des webinaires, plus, de temps en temps, une rencontre en personne à Paris. Pour vous, rien à convertir : les horaires sont donnés à l’heure de Paris. Les dates paraissent d’abord sur la [page des événements](/fr/evenements/).
+Les événements sont gratuits et se passent en ligne : des soirées de lectures et des webinaires. Pour vous, rien à convertir : les horaires sont donnés à l’heure de Paris. Les dates paraissent d’abord sur la [page des événements](/fr/evenements/).
 
 C’est là que vous voyez la méthode à l’œuvre, sur des personnes tirées au sort qui ne me disent rien, et que vous pouvez poser vos questions.
 

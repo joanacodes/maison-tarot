@@ -25,7 +25,7 @@ faq:
 - q: What time are the online events in London?
   a: They're set in Paris time, and London is an hour behind all year round, so an evening that begins at 8 pm in Paris begins at 7 pm for you.
 - q: Can I pay in pounds?
-  a: "Yes. Prices on the English site are in pounds: a one-to-one lesson by video is £60 for the hour, tax included, and everything else is free."
+  a: "Yes. Prices on the English site are in pounds: a one-to-one lesson by video is £60 for the hour, tax included, and the course, The Deck and the events are free."
 - q: Can I get a reading in London?
   a: Not a paid one. Readings happen at free events, and they're all online, so London is as close to them as anywhere.
 local:

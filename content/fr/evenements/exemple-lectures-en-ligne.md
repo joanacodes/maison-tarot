@@ -4,7 +4,7 @@ title: "Soirée lectures gratuites en ligne"
 description: "Une heure et demie, six personnes tirées au sort, une lecture chacune. Vous ne me dites rien avant."
 translationKey: ev-example
 draft: true
-kind: reading        # reading · meetup · webinar · workshop
+kind: reading        # reading · webinar · workshop
 mode: online         # online · in-person
 start: 2026-10-15    # date ISO ; la page passe en "passés" automatiquement après
 time: "20 h – 21 h 30, heure de Paris"

@@ -1,6 +1,6 @@
 ---
 title: "Apprendre le tarot en ligne, où que vous soyez : un parcours gratuit et des cours à votre heure"
-description: "Apprendre le tarot en ligne avec Maison Tarot : un parcours gratuit, des soirées gratuites en direct et des cours particuliers en visio, sur demande. Comment ça marche depuis la Belgique, la Suisse, le Québec ou ailleurs."
+description: "Apprendre le tarot en ligne avec Maison Tarot : un parcours gratuit, des soirées gratuites en direct et des cours en visio, en tête-à-tête ou en groupe, sur demande. Comment ça marche depuis la Belgique, la Suisse, le Québec ou ailleurs."
 translationKey: learn-online
 eyebrow: "en ligne, d’où vous voulez"
 h1: "Apprendre le tarot <em>en ligne</em>, où que vous soyez."
@@ -40,13 +40,13 @@ aliases:
 
 Tout commence par [le parcours](/fr/apprendre-le-tarot/), gratuit : les cinq clés de lecture l’une après l’autre, à votre rythme. Il n’a pas d’horaire, donc pas de fuseau. [Le Jeu](/fr/bibliotheque/cartes-tarot/) prend le relais : les 78 cartes lues par leurs clés, avec les symboles, l’Arbre de Vie, l’histoire et les figures du tarot.
 
-Si vous voulez qu’on regarde ensemble votre façon de lire, je donne des cours particuliers d’une heure en visio, sur demande. [Écrivez-moi](/fr/contact/), et on cherche une heure qui tombe bien des deux côtés de l’écran.
+Si vous voulez qu’on regarde ensemble votre façon de lire, je donne des cours en visio, sur demande, en tête-à-tête ou en groupe. [Écrivez-moi](/fr/contact/), et on cherche une heure qui tombe bien des deux côtés de l’écran.
 
 J’enseigne depuis Paris. Bruxelles, Genève, Luxembourg et Monaco sont à la même heure ; à Montréal, une soirée de lectures prévue à 20 h à Paris commence à 14 h.
 
 ## Ce que ça coûte {#prix}
 
-Le parcours, le Jeu et les événements ne coûtent rien. Ce qui se paie, c’est le cours particulier : une heure en visio, 60 € TTC. Le prix est en euros sur le site français et en livres sur le site anglais.
+Le parcours, le Jeu et les événements ne coûtent rien. Ce qui se paie, ce sont les cours : une heure en tête-à-tête, en visio, coûte 60 € TTC. Le prix est en euros sur le site français et en livres sur le site anglais.
 
 ## Les lectures sont gratuites, et en ligne {#lectures}
 
@@ -54,7 +54,7 @@ Les lectures ne sont pas à vendre. Elles ont lieu pendant les [événements gra
 
 ## Et en personne ? {#en-personne}
 
-Je vis à [Paris](/fr/tarot-paris/), mais les cours se font en ligne, pour les Parisiens comme pour les autres, et les événements presque tous. L’écran fait la table, et ça marche : la plupart des trois cents tirages que j’ai comptés ont eu lieu en ligne.
+Je vis à [Paris](/fr/tarot-paris/), mais les cours et les événements se font en ligne, pour les Parisiens comme pour les autres. L’écran fait la table, et ça marche : la plupart des trois cents tirages que j’ai comptés ont eu lieu en ligne.
 
 ## Avant de commencer {#avant}
 

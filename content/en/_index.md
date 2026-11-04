@@ -15,7 +15,7 @@ stepsText: "Practice comes first: you draw a card in the first ten minutes, and 
 steps:
   - { title: "You draw", text: "A card you’ve never seen, right away. No vocabulary, no meanings. Just what you see.", image: "step-1.jpg", alt: "A hand turning over a card" }
   - { title: "You read with a lens", text: "The colours, the number, the element. One at a time. The card starts talking without you having learned it.", image: "step-2.jpg", alt: "A card, a notebook, a note" }
-  - { title: "We compare", text: "You read, I read, we look at what fits and what doesn’t. The moment you think “I can actually do this” — that’s the point.", image: "step-3.jpg", alt: "Two people leaning over a spread" }
+  - { title: "We check", text: "You read; I say what holds and what doesn’t, and why. The moment you think “I can actually do this” — that’s the point.", image: "step-3.jpg", alt: "Two people leaning over a spread" }
 offers:
   - kicker: "free · the course"
     title: "Learn"
@@ -37,9 +37,9 @@ offers:
     details:
       - { q: "On a card page", a: "Its lens table, what the drawing shows, what I make of it, and an example of the card in a reading." }
       - { q: "The bonus", a: "Thirty symbols, the Tree of Life, the history of the cards and the people who changed them." }
-  - kicker: "free · online and in person"
+  - kicker: "free readings · online"
     title: "Events"
-    text: "Free online readings, in-person meetups, webinars. This is where the readings happen — and they aren’t for sale."
+    text: "Free readings nights and webinars, online; workshops are announced there too. This is where the readings happen — and they aren’t for sale."
     cta: "See events"
     ref: "/events"
     image: "event.jpg"

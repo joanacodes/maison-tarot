@@ -1,10 +1,10 @@
 ---
 title: "Learn tarot online, wherever you are: free to start, one to one by video"
-description: "Learn tarot online with Maison Tarot, in any time zone: a free course, the 78 cards and their lenses, free live events, and one-to-one video lessons on request."
+description: "Learn tarot online with Maison Tarot, in any time zone: a free course, the 78 cards and their lenses, free live events, and video lessons on request, one to one or in a group."
 translationKey: learn-online
 eyebrow: "online, from anywhere"
 h1: "Learn tarot <em>online</em>, wherever you are."
-lede: "The course is free and keeps no hours. The events are free, live and online. Lessons with me are one to one, by video, and on request. Wherever you are, the table is a screen."
+lede: "The course is free and keeps no hours. The events are free, live and online. Lessons with me are by video, on request, one to one or in a group. Wherever you are, the table is a screen."
 navTitle: "Online lessons"
 aliases:
   - "/usa/"
@@ -66,11 +66,11 @@ The [free course](/learn-tarot/) runs on your clock: you follow it at your own p
 
 I teach from Paris, so my free readings nights and webinars keep Paris time. An event at 8 pm in Paris starts at 7 pm in London and, for most of the year, at 2 pm in New York and 11 am in Los Angeles.
 
-When you'd like me on the other side of the screen, [write to me for a lesson](/contact/). It's one to one, by video, arranged on request at an hour that works where you are.
+When you'd like me on the other side of the screen, [write to me for a lesson](/contact/). It happens by video, one to one or in a group, arranged on request at an hour that works where you are.
 
 ## What it costs {#price}
 
-The course, The Deck and the events cost nothing. The one thing you pay for is a one-to-one lesson by video: £60 for the hour, tax included. Prices are in pounds on this site and in euros on the French one.
+The course, The Deck and the events cost nothing. The one thing you pay for is a lesson by video: £60 for an hour one to one, tax included. Prices are in pounds on this site and in euros on the French one.
 
 ## Readings are free, and online {#readings}
 

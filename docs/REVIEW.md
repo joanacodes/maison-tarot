@@ -12,20 +12,13 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
    - A consumer mediator is an independent, approved body that a customer can turn to for free if a disagreement with you can't be settled between you, a refund for instance.
    - French law requires every business that sells to the public to name one, on the site and in the terms of sale. You sign up with one (they charge a yearly fee) and send me its name and website.
    - Until then the terms show a gold "to complete" mark.
-2. **Paying for a lesson.**
-   - The terms of sale (English terms §3 and §4, French CGV articles 3 and 4) still describe a booking page and payment at booking.
-   - Lessons are now arranged by email, through the contact page, so those sentences describe a step that no longer exists. I left them, since legal texts keep their wording.
-   - Tell me how you take payment now (a payment link sent before the lesson, a bank transfer…), and I'll change only those sentences. Or ask your lawyer.
-3. **In-person meetups.**
-   - The events page lists free meetups in person, in Paris and in cities you pass through.
-   - The city pages now say lessons happen by video and events are mostly online, with an occasional meetup in Paris.
-   - If you no longer hold meetups, tell me and I'll take them off everywhere.
-4. **Google Search Console** (once, about ten minutes).
+2. **Workshops: free or paid?** They'll be announced in Events. If they're paid, *What I charge for* and the terms of sale each need a line before the first one goes up; an event's price shows on its page once you give it one.
+3. **Google Search Console** (once, about ten minutes).
    - At search.google.com/search-console, add a property of the "URL prefix" type: `https://joanacodes.github.io/maison-tarot/`.
    - Pick "HTML tag" to verify. Send me the code between the quotes of `content="…"`, or paste it yourself into `hugo.toml`, at `googleSiteVerification`. Once that's online, click Verify.
    - Then, under Sitemaps, submit `sitemap.xml`. It lists every page in both languages, with its translation and its last change, and leaves the podcast out.
    - Bing Webmaster Tools works the same way (`bingSiteVerification`), and can copy everything from Search Console in one click.
-5. **A domain of your own.**
+4. **A domain of your own.**
    - Today the site lives in a sub-folder of GitHub's address. Google ignores a robots.txt that isn't at the root of a domain, and a sub-folder of someone else's domain earns less trust than a name of your own.
    - Your emails already use maisontarot.fr and maisontarot.co.uk. Pointing one of them at the site takes a few DNS lines, GitHub Pages serves it with HTTPS, and the old github.io addresses forward to it on their own.
    - The sooner the better: every month on the GitHub address is ranking that has to move house later.
@@ -45,6 +38,11 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 
 ## Your answers, applied
 
+- **Lessons, as you teach them.** A lesson is practice: the person reads, you say what's right and what's wrong, then you teach what's on the Learn pages. One to one or in a group, by video, on request. The contact page, the terms, the disclaimers, the city pages and the articles that described a lesson now say this, and nothing more (no more "I read after you, we compare" or "the lenses in writing"). A group has no price on the site: people write and say how many they are.
+- **Payment:** Stripe, by a link sent once the time is agreed. There's no booking page, and the terms of sale say so (§3). The right-of-withdrawal waiver is now requested "when you confirm the lesson" (§4).
+- **No in-person meetups.** They're gone from Events, the home page, the city pages and the articles. Events are online: readings nights and webinars, and workshops when you announce one.
+- **"I read; you decide"** moved to the Events page, where you're the one reading.
+
 - **The new menu: Learn · The Deck · Blog · Events · About.**
   - **Learn** is the free course. The method sits inside it, and so do the lenses: colours, elements, numbers, energies, modes and astrology. Their breadcrumbs now start with Learn.
   - **The Deck** is the 78 cards, followed by a bonus: the symbols first, then the Tree of Life, the history of the cards and the people behind them.
@@ -59,7 +57,7 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
   - You told me someone's biggest struggles show mostly in Saturn, then in Chiron and Lilith, not in Jupiter. The Jupiter page and *Sun, Moon, rising* now say that, and Jupiter keeps its usual meaning: expansion, luck, excess.
 - **French verbs:** « Je veux » for Leo, « Je ressens » for Cancer, everywhere.
 - **No repeats.** Each of your sayings now lives on one page in each language:
-  - "I read; you decide": contact (it moved there with the sessions);
+  - "I read; you decide": events;
   - "A miss is a miss": method;
   - "Take a break from your cards": *Why you should quit tarot reading*;
   - "Tell me nothing": *The silence rule*;
@@ -162,11 +160,9 @@ These are pages of the site, not articles: your method, the contact page and the
   - TO FILL if an analytics or ad tool is added: name, and whether a consent banner is needed.
   - TO FILL — server location and safeguards for transfers outside the EU.
 - `content/en/terms.md`
-  - TO FILL — processor names once approved in writing.
   - LAWYER — exact wording of the checkbox.
   - TO FILL — free cancellation window, rescheduling, no-shows, cancellation by the publisher (full refund). Special case: a person in distress → free rescheduling, always.
 - `content/fr/cgv.md`
-  - À COMPLÉTER — nom des processeurs une fois approuvés par écrit.
   - À FAIRE VALIDER par un·e avocat·e — formulation exacte de la case à cocher.
   - À COMPLÉTER — délai d’annulation gratuite, conditions de report, absence, annulation par l’éditeur (remboursement intégral). Cas particulier : la personne en détresse → report sans frais, systématique.
 - `content/fr/confidentialite.md`

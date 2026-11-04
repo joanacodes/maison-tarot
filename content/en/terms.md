@@ -5,11 +5,11 @@ translationKey: terms
 type: legal
 noindex: true
 ---
-> One-to-one video lessons and readings offered by Maison Tarot are for entertainment purposes only. No outcome is guaranteed. They are not a substitute for medical, legal, financial or psychological advice. 18+ only.
+> Video lessons, one to one or in a group, and readings offered by Maison Tarot are for entertainment purposes only. No outcome is guaranteed. They are not a substitute for medical, legal, financial or psychological advice. 18+ only.
 
 ## 1. Nature of the services
 
-One-to-one lessons by video, arranged on request, for learning to read tarot, for entertainment purposes. These are dated services: a lesson takes place at the booked date and time. Readings are not sold; they are given at free events, or serve as teaching material during a lesson.
+Lessons by video, one to one or in a group, arranged on request, for learning to read tarot, for entertainment purposes. These are dated services: a lesson takes place at the date and time agreed by email. Readings are not sold; they are given at free events, or serve as teaching material during a lesson.
 
 ## 2. Access
 
@@ -17,11 +17,11 @@ Services are for adults (18+) only. The publisher may refuse or stop a service w
 
 ## 3. Prices and payment
 
-Prices are shown inclusive of tax, in the currency indicated on the booking page. Payment is taken at booking through the payment provider indicated. {{< todo >}}TO FILL — processor names once approved in writing.{{< /todo >}}
+Prices are shown inclusive of tax, in the currency stated with them; the price of a group lesson is confirmed by email before payment. Payment is made by card through Stripe, using the link sent by email once the date and time are agreed. There is no booking page.
 
 ## 4. Right of withdrawal
 
-Under French consumer law you have 14 days to withdraw from a distance purchase. For a service performed before the end of that period, you expressly request early performance when booking and acknowledge that you lose the right of withdrawal once the service has been fully performed. {{< todo >}}LAWYER — exact wording of the checkbox.{{< /todo >}}
+Under French consumer law you have 14 days to withdraw from a distance purchase. For a service performed before the end of that period, you expressly request early performance when you confirm the lesson and acknowledge that you lose the right of withdrawal once the service has been fully performed. {{< todo >}}LAWYER — exact wording of the checkbox.{{< /todo >}}
 
 ## 5. Cancellation and rescheduling
 

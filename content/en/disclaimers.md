@@ -10,7 +10,7 @@ lede: "Someone pointed out we sounded pedantic. Fair. So instead of repeating th
 ---
 ## Entertainment {#entertainment}
 
-Everything Maison Tarot offers — one-to-one lessons by video, readings — is offered **as entertainment**, with no outcome promised, and never in place of a doctor, a lawyer, a financial adviser or a therapist.
+Everything Maison Tarot offers — lessons by video, one to one or in a group, and readings — is offered **as entertainment**, with no outcome promised, and never in place of a doctor, a lawyer, a financial adviser or a therapist.
 
 That’s what the law expects us to say, and we think it’s fair. Not because we take tarot lightly — we did 300 readings to check — but because **nobody knows how it works**, us included. Saying “entertainment” means promising not to pretend.
 

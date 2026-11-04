@@ -15,7 +15,7 @@ stepsText: "On commence par la pratique : vous tirez une carte dans les dix prem
 steps:
   - { title: "Vous tirez", text: "Une carte que vous n’avez jamais vue, tout de suite. Sans vocabulaire, sans significations. Juste ce que vous voyez.", image: "step-1.jpg", alt: "Une main retourne une carte" }
   - { title: "Vous lisez avec une clé de lecture", text: "Les couleurs, le nombre, l’élément. Une seule à la fois. La carte se met à parler sans que vous l’ayez apprise.", image: "step-2.jpg", alt: "Une carte, un carnet, une note" }
-  - { title: "On compare", text: "Vous lisez, je lis, on regarde ce qui colle et ce qui ne colle pas. Le moment où vous vous dites « je sais faire ça » — c’est le but.", image: "step-3.jpg", alt: "Deux personnes penchées sur un tirage" }
+  - { title: "On vérifie", text: "Vous lisez ; je vous dis ce qui tient et ce qui ne tient pas, et pourquoi. Le moment où vous vous dites « je sais faire ça » — c’est le but.", image: "step-3.jpg", alt: "Deux personnes penchées sur un tirage" }
 offers:
   - kicker: "gratuit · le parcours"
     title: "Apprendre"
@@ -37,9 +37,9 @@ offers:
     details:
       - { q: "Sur une page de carte", a: "Son tableau de clés, ce que montre le dessin, ce que j’en lis, et un exemple de la carte dans un tirage." }
       - { q: "Le bonus", a: "Trente symboles, l’Arbre de vie, l’histoire des cartes et celles et ceux qui les ont transformées." }
-  - kicker: "gratuit · en ligne et en personne"
+  - kicker: "lectures gratuites · en ligne"
     title: "Événements"
-    text: "Lectures gratuites en ligne, rencontres en personne, webinaires. C’est là que les lectures ont lieu — et elles ne se vendent pas."
+    text: "Soirées de lectures gratuites et webinaires, en ligne ; les ateliers y sont annoncés aussi. C’est là que les lectures ont lieu — et elles ne se vendent pas."
     cta: "Voir les événements"
     ref: "/evenements"
     image: "event.jpg"

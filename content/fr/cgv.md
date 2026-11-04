@@ -5,11 +5,11 @@ translationKey: terms
 type: legal
 noindex: true
 ---
-> Les cours particuliers et les lectures proposés par Maison Tarot le sont à des fins de divertissement uniquement. Aucun résultat n’est garanti. Ils ne remplacent en aucun cas un avis médical, juridique, financier ou psychologique. Réservé aux personnes majeures.
+> Les cours en visio, en tête-à-tête ou en groupe, et les lectures proposés par Maison Tarot le sont à des fins de divertissement uniquement. Aucun résultat n’est garanti. Ils ne remplacent en aucun cas un avis médical, juridique, financier ou psychologique. Réservé aux personnes majeures.
 
 ## 1. Nature des prestations
 
-Cours particuliers d’apprentissage de la lecture du tarot, d’une heure, en visio, donnés sur demande, à des fins de divertissement. Ce sont des prestations datées : un cours a lieu à la date et à l’heure réservées. Les lectures ne sont pas vendues ; elles sont offertes lors d’événements gratuits, ou servent de matière pédagogique pendant un cours.
+Cours d’apprentissage de la lecture du tarot, en tête-à-tête ou en groupe, en visio, donnés sur demande, à des fins de divertissement. Ce sont des prestations datées : un cours a lieu à la date et à l’heure convenues par email. Les lectures ne sont pas vendues ; elles sont offertes lors d’événements gratuits, ou servent de matière pédagogique pendant un cours.
 
 ## 2. Accès
 
@@ -17,11 +17,11 @@ Prestations réservées aux personnes majeures. L’éditeur peut refuser ou int
 
 ## 3. Prix et paiement
 
-Prix affichés TTC, dans la devise indiquée sur la page de réservation. Paiement à la réservation via le prestataire de paiement indiqué. {{< todo >}}À COMPLÉTER — nom des processeurs une fois approuvés par écrit.{{< /todo >}}
+Prix affichés TTC, dans la devise indiquée avec eux ; le prix d’un cours en groupe est confirmé par email avant le paiement. Paiement par carte via Stripe, au moyen du lien envoyé par email une fois la date et l’heure convenues. Il n’y a pas de page de réservation.
 
 ## 4. Droit de rétractation
 
-Conformément au Code de la consommation, vous disposez d’un délai de 14 jours pour vous rétracter d’un achat à distance. Pour une prestation exécutée avant la fin de ce délai, vous demandez expressément cette exécution anticipée lors de la réservation et reconnaissez perdre votre droit de rétractation une fois la prestation pleinement exécutée. {{< todo >}}À FAIRE VALIDER par un·e avocat·e — formulation exacte de la case à cocher.{{< /todo >}}
+Conformément au Code de la consommation, vous disposez d’un délai de 14 jours pour vous rétracter d’un achat à distance. Pour une prestation exécutée avant la fin de ce délai, vous demandez expressément cette exécution anticipée lorsque vous confirmez le cours et reconnaissez perdre votre droit de rétractation une fois la prestation pleinement exécutée. {{< todo >}}À FAIRE VALIDER par un·e avocat·e — formulation exacte de la case à cocher.{{< /todo >}}
 
 ## 5. Annulation et report
 

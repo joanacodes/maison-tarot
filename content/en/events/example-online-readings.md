@@ -4,7 +4,7 @@ title: "Free online readings night"
 description: "Ninety minutes, six people drawn at random, one reading each. You tell me nothing beforehand."
 translationKey: ev-example
 draft: true
-kind: reading        # reading · meetup · webinar · workshop
+kind: reading        # reading · webinar · workshop
 mode: online         # online · in-person
 start: 2026-10-15
 time: "8–9:30 pm Paris time (2–3:30 pm New York)"
