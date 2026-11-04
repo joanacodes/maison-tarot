@@ -8,17 +8,12 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 
 ## Still open
 
-1. **A consumer mediator.**
-   - A consumer mediator is an independent, approved body that a customer can turn to for free if a disagreement with you can't be settled between you, a refund for instance.
-   - French law requires every business that sells to the public to name one, on the site and in the terms of sale. You sign up with one (they charge a yearly fee) and send me its name and website.
-   - Until then the terms show a gold "to complete" mark.
-2. **Workshops: free or paid?** They'll be announced in Events. If they're paid, *What I charge for* and the terms of sale each need a line before the first one goes up; an event's price shows on its page once you give it one.
-3. **Google Search Console** (once, about ten minutes).
+1. **Google Search Console** (once, about ten minutes).
    - At search.google.com/search-console, add a property of the "URL prefix" type: `https://joanacodes.github.io/maison-tarot/`.
    - Pick "HTML tag" to verify. Send me the code between the quotes of `content="…"`, or paste it yourself into `hugo.toml`, at `googleSiteVerification`. Once that's online, click Verify.
    - Then, under Sitemaps, submit `sitemap.xml`. It lists every page in both languages, with its translation and its last change, and leaves the podcast out.
    - Bing Webmaster Tools works the same way (`bingSiteVerification`), and can copy everything from Search Console in one click.
-4. **A domain of your own.**
+2. **A domain of your own.**
    - Today the site lives in a sub-folder of GitHub's address. Google ignores a robots.txt that isn't at the root of a domain, and a sub-folder of someone else's domain earns less trust than a name of your own.
    - Your emails already use maisontarot.fr and maisontarot.co.uk. Pointing one of them at the site takes a few DNS lines, GitHub Pages serves it with HTTPS, and the old github.io addresses forward to it on their own.
    - The sooner the better: every month on the GitHub address is ranking that has to move house later.
@@ -26,35 +21,33 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 ## Worth knowing
 
 - **Your address.** The site shows 47 rue Vivienne, 75002 Paris. URSSAF already has it and the public registry is being updated.
-- **Your activity.** The public listing describes your activity as "artistic creation (plastic arts)". Selling tarot lessons may need adding; your accountant or the guichet unique can tell you.
+- **Your activity.** The public listing describes your activity as "artistic creation (plastic arts)". If you sell lessons one day, that may need adding; your accountant or the guichet unique can tell you.
+- **A consumer mediator** is only needed once you sell to the public again: an independent body a customer can turn to for free, named in the terms of sale. Nothing to do while nothing is sold.
 - **Phone number.** You chose not to show one, so the legal notice no longer has a phone line. For the record, the law's text (LCEN) asks a sole trader for a phone number. If you ever want to cover it without showing your own, a virtual number works.
 - **Cookies.** No banner is needed today. The site stores only your visitors' language and theme choices, and loads no tracker or advertising. That changes if you add an analytics or advertising tool: tell me first and I'll set it up the compliant way.
 - **A date clash, fixed.** The page on 20th-century tarot said Waite's *Key to the Tarot* came out in 1910. The Waite and Pamela Colman Smith pages, which cite their source, say it was sold with the deck from December 1909, and that the illustrated *Pictorial Key* followed in 1910. The 20th-century page now says that too.
 - **Sign colours, aligned.** The table on the astrology page gave eight signs different colours from their own pages; Virgo, for instance, was "beige, brown" in the table and "blue, grey" on its page. The table now follows the sign pages, which come from your notes.
 - **Depression.** Your notes ask that nothing about depression be used. Pisces and Black listed it among their keywords; they no longer do, in either language. Two of your published articles, *Tarot and mental health* and *Shadow work for beginners*, name depression as a reason to see a professional. They're yours, and unchanged.
-- **Covers that still show a group.** Three articles still picture a table set for several people: *What I charge for*, *A place for tarot readers who already read* and *The first ten minutes*. You may want new pictures for them. The last one's address still contains "workshop": addresses never change, so Google keeps what it knows.
-- **Lesson details to confirm.** A few articles say what a lesson covers, in words that fit your description but go a little further. Tell me if any isn't how you teach:
-  - *The first ten minutes* (EN) and *Les premières minutes d'un cours* (FR): lessons usually start with colours, and you bring a Rider-Waite-Smith deck;
-  - *Tirage nouveau travail*: in an hour, a lesson goes through the rank, the element and the number;
-  - *Décision et tarot*: a lesson teaches you to lay out a decision;
-  - *Affirmations ou positivité toxique*: a lesson teaches you to say a hard thing gently.
 - **Legal texts keep their legal wording.** The terms of sale and the disclaimers kept their exact sentences, even where another page quotes them.
-- **Without sales** a legal notice would still be required. A private person with a non-commercial site may stay anonymous by giving their details to the host only, but selling lessons is a professional activity, so the notice names you. It now shows your business address, never your home.
+- **Without sales** a legal notice would still be required. A private person with a non-commercial site may stay anonymous by giving their details to the host only, and you're registered as a sole trader, so the notice names you. It shows your business address, never your home.
 
 ## Your answers, applied
 
-- **Lessons, as you teach them.** A lesson is practice: the person reads, you say what's right and what's wrong, then you teach what's on the Learn pages. One to one or in a group, by video, on request. The contact page, the terms, the disclaimers, the city pages and the articles that described a lesson now say this, and nothing more (no more "I read after you, we compare" or "the lenses in writing"). A group has no price on the site: people write and say how many they are.
-- **Payment:** Stripe, by a link sent once the time is agreed. There's no booking page, and the terms of sale say so (§3). The right-of-withdrawal waiver is now requested "when you confirm the lesson" (§4).
-- **No in-person meetups.** They're gone from Events, the home page, the city pages and the articles. Events are online: readings nights and webinars, and workshops when you announce one.
-- **"I read; you decide"** moved to the Events page, where you're the one reading.
+- **Nothing is offered any more: no lessons, no readings, no events.** Contact now says one thing: if you have a question, write by email.
+  - **Hidden, not deleted**, so each can come back:
+    - **Events:** out of the menu and out of Google, like the podcast. The Halloween and Samhain 2027 events are drafts.
+    - **The London, Paris and "learn online" pages** (English and French) are drafts. Their addresses, and every old city address, lead to Learn.
+    - **The terms of sale** are a draft. Their address leads to the legal notice.
+  - **To bring something back:** each hidden page starts with a note saying what to change (`draft: false`, the noindex lines, the menu in `hugo.toml`).
+  - **What the drafts remember**, in case you start again: lessons as you described them (the person reads, you say what's right and what's wrong, then you teach the Learn pages; one to one or in a group); payment by Stripe with no booking page; no in-person meetups.
+  - **Articles:** every mention of a lesson, a reading you'd give, or an event is gone or reworded. Where an article sent people to practise or to watch, it now points to the course, The Deck, the method, or the article on finding people to read for.
+  - **"I read; you decide"** sits on the hidden Events page. It comes back with the events.
 
-- **The new menu: Learn · The Deck · Blog · Events · About.**
+- **The menu: Learn · The Deck · Blog · About.**
   - **Learn** is the free course. The method sits inside it, and so do the lenses: colours, elements, numbers, energies, modes and astrology. Their breadcrumbs now start with Learn.
   - **The Deck** is the 78 cards, followed by a bonus: the symbols first, then the Tree of Life, the history of the cards and the people behind them.
   - The old **Library** index now redirects to Learn. Every page under it kept its address, so nothing Google already knows is lost. Articles that sent readers to "the Library" now name the page itself, Learn or The Deck.
-  - **Sessions** are gone. Their address redirects to the contact page, which now has one paragraph on one-to-one lessons by video. The button at the bottom of the phone screen now says Contact.
-  - **Workshops** no longer have a page of their own: they'll be announced in Events, like any other event. The old workshops address leads to Events, and the Events page says workshops will be announced there. An event marked `kind: workshop` shows as a workshop, and one with a price shows its price.
-  - About 140 pages mentioned sessions or workshops. They now point to the course, the events or the contact page. The terms and disclaimers changed only where they name what you sell.
+  - The old **Sessions** and **Workshops** addresses lead to Contact. The button at the bottom of the phone screen says Contact.
   - **The podcast** stays online, but it's out of the menu and out of Google: it's marked noindex and left out of the sitemap. To bring it back, delete the noindex lines at the top of `content/en/podcast/_index.md` and `content/fr/podcast/_index.md`, then add it to the menu in `hugo.toml`.
 - **Sign ↔ card.** Your Taurus and Cancer pages said their cards were the Empress and the High Priestess "in the Golden Dawn tradition". In that tradition, Taurus is the Hierophant and Cancer is the Chariot. The Empress and the High Priestess belong to Venus and the Moon, the planets that rule those two signs. Both pages, the modes tables and *I tested my birth chart* now give the right cards, and each sign page mentions its ruling planet's card.
 - **Jupiter** no longer claims a test result. It now says it wasn't part of your tested numbers.
@@ -62,7 +55,7 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
   - You told me someone's biggest struggles show mostly in Saturn, then in Chiron and Lilith, not in Jupiter. The Jupiter page and *Sun, Moon, rising* now say that, and Jupiter keeps its usual meaning: expansion, luck, excess.
 - **French verbs:** « Je veux » for Leo, « Je ressens » for Cancer, everywhere.
 - **No repeats.** Each of your sayings now lives on one page in each language:
-  - "I read; you decide": events;
+  - "I read; you decide": events (hidden for now);
   - "A miss is a miss": method;
   - "Take a break from your cards": *Why you should quit tarot reading*;
   - "Tell me nothing": *The silence rule*;
@@ -87,7 +80,6 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 - **Raised between two.** *Is tarot a sin?* now says it in your words: a Christian family that didn't practise, you wanting peace and fairness for everyone, then your father going into a branch of Buddhism and later leaving it. Two pages that said he "prays at his temple" today now say it in the past.
 - **The Fool page** example is now hypothetical, like every other card's.
 - **No course, no certificate.** The certificates article says it plainly. "My course notes" became "my notes" everywhere.
-- **Prices:** the one-to-one lesson is £60 on the English site and 60 € on the French one, tax included. It's on the contact page, and on the London, Paris and online pages, which already talked about prices. There are no group prices any more.
 - **Author:** "Joana from Maison Tarot" / "Joana de Maison Tarot". A short description from your notes ends with your tagline. It shows under every article and is sent to Google as the author. `params.author.name` was simply the setting where your name goes.
 - **The method page** is written from your notes. It covers the silence, expecting to talk nonsense, how you counted, what doesn't work, and why you stop after two hours.
 - **The two sayings in French:**
@@ -99,9 +91,8 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
   - the UK's National Domestic Abuse Helpline: 0808 2000 247, free, 24 hours.
 
   Both are on the Tower, Devil and Eight of Swords love pages, with the emergency numbers.
-- **Events.** "Halloween 2027: a free online readings night" (Sunday 31 October 2027) and "Samhain 2027: one hour on the Samhain spread" (Monday 1 November 2027). Both are online and free, and linked from their articles. Registration links are empty until you have them.
-- **City pages.** London (English) and Paris (English and French) have their own pages now. The 72 other cities and their country pages redirect to one page per language: "Learn tarot online, wherever you are" / « Apprendre le tarot en ligne, où que vous soyez ». Their old addresses keep working.
-- **Prices from seven people:** £39.99 on the English site, 39,99 € on the French one, per person.
+- **Events.** "Halloween 2027: a free online readings night" and "Samhain 2027: one hour on the Samhain spread" are kept as drafts, with the hidden Events page.
+- **City pages.** London (English), Paris (English and French) and the "learn online" pages are drafts; all their addresses, and those of the 72 other cities and their countries, lead to Learn.
 - **Legal notice:** Joana Mehou-Loko EI, entrepreneur individuel, 47 rue Vivienne, 75002 Paris, SIREN 908 032 139. You are the publication director. The host is GitHub, with its phone number.
 - **Pictures:** you plan about sixty, redesigned with CSS. The 747-prompt list stays in `docs/` as a reference only.
 
@@ -160,18 +151,10 @@ These pages were already online, so I haven't touched their text. Each line give
 These are pages of the site, not articles: your method, the contact page and the legal pages. They hold gold notes that show only when you run `hugo server -D`. No article has any left.
 
 - `content/en/privacy.md`
-  - TO FILL, e.g. 3 years after the last service
   - TO FILL (Brevo — hosted in France)
   - TO FILL if an analytics or ad tool is added: name, and whether a consent banner is needed.
   - TO FILL — server location and safeguards for transfers outside the EU.
-- `content/en/terms.md`
-  - LAWYER — exact wording of the checkbox.
-  - TO FILL — free cancellation window, rescheduling, no-shows, cancellation by the publisher (full refund). Special case: a person in distress → free rescheduling, always.
-- `content/fr/cgv.md`
-  - À FAIRE VALIDER par un·e avocat·e — formulation exacte de la case à cocher.
-  - À COMPLÉTER — délai d’annulation gratuite, conditions de report, absence, annulation par l’éditeur (remboursement intégral). Cas particulier : la personne en détresse → report sans frais, systématique.
 - `content/fr/confidentialite.md`
-  - À COMPLÉTER, ex. 3 ans après la dernière prestation
   - À COMPLÉTER (Brevo — hébergé en France)
   - À COMPLÉTER si un outil d’audience ou de publicité est ajouté : nom, exemption ou bandeau de consentement conforme CNIL.
   - À COMPLÉTER — localisation des serveurs et garanties de transfert hors UE.
