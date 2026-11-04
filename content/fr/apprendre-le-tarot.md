@@ -4,6 +4,7 @@ description: "Apprendre à lire le tarot Rider-Waite-Smith avec cinq clés de le
 translationKey: learn
 # Mènent ici : l'ancien index de la Bibliothèque, et les pages de ville et « en ligne » masquées (nov. 2026), avec leurs anciennes adresses.
 aliases:
+  - "/blog/premieres-minutes-atelier-tarot/"
   - "/bibliotheque/"
   - "/tarot-paris/"
   - "/france/"

@@ -47,7 +47,7 @@ La dérive prend trois directions :
 
 ## Le gratuit n’est pas forcément plus pur {#gratuit-pas-pur}
 
-La gratuité a ses propres pièges. Un tirage gratuit est souvent le premier coup d’une vente : la première carte ne coûte rien, le « blocage » qu’elle révèle coûte cher. Pour faire la différence entre un cadeau et un hameçon, j’ai noté [ce qu’il faut vérifier avant une lecture gratuite en ligne](/fr/blog/avant-une-lecture-gratuite-en-ligne/).
+La gratuité a ses propres pièges. Un tirage gratuit est souvent le premier coup d’une vente : la première carte ne coûte rien, le « blocage » qu’elle révèle coûte cher. Pour faire la différence entre un cadeau et un hameçon, les signaux d’alerte d’un faux voyant, plus haut, commencent par celui-là.
 
 Le gratuit peut aussi épuiser la personne qui lit, à force de tirer les cartes pendant des heures pour des gens qui ne pensent pas à lui demander comment elle va.
 

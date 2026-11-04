@@ -1,6 +1,6 @@
 ---
 title: "Où trouver des personnes à qui tirer les cartes (et qui ne vous disent rien)"
-description: "Où trouver des personnes à qui tirer les cartes quand on apprend : groupes en ligne, lettres à des inconnus, amis qui jouent le jeu, un cours."
+description: "Où trouver des personnes à qui tirer les cartes quand on apprend : groupes en ligne, lettres à des inconnus, amis qui jouent le jeu, et ce dont il faut convenir."
 translationKey: "post-where-to-find-people-to-read-for"
 type: blog
 date: 2026-10-24
@@ -9,9 +9,9 @@ tags: ["à qui tirer les cartes", "s’entraîner au tarot", "tirage gratuit", "
 image: "covers/where-to-find-people-to-read-for.jpg"
 imageAlt: "Un téléphone posé sur une table en bois, une conversation de groupe floue à l’écran, à côté d’un jeu de tarot et d’un carnet"
 imagePrompt: "A phone lying on a wooden table showing a blurred group chat, next to a squared tarot deck and a closed notebook. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
-summary: "Pour trouver des personnes à qui tirer les cartes, cherchez du côté des groupes en ligne où l’on demande des tirages (serveurs Discord, groupes Facebook de tarot), des applications de correspondance où vous pouvez écrire à des inconnus, des amis prêts à jouer le jeu, et un cours, seul ou en groupe, pour lire devant quelqu’un qui vous corrige. Où que vous les trouviez, deux conditions ne changent pas : la personne dit oui avant que vous lisiez, et elle garde pour elle sa question comme son histoire jusqu’à la fin, où elle confirme ou non. C’est ce qui transforme un service rendu en vrai entraînement."
+summary: "Pour trouver des personnes à qui tirer les cartes, cherchez du côté des groupes en ligne où l’on demande des tirages (serveurs Discord, groupes Facebook de tarot), des applications de correspondance où vous pouvez écrire à des inconnus, et des amis prêts à jouer le jeu. Où que vous les trouviez, deux conditions ne changent pas : la personne dit oui avant que vous lisiez, et elle garde pour elle sa question comme son histoire jusqu’à la fin, où elle confirme ou non. C’est ce qui transforme un service rendu en vrai entraînement."
 ---
-Trouver des personnes à qui tirer les cartes est plus facile qu’on ne le croit : des groupes en ligne où l’on demande des tirages, des inconnus qui attendent un message, des amis prêts à jouer le jeu, un cours. Où que vous les trouviez, deux conditions ne bougent pas. La personne dit oui avant que vous lisiez, et elle ne vous dit rien tant que vous n’avez pas fini.
+Trouver des personnes à qui tirer les cartes est plus facile qu’on ne le croit : des groupes en ligne où l’on demande des tirages, des inconnus qui attendent un message, des amis prêts à jouer le jeu. Où que vous les trouviez, deux conditions ne bougent pas. La personne dit oui avant que vous lisiez, et elle ne vous dit rien tant que vous n’avez pas fini.
 
 ## Les groupes en ligne où l’on demande des tirages {#groupes-en-ligne}
 
@@ -48,10 +48,6 @@ Une phrase peut suffire : « J’apprends le tarot et je m’entraîne avec des 
 5. Gardez une trace écrite de chaque affirmation et de la réponse qu’elle a reçue.
 
 **Le consentement et le silence transforment un service rendu en entraînement.** Sans eux, vous avez une conversation agréable ; avec eux, vous apprenez quelque chose sur votre façon de lire.
-
-## Un cours pour s’entraîner, des événements pour regarder {#evenements}
-
-Si vous préférez vous entraîner dans un cadre prévu pour ça, demandez-moi un [cours](/fr/contact/), pour vous seul ou pour un groupe : vous lisez, et je vous signale ce qui est juste et ce qui est faux. Les [événements gratuits](/fr/evenements/) de Maison Tarot ont lieu en ligne, et ils servent d’abord à regarder : quelques personnes tirées au sort reçoivent chacune un tirage devant les autres, ce qui permet de voir la règle du silence à l’œuvre avant de vous lancer.
 
 ## Avant que la première personne s’asseye {#avant-de-commencer}
 

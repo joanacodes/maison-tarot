@@ -6,6 +6,9 @@ eyebrow: "à propos"
 h1: "Une maison, une enseignante, et aucun <em>don</em>."
 lede: "Maison Tarot est une maison : une école, une bibliothèque, un salon de thé, une pièce qui sent le bois et les plantes. J’y vis. Je vous accueille, je vous apprends à lire, et je compte mes erreurs."
 navTitle: "À propos"
+# Un article masqué sur l’ancienne offre mène ici.
+aliases:
+  - "/blog/ce-que-je-fais-payer/"
 ---
 ## Qui je suis
 

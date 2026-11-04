@@ -13,7 +13,7 @@ summary: "Les tarologues ne croient pas tous à la même chose, et « y croire �
 ---
 Certains oui, d’autres non, et beaucoup entre les deux. « Y croire » recouvre plusieurs questions à la fois, et les tarologues ne répondent pas pareil à chacune. Voici comment je découperais la question, où je me situe sur chaque morceau, et ce que je demanderais plutôt à un tarologue.
 
-Je dois dire d’où je parle. Je ne vends ni lectures ni enseignement ; les trois cents lectures que j’ai faites pour des inconnus étaient gratuites. Vous pouvez peser ma réponse en le sachant.
+Je dois dire d’où je parle. Je ne vends ni lectures ni enseignement, et les quelque trois cents inconnus pour qui j’ai lu n’ont rien payé. Vous pouvez peser ma réponse en le sachant.
 
 ## « Y croire », c’est plusieurs questions {#plusieurs-questions}
 

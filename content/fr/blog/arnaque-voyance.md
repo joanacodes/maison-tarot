@@ -10,6 +10,9 @@ image: "covers/how-to-spot-a-fake-tarot-reader.jpg"
 imageAlt: "Un téléphone posé sur une table de cuisine, l’écran allumé sur un court message, une tasse de café froid à côté"
 imagePrompt: "A phone lying face up on a kitchen table, its screen lit with a short message too blurred to read, a cold cup of coffee beside it. Editorial photograph, 35mm, one soft light source (daylight or a lamp), shallow depth of field, warm natural colours that also read well in black and white, strong contrast and light film grain, plain background, no text, no logo, 4:3. No candles, crystals, incense, smoke, moons, stars, galaxies, hands hovering over cards, purple light, crystal balls, mystical props, watermarks, text."
 summary: "Un faux voyant se reconnaît vite quand on connaît le schéma : il vous trouve une malédiction, crée l’urgence, n’a jamais tort, vous demande vos informations avant de lire, et il y a toujours une deuxième séance, plus chère. Un vrai lecteur vous dit quand il se trompe, laisse certaines questions de côté et n’a rien à vous vendre à la fin. Voici les neuf signaux, et le test qui en attrape la plupart. Si vous vous êtes déjà fait avoir, il n’y a aucune honte à ça."
+# Un article masqué sur les événements gratuits mène ici : sa partie générale portait sur les hameçons.
+aliases:
+  - "/blog/avant-une-lecture-gratuite-en-ligne/"
 ---
 Je tire les cartes, j’apprends aux gens à les lire, et je passe un temps étonnant à aider des personnes qui se sont fait plumer par quelqu’un qui prétendait le faire. Les schémas se répètent si exactement qu’on peut les apprendre en dix minutes. Les voici, à peu près dans l’ordre où vous les croiserez : au téléphone surtaxé, sur une plateforme ou dans un prospectus.
 
@@ -41,7 +44,7 @@ Votre prénom, votre date de naissance, votre question, le prénom de votre conj
 
 La lecture gratuite mène à la payante, la payante à l’« approfondie », l’approfondie à un « nettoyage », qui demande un suivi. Un lecteur honnête peut vous revoir, mais autrement : vous revenez parce que vous en avez envie, pas parce que la dernière séance s’est arrêtée sur un suspense.
 
-À Maison Tarot, rien à vendre après une lecture, parce que [les lectures ne se vendent pas](/fr/methode/), seulement les cours. C’est un choix de structure : le moyen le plus direct que je connaisse de supprimer tout intérêt à vous faire revenir.
+À Maison Tarot, rien à vendre après une lecture, parce que [rien ne se vend ici](/fr/methode/), ni lectures ni cours. C’est un choix de structure : le moyen le plus direct que je connaisse de supprimer tout intérêt à vous faire revenir.
 
 ## 6. Il promet des résultats {#promesses}
 

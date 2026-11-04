@@ -53,4 +53,4 @@ Un tirage peut éclairer un point ; la décision, elle, reste entre vos mains. J
 
 ## Testez-le en sceptique {#tester}
 
-Gardez les bras croisés si ça vous chante, et prenez la place de celle qui lit : tirez une carte pour quelqu’un qui ne vous explique rien, parlez jusqu’au bout, puis demandez-lui honnêtement si ça a tenu. [La règle du silence](/fr/blog/regle-du-silence-tarot/) dit comment s’y prendre. Si ce n’est pas le cas, notez « raté », et vous aurez appris quelque chose quand même.
+Gardez les bras croisés si ça vous chante, et prenez la place de celle qui lit : tirez une carte pour quelqu’un qui ne vous explique rien, parlez jusqu’au bout, puis demandez-lui honnêtement si ça a tenu. Si ce n’est pas le cas, notez « raté », et vous aurez appris quelque chose quand même. [La règle du silence](/fr/blog/regle-du-silence-tarot/) dit comment s’y prendre.

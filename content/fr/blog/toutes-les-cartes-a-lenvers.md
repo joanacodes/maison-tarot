@@ -65,4 +65,4 @@ Et si vous remarquez que vous recommencez encore et encore en espérant un tirag
 4. Écrivez une seule phrase pour tout le tirage.
 5. Rangez le jeu jusqu’à demain, et relisez la phrase le soir.
 
-Si vous voulez vous entraîner sur les cartes des autres plutôt que sur les vôtres, un [cours](/fr/contact/) est fait pour ça : vous lisez, et je reprends avec vous ce qui tient et ce qui cloche.
+Si vous voulez vous entraîner sur les cartes des autres plutôt que sur les vôtres, [voici où trouver des personnes à lire](/fr/blog/trouver-des-personnes-a-qui-tirer-les-cartes/) : elles vous diront elles-mêmes ce qui tient et ce qui cloche.

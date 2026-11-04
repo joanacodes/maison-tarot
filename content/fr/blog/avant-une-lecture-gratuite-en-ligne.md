@@ -1,4 +1,6 @@
 ---
+# Masqué (nov. 2026) : il décrivait les événements gratuits, désormais masqués. Son adresse mène à l'article sur les arnaques. Pour le remettre : draft: false, et retirer l'alias de arnaque-voyance.md.
+draft: true
 title: "Ce qu’il faut savoir avant une lecture de tarot gratuite en ligne (et comment se passent les événements de la Maison)"
 description: "Les lectures gratuites en ligne de Maison Tarot : vous ne dites rien au lecteur, quelques personnes sont tirées au sort, chacune reçoit une lecture devant les autres, et les ratés sont dits à voix haute. À quoi s’attendre, ce qui est refusé, quoi faire de ce que vous entendez — et comment reconnaître, ailleurs, une « lecture gratuite » qui est un hameçon."
 translationKey: post-free

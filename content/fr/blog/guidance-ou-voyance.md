@@ -47,7 +47,7 @@ M’est-il arrivé des choses sans explication ? Quelques-unes, et quand je les 
 
 ## Ce que le mot vous dit avant de payer {#avant-de-payer}
 
-Le mot affiché sur une page vous dit ce qu’on vous vend. Une voyance avec des dates et des certitudes vend une prédiction. Une guidance vend une direction. Une lecture vend, au mieux, une heure d’attention de quelqu’un — et ici, elle n’est pas vendue du tout : [je fais payer les cours](/fr/blog/ce-que-je-fais-payer/), tandis que les lectures se donnent gratuitement, aux événements.
+Le mot affiché sur une page vous dit ce qu’on vous vend. Une voyance avec des dates et des certitudes vend une prédiction. Une guidance vend une direction. Une lecture vend, au mieux, une heure d’attention de quelqu’un — et ici, elle n’est pas vendue du tout : [les trois cents lectures que j’ai comptées](/fr/blog/le-tarot-marche-t-il-300-tirages/) étaient gratuites, et rien n’est à vendre sur ce site.
 
 En France, la voyance, c’est aussi un marché de numéros surtaxés facturés à la minute, et je me suis penchée sur [ce qu’a révélé une affaire de plateformes de voyance surtaxées](/fr/blog/arnaque-plateforme-voyance/). Quelle que soit l’étiquette, un test marche partout : la personne décrit-elle, ou promet-elle ? Celle qui décrit peut se tromper, et vous le dira. Celle qui promet vend quelque chose que les cartes ne peuvent pas livrer — j’ai écrit sur [ce qui rend un tarologue risqué](/fr/blog/les-oracles-sont-ils-dangereux/), et ce n’est jamais le jeu.
 

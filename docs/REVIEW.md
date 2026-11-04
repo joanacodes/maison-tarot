@@ -28,6 +28,7 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 - **A date clash, fixed.** The page on 20th-century tarot said Waite's *Key to the Tarot* came out in 1910. The Waite and Pamela Colman Smith pages, which cite their source, say it was sold with the deck from December 1909, and that the illustrated *Pictorial Key* followed in 1910. The 20th-century page now says that too.
 - **Sign colours, aligned.** The table on the astrology page gave eight signs different colours from their own pages; Virgo, for instance, was "beige, brown" in the table and "blue, grey" on its page. The table now follows the sign pages, which come from your notes.
 - **Depression.** Your notes ask that nothing about depression be used. Pisces and Black listed it among their keywords; they no longer do, in either language. Two of your published articles, *Tarot and mental health* and *Shadow work for beginners*, name depression as a reason to see a professional. They're yours, and unchanged.
+- **"I've never sold a reading."** Your published article on becoming a reader says so, and a few pages now say it in other words. Your notes also mention paid readings on Etsy. If you did sell readings there, tell me and those pages will say "I don't sell readings" instead.
 - **Legal texts keep their legal wording.** The terms of sale and the disclaimers kept their exact sentences, even where another page quotes them.
 - **Without sales** a legal notice would still be required. A private person with a non-commercial site may stay anonymous by giving their details to the host only, and you're registered as a sole trader, so the notice names you. It shows your business address, never your home.
 
@@ -40,6 +41,7 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
     - **The terms of sale** are a draft. Their address leads to the legal notice.
   - **To bring something back:** each hidden page starts with a note saying what to change (`draft: false`, the noindex lines, the menu in `hugo.toml`).
   - **What the drafts remember**, in case you start again: lessons as you described them (the person reads, you say what's right and what's wrong, then you teach the Learn pages; one to one or in a group); payment by Stripe with no booking page; no in-person meetups.
+  - **Three articles per language were entirely about the old offer**, so they're drafts now: *What I charge for*, *Before a free online reading* and *The first ten minutes* (FR *Ce que je fais payer*, *Avant une lecture gratuite en ligne*, *Les premières minutes d'un cours*). Their addresses lead to About, the article on spotting a fake reader, and Learn.
   - **Articles:** every mention of a lesson, a reading you'd give, or an event is gone or reworded. Where an article sent people to practise or to watch, it now points to the course, The Deck, the method, or the article on finding people to read for.
   - **"I read; you decide"** sits on the hidden Events page. It comes back with the events.
 

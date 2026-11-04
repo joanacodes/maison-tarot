@@ -1,4 +1,6 @@
 ---
+# Masqué (nov. 2026) : il décrivait les cours, qui ne sont plus proposés. Son adresse mène à Apprendre. Pour le remettre : draft: false, et retirer l'alias de apprendre-le-tarot.md.
+draft: true
 title: "Les premières minutes d’un cours de tarot : une carte avant toute explication"
 description: "Pourquoi mes cours de tarot commencent par une carte entre vos mains, avant toute explication, ce que demandent ces premières minutes, et pourquoi personne ne les rate."
 translationKey: "post-first-ten-minutes-tarot-workshop"

@@ -59,7 +59,7 @@ L’honnêteté, c’est ce qui fait qu’une soirée gratuite vaut plus qu’un
 - Ne rien vendre. Pas de « réservez un tirage privé pour approfondir » à la fin. Si vous enseignez, mentionnez-le une fois, à la fin, après une soirée passée à dire où vous avez raté.
 - Tout noter après coup, en face de chaque phrase ce que la personne a reconnu.
 
-Certaines personnes, déjà passées par un tirage gratuit ailleurs, arrivent sur leurs gardes, en attendant l’argumentaire de vente. [Ce qu’il faut savoir avant une lecture gratuite en ligne](/fr/blog/avant-une-lecture-gratuite-en-ligne/), c’est la page que je leur enverrais avant la soirée, pour qu’elles sachent à quoi s’attendre.
+Certaines personnes, déjà passées par un tirage gratuit ailleurs, arrivent sur leurs gardes, en attendant l’argumentaire de vente. Dites-leur avant la soirée que rien ne sera vendu, et envoyez-leur [les signaux d’alerte d’un faux voyant](/fr/blog/arnaque-voyance/), pour qu’elles vérifient par elles-mêmes.
 
 ## Votre première soirée {#prochaine-etape}
 

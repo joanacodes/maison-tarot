@@ -52,7 +52,7 @@ Juste en dessous se cache souvent une demande plus tendre — « comment prendre
 
 Le lieu change ce qui vous attend. Dans une soirée, d’autres écoutent : une personne prudente reste légère, et vous pouvez demander à vous mettre à l’écart ou à arrêter. Dans un salon ou sur un stand, fixez votre budget avant de vous asseoir, et regardez si l’on vous laisse la place de dire « non, ça ne colle pas ».
 
-En ligne, lors d’un événement gratuit, vous serez peut-être l’une des personnes lues devant les autres. [Mes conseils avant d’être lu en ligne](/fr/blog/avant-une-lecture-gratuite-en-ligne/) expliquent comment ça se passe à Maison Tarot, et ce qu’il faut surveiller ailleurs.
+En ligne, lors d’une soirée de lectures gratuites, vous serez peut-être l’une des personnes lues devant les autres. Si la lecture gratuite s’achève sur un problème que seul un paiement réglera, vous tenez un hameçon ; [comment repérer un faux voyant](/fr/blog/arnaque-voyance/) donne les autres signes.
 
 Où que vous soyez, deux signes disent que ce n’est pas un tirage mais une vente : l’urgence (« il faut approfondir, aujourd’hui ») et un sort que seule cette personne saurait lever.
 

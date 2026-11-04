@@ -45,7 +45,7 @@ My own first reading surprised me the same way. I'd expected to need training fi
 
 Because of what the word does next. If I have something you don't, my words start to weigh more than yours, about your own life. A reading is something to think with, not an instruction. You go by your own feeling, not by what a special person told you; that's why I hold that [tarot is not an authority](/blog/tarot-is-not-an-authority/).
 
-The word also makes a reader hard to leave. If the gift is hers alone, you need her every time a question comes up, and tarot should never turn into a circle of dependency, for you or for the person reading. I've never sold a reading. A gift couldn't be taught; this can.
+The word also makes a reader hard to leave. If the gift is hers alone, you need her every time a question comes up, and tarot should never turn into a circle of dependency, for you or for the person reading. No reading of mine has ever been for sale. A gift couldn't be taught; this can.
 
 And the word closes a door. If reading takes a gift, most of the people who'd enjoy it never try. Everyone at Maison Tarot starts on the same footing; it's the premise of everything I teach.
 

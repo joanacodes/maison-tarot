@@ -56,7 +56,7 @@ Alors j’indique la bonne porte — un médecin, un avocat, un thérapeute — 
 1. Avant de lire quelqu’un, obtenez son accord, à chaque fois.
 2. Lisez avant d’apprendre quoi que ce soit de la personne, pour ne pas confondre son histoire avec votre lecture.
 3. Gardez par écrit vos lectures et leur verdict. Comptez les ratés et dites-les.
-4. Transmettez la méthode plutôt que de vendre des réponses. C’est pour cela que je vends des cours et que j’offre les lectures, gratuitement, lors des événements.
+4. Transmettez la méthode plutôt que de vendre des réponses. C’est pour cela que ma méthode est en libre accès sur ce site, et que rien n’y est à vendre.
 5. Arrêtez-vous quand vous êtes fatigué. Moi-même, je range parfois le jeu dès la deuxième heure écoulée, par simple prudence.
 6. Rendez les compliments. Quand on vous dit que vous êtes spécial, [rendez-le avec douceur](/fr/blog/tu-as-un-don/) : la lecture était aussi la sienne.
 

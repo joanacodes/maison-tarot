@@ -1,4 +1,6 @@
 ---
+# Masqué (nov. 2026) : il portait sur les cours et les lectures gratuites, qui ne sont plus proposés. Son adresse mène à À propos. Pour le remettre : draft: false, et retirer l'alias de a-propos.md.
+draft: true
 title: "Ce que je fais payer (les cours) et ce que je donne (les lectures)"
 description: "Ce que je fais payer au tarot (des cours en visio, seul ou en groupe, sur demande), pourquoi je donne les lectures, et si un tarologue doit se faire payer."
 translationKey: "post-what-i-charge-for"

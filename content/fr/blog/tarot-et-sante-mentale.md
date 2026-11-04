@@ -53,6 +53,6 @@ La plupart des gens sont soulagés. Certains sont en colère, et je le comprends
 
 ## La phrase {#la-phrase}
 
-Tout n’est pas une histoire d’esprits. Je le dis aux personnes que je lis, à mes élèves, et à moi-même, parce que dans ce travail, la pente va toujours vers le mystique : un blocage, une énergie, une vie antérieure, une « leçon de l’univers ». Parfois, une personne est à bout de forces. Parfois, elle est en deuil. Parfois, elle a besoin d’un médecin. Les cartes ne le diront pas ; une personne attentive, si.
+Tout n’est pas une histoire d’esprits. Je l’ai dit aux personnes que j’ai lues, à mes élèves, et je me le dis à moi-même, parce que dans ce travail, la pente va toujours vers le mystique : un blocage, une énergie, une vie antérieure, une « leçon de l’univers ». Parfois, une personne est à bout de forces. Parfois, elle est en deuil. Parfois, elle a besoin d’un médecin. Les cartes ne le diront pas ; une personne attentive, si.
 
 Et si c’est vous qui allez mal en lisant ces lignes : un tirage peut attendre. La porte vers laquelle je vous oriente est celle d’un ou d’une professionnelle, psychologue, médecin ou ligne d’écoute, et la franchir n’a rien d’un aveu d’échec. Vous n’avez pas à aller mieux d’abord pour avoir le droit d’y frapper. Vos cartes vous attendront, et la lecture n’en sera que meilleure.

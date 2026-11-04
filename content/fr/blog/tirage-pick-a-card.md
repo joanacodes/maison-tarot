@@ -37,7 +37,7 @@ Trois choses, d’après toutes celles que j’ai regardées depuis.
 
 *La précision plutôt que la flatterie.* Les mauvaises disent à chaque pile qu’elle est spéciale, que quelqu’un pense à elle, que l’abondance arrive. C’est [l’effet Barnum](/fr/blog/pourquoi-les-tirages-sont-justes/) réparti sur quatre piles. Les bonnes s’engagent — « vous avez quitté un travail que vous faisiez bien, et vous faites comme si c’était un soulagement » — et acceptent que trois piles sur quatre ne s’y reconnaissent pas.
 
-*Pas d’entonnoir.* La vidéo qui m’a changée ne m’a rien vendu. Pas de « réservez une lecture privée pour savoir ce que ça veut dire pour vous », pas de « version longue sur Patreon ». [Dès qu’une lecture gratuite existe pour mener ailleurs](/fr/blog/avant-une-lecture-gratuite-en-ligne/), ce n’est plus un cadeau.
+*Pas d’entonnoir.* La vidéo qui m’a changée ne m’a rien vendu. Pas de « réservez une lecture privée pour savoir ce que ça veut dire pour vous », pas de « version longue sur Patreon ». [Dès qu’une lecture gratuite existe pour mener ailleurs](/fr/blog/arnaque-voyance/), ce n’est plus un cadeau.
 
 *Accepter de se tromper à voix haute.* « Si ce n’est pas vous, aucun souci, passez à la pile suivante. » Ceux qui le disent valent la peine d’être regardés.
 

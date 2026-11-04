@@ -45,7 +45,7 @@ Ma propre première lecture m’avait surprise de la même façon. Je pensais qu
 
 À cause de ce que le mot fait ensuite. Si j’ai quelque chose que vous n’avez pas, mes mots se mettent à peser plus lourd que les vôtres, sur votre propre vie. Une lecture sert à réfléchir, pas à recevoir des consignes. Vos décisions suivent votre propre ressenti, pas la parole d’une personne réputée spéciale ; c’est pour ça que je tiens à ce que [le tarot ne soit pas une autorité](/fr/blog/le-tarot-nest-pas-une-autorite/).
 
-Le mot rend aussi la tarologue difficile à quitter. Si le don n’appartient qu’à elle, vous avez besoin d’elle à chaque question, et le tarot ne devrait jamais devenir un cercle vicieux de dépendance, ni pour vous ni pour la personne qui lit. Je vends des cours, jamais de lectures. Un don ne s’enseignerait pas ; ceci s’enseigne.
+Le mot rend aussi la tarologue difficile à quitter. Si le don n’appartient qu’à elle, vous avez besoin d’elle à chaque question, et le tarot ne devrait jamais devenir un cercle vicieux de dépendance, ni pour vous ni pour la personne qui lit. Je n’ai jamais vendu de lectures. Un don ne s’enseignerait pas ; ceci s’enseigne.
 
 Et le mot ferme une porte. Si lire demande un don, la plupart des gens qui y prendraient plaisir n’essaieront jamais. Il n’y a pas d’élus ici ; c’est le point de départ de tout ce que j’enseigne.
 
@@ -60,4 +60,4 @@ Si vous avez déjà dit à quelqu’un qu’il avait un don, vous n’aviez pas 
 
 Le moment qui m’a donné envie d’enseigner, c’est celui où quelqu’un fait exactement ça, tombe juste, et reste bouche bée devant sa propre phrase. Je peux vous décrire ce moment, mais ça ne vous avancera pas beaucoup.
 
-[Le parcours pour apprendre](/fr/apprendre-le-tarot/) est gratuit et commence par cette première carte. Si vous préférez vous faire tirer les cartes avant de les tirer vous-même, les [événements gratuits](/fr/evenements/) tirent les lectures au sort.
+[Le parcours pour apprendre](/fr/apprendre-le-tarot/) est gratuit et commence par cette première carte.

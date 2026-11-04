@@ -48,7 +48,7 @@ These are the words of the cards and of the reading itself. Words like empath, s
 21. **Lens** — the word I use for one way of looking at any card: its colour, its element, its number, its feminine or masculine energy, its astrological mode. Example: through the number lens, every Five is a moment of conflict or trial, whatever the suit.
 22. **Element** — Fire, Water, Air or Earth, the four qualities tied to the suits and to many major arcana. Example: the Fool is an Air card, light and headed somewhere new.
 23. **Intuitive reading** — reading from the impressions a card gives you rather than from a memorised meaning. Example: looking at the Eight of Swords and saying "someone waiting for a permission they don't need".
-24. **Blind reading** — a reading where the person tells you nothing first: no question, no context. Example: at my events, people are drawn at random and say nothing until the end. It's [the silence rule](/blog/the-silence-rule/), and it's how I read.
+24. **Blind reading** — a reading where the person tells you nothing first: no question, no context. Example: the person being read says nothing until the reading is over. It's [the silence rule](/blog/the-silence-rule/), and it's how I read.
 25. **Cold reading** — gathering clues from someone's appearance, reactions and answers, then handing them back as insight. Example: "I sense a loss around you", said to almost anyone, then adjusted to their face. A blind reading is how a reader keeps it out.
 
 ## Where to go from here {#next}
