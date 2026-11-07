@@ -34,8 +34,8 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 
 ## Your answers, applied
 
-- **Nothing is offered any more: no lessons, no readings, no events.** There's no contact page either: your email is at the bottom of every page and on About.
-  - **Removed for good** (still in the project's history if you ever want them back): Events and its two 2027 events, the contact page, the terms of sale, the London, Paris and "learn online" pages, and the three articles per language about the old offer. Their old addresses lead to the blog, About, the legal notice, Learn, or the article on spotting a fake reader.
+- **Nothing is offered any more: no lessons, no readings, no events.** The contact page stays, with one line: if you have a question, write by email. Your email is also at the bottom of every page.
+  - **Removed for good** (still in the project's history if you ever want them back): Events and its two 2027 events, the terms of sale, the London, Paris and "learn online" pages, and the three articles per language about the old offer. Their old addresses lead to the blog, Contact, About, the legal notice, Learn, or the article on spotting a fake reader.
   - **Kept for now, to review with the design:** the Readers' Guide (its download doesn't work yet: there's no PDF and no email tool connected) and the reviews on the home page, which are about readings.
   - **Three articles per language were entirely about the old offer:** *What I charge for*, *Before a free online reading* and *The first ten minutes* (FR *Ce que je fais payer*, *Avant une lecture gratuite en ligne*, *Les premières minutes d'un cours*). Their addresses lead to About, the article on spotting a fake reader, and Learn.
   - **Articles:** every mention of a lesson, a reading you'd give, or an event is gone or reworded. Where an article sent people to practise or to watch, it now points to the course, The Deck, the method, or the article on finding people to read for.

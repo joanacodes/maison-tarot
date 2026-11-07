@@ -10,7 +10,7 @@
 - {{ partial "llms-link.html" (dict "site" $en "ref" "/library/tarot-cards" "label" "The Deck") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/bibliotheque/cartes-tarot" "label" "Le Jeu") }}: the 78 cards, one page each, read through their lenses; bonus sections on symbols, Kabbalah (the Tree of Life), the history of the cards and historical figures
 - {{ partial "llms-link.html" (dict "site" $en "ref" "/blog" "label" "Blog") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/blog" "label" "Blog (FR)") }}: articles
 - {{ partial "llms-link.html" (dict "site" $en "ref" "/guide" "label" "The Readers' Guide") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/guide" "label" "Le Guide du lecteur") }}: a free PDF
-- Questions, by email: {{ $en.Language.Params.email }} (English) · {{ $fr.Language.Params.email }} (French)
+- {{ partial "llms-link.html" (dict "site" $en "ref" "/contact" "label" "Contact") }} · {{ partial "llms-link.html" (dict "site" $fr "ref" "/contact" "label" "Contact (FR)") }}: questions, by email
 
 ## Positioning
 Cards aren't magic, you are. Anyone can learn to read; the systems (numbers, elements, astrology) are lenses, so you never memorise 78 meanings. No hierarchy, no dependency, no cult.
