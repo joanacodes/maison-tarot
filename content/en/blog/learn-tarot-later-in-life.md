@@ -59,6 +59,6 @@ You also tend to know which questions belong elsewhere. Illness and death, pregn
 
 ## Where to start {#start}
 
-Pick the pace that suits you. [The free course](/learn-tarot/) takes one lens at a time, as slowly as you like. And for every question you've been saving up, [write to me](/contact/).
+Pick the pace that suits you. [The free course](/learn-tarot/) takes one lens at a time, as slowly as you like. And for every question you've been saving up, write to me at {{< lang-email >}}.
 
 Either way, the first step is the same: one card, one person who tells you nothing, and the courage to say what you see.

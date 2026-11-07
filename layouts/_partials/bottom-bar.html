@@ -1,10 +1,10 @@
 {{- $other := partial "lang-switch-url.html" . -}}
-{{- /* Le bouton du bas mène au contact : c'est là qu'on demande une leçon particulière depuis la fin des sessions et des ateliers. */ -}}
-{{- $contact := .Site.GetPage "/contact" -}}
+{{- /* Le bouton du bas mène au blog : le site est un blog, et le contact se fait par email (pied de page, À propos). */ -}}
+{{- $blog := .Site.GetPage "/blog" -}}
 <div class="bottom-bar">
   <a class="lang-pill glass" href="{{ $other.url }}" hreflang="{{ $other.lang }}" lang="{{ $other.lang }}" aria-label="{{ i18n "switchAria" }}" data-lang-switch>{{ upper .Language.Lang }}</a>
   <div class="left">
-    {{ with $contact }}<a class="btn btn-solid cta" href="{{ .RelPermalink }}">{{ i18n "nav_contact" }}</a>{{ end }}
+    {{ with $blog }}<a class="btn btn-solid cta" href="{{ .RelPermalink }}">{{ .Params.navTitle | default .Title }}</a>{{ end }}
     <button class="burger" type="button" aria-expanded="false" aria-controls="drawer" aria-label="{{ i18n "menu" }}"><span></span></button>
   </div>
 </div>

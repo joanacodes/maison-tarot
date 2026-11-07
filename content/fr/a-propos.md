@@ -8,6 +8,9 @@ lede: "Maison Tarot est une maison : une école, une bibliothèque, un salon de 
 navTitle: "À propos"
 # Un article masqué sur l’ancienne offre mène ici.
 aliases:
+  - "/contact/"
+  - "/sessions/"
+  - "/ateliers/"
   - "/blog/ce-que-je-fais-payer/"
 ---
 ## Qui je suis
@@ -34,4 +37,4 @@ Et parce qu’une partie de ce qu’on apporte aux cartes n’est pas pour les c
 
 ## Me contacter
 
-Pour une question, passez par la page [contact](/fr/contact/), ou écrivez à {{< lang-email >}}.
+Pour une question, écrivez-moi : {{< lang-email >}}.

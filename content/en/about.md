@@ -8,6 +8,9 @@ lede: "Maison Tarot is a house: a school, a library, a tea room, a place that sm
 navTitle: "About"
 # A hidden article about the old offer leads here.
 aliases:
+  - "/contact/"
+  - "/sessions/"
+  - "/workshops/"
   - "/blog/what-i-charge-for/"
 ---
 ## Who I am
@@ -34,4 +37,4 @@ And because some of what people bring to the cards isn’t for the cards: when i
 
 ## Get in touch
 
-For a question, use the [contact](/contact/) page, or write to {{< lang-email >}}.
+For a question, write to me: {{< lang-email >}}.

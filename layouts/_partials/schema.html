@@ -25,18 +25,9 @@
   {{- if eq .Type "cards" }}{{ $art = merge $art (dict "about" (dict "@type" "Thing" "name" (printf "%s (Rider-Waite-Smith tarot)" .Params.navTitle))) }}{{ end -}}
   {{- $nodes = $nodes | append $art -}}
   {{- end -}}
-{{- else if eq .Type "metro" -}}
-  {{- $nodes = $nodes | append (dict "@type" "Service" "name" .Title "description" .Params.description "url" .Permalink "provider" (dict "@id" $orgId) "serviceType" (cond (eq $lang "fr") "Cours de tarot en visio, en tête-à-tête ou en groupe (divertissement)" "Tarot lessons by video, one to one or in a group (entertainment)") "availableLanguage" (slice "fr" "en") "areaServed" (.Params.areaServed | default (slice))) -}}
-{{- else if eq .Type "events" -}}
-  {{- if .IsPage -}}
-  {{- $loc := cond (eq .Params.mode "online") (dict "@type" "VirtualLocation" "url" (.Params.link | default .Permalink)) (dict "@type" "Place" "name" (.Params.venue | default .Params.city) "address" (.Params.city | default "")) -}}
-  {{- $ev := dict "@type" "Event" "name" .Title "description" .Params.description "url" .Permalink "startDate" (.Params.start | default (.Date.Format "2006-01-02T15:04:05-07:00")) "eventAttendanceMode" (cond (eq .Params.mode "online") "https://schema.org/OnlineEventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode") "eventStatus" "https://schema.org/EventScheduled" "location" $loc "organizer" (dict "@id" $orgId) "inLanguage" $lang "isAccessibleForFree" (eq (.Params.price | default "free") "free") -}}
-  {{- with .Params.end }}{{ $ev = merge $ev (dict "endDate" .) }}{{ end -}}
-  {{- $nodes = $nodes | append $ev -}}
-  {{- end -}}
 {{- end -}}
-{{- /* FAQPage seulement là où la FAQ est affichée (cartes, offres, villes) : Google refuse le balisage d’un contenu invisible */ -}}
-{{- with and (in (slice "cards" "offer" "metro") .Type) .Params.faq -}}
+{{- /* FAQPage seulement là où la FAQ est affichée (pages des cartes) : Google refuse le balisage d’un contenu invisible */ -}}
+{{- with and (eq .Type "cards") .Params.faq -}}
   {{- $q := slice -}}
   {{- range . }}{{ $q = $q | append (dict "@type" "Question" "name" .q "acceptedAnswer" (dict "@type" "Answer" "text" .a)) }}{{ end -}}
   {{- $nodes = $nodes | append (dict "@type" "FAQPage" "mainEntity" $q) -}}

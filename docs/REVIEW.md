@@ -34,16 +34,12 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
 
 ## Your answers, applied
 
-- **Nothing is offered any more: no lessons, no readings, no events.** Contact now says one thing: if you have a question, write by email.
-  - **Hidden, not deleted**, so each can come back:
-    - **Events:** out of the menu and out of Google, like the podcast. The Halloween and Samhain 2027 events are drafts.
-    - **The London, Paris and "learn online" pages** (English and French) are drafts. Their addresses, and every old city address, lead to Learn.
-    - **The terms of sale** are a draft. Their address leads to the legal notice.
-  - **To bring something back:** each hidden page starts with a note saying what to change (`draft: false`, the noindex lines, the menu in `hugo.toml`).
-  - **What the drafts remember**, in case you start again: lessons as you described them (the person reads, you say what's right and what's wrong, then you teach the Learn pages; one to one or in a group); payment by Stripe with no booking page; no in-person meetups.
-  - **Three articles per language were entirely about the old offer**, so they're drafts now: *What I charge for*, *Before a free online reading* and *The first ten minutes* (FR *Ce que je fais payer*, *Avant une lecture gratuite en ligne*, *Les premières minutes d'un cours*). Their addresses lead to About, the article on spotting a fake reader, and Learn.
+- **Nothing is offered any more: no lessons, no readings, no events.** There's no contact page either: your email is at the bottom of every page and on About.
+  - **Removed for good** (still in the project's history if you ever want them back): Events and its two 2027 events, the contact page, the terms of sale, the London, Paris and "learn online" pages, and the three articles per language about the old offer. Their old addresses lead to the blog, About, the legal notice, Learn, or the article on spotting a fake reader.
+  - **Kept for now, to review with the design:** the Readers' Guide (its download doesn't work yet: there's no PDF and no email tool connected) and the reviews on the home page, which are about readings.
+  - **Three articles per language were entirely about the old offer:** *What I charge for*, *Before a free online reading* and *The first ten minutes* (FR *Ce que je fais payer*, *Avant une lecture gratuite en ligne*, *Les premières minutes d'un cours*). Their addresses lead to About, the article on spotting a fake reader, and Learn.
   - **Articles:** every mention of a lesson, a reading you'd give, or an event is gone or reworded. Where an article sent people to practise or to watch, it now points to the course, The Deck, the method, or the article on finding people to read for.
-  - **"I read; you decide"** sits on the hidden Events page. It comes back with the events.
+  - **"I read; you decide"** left with the Events page.
 
 - **The menu: Learn · The Deck · Blog · About.**
   - **Learn** is the free course. The method sits inside it, and so do the lenses: colours, elements, numbers, energies, modes and astrology. Their breadcrumbs now start with Learn.
@@ -57,7 +53,6 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
   - You told me someone's biggest struggles show mostly in Saturn, then in Chiron and Lilith, not in Jupiter. The Jupiter page and *Sun, Moon, rising* now say that, and Jupiter keeps its usual meaning: expansion, luck, excess.
 - **French verbs:** « Je veux » for Leo, « Je ressens » for Cancer, everywhere.
 - **No repeats.** Each of your sayings now lives on one page in each language:
-  - "I read; you decide": events (hidden for now);
   - "A miss is a miss": method;
   - "Take a break from your cards": *Why you should quit tarot reading*;
   - "Tell me nothing": *The silence rule*;
@@ -93,8 +88,7 @@ Everything on the branch `claude/write-all-articles` that needs you, most import
   - the UK's National Domestic Abuse Helpline: 0808 2000 247, free, 24 hours.
 
   Both are on the Tower, Devil and Eight of Swords love pages, with the emergency numbers.
-- **Events.** "Halloween 2027: a free online readings night" and "Samhain 2027: one hour on the Samhain spread" are kept as drafts, with the hidden Events page.
-- **City pages.** London (English), Paris (English and French) and the "learn online" pages are drafts; all their addresses, and those of the 72 other cities and their countries, lead to Learn.
+- **City pages** are gone; their addresses, and those of the 72 other cities and their countries, lead to Learn.
 - **Legal notice:** Joana Mehou-Loko EI, entrepreneur individuel, 47 rue Vivienne, 75002 Paris, SIREN 908 032 139. You are the publication director. The host is GitHub, with its phone number.
 - **Pictures:** you plan about sixty, redesigned with CSS. The 747-prompt list stays in `docs/` as a reference only.
 

@@ -479,6 +479,8 @@ body.menu-open { overflow: hidden; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin-bottom: 0.35rem; font-size: var(--t-s); }
 .site-footer a { text-decoration: none; }
+.site-footer .footer-email { margin: 2rem 0 0; font-size: var(--t-s); color: var(--fg-2); overflow-wrap: anywhere; }
+.site-footer .footer-email a { color: var(--fg); }
 .site-footer .bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: 2.5rem; padding-top: 1.2rem; border-top: 1px solid var(--line); font: var(--t-xs) var(--font-mono); color: var(--muted); }
 
 /* ——— Divers ——— */

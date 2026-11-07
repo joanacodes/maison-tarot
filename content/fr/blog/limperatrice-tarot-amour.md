@@ -67,4 +67,4 @@ Les deux sont épuisants, et les deux commencent à bouger avec la même questio
 
 Choisissez cette semaine une chose qui vous nourrit, vous et personne d’autre : un repas cuisiné rien que pour vous, une longue marche, un après-midi sans personne de qui s’occuper. Remarquez si cela vient naturellement ou si cela demande un effort. Les deux réponses vous apprennent quelque chose.
 
-Si vous voulez explorer l’Impératrice et ses clés de lecture une à une, [l’élément Terre](/fr/bibliotheque/quatre-elements/element-terre/) a sa propre page, comme chaque clé du parcours ; et si une question reste, [écrivez-moi](/fr/contact/).
+Si vous voulez explorer l’Impératrice et ses clés de lecture une à une, [l’élément Terre](/fr/bibliotheque/quatre-elements/element-terre/) a sa propre page, comme chaque clé du parcours ; et si une question reste, écrivez-moi à {{< lang-email >}}.

@@ -72,19 +72,6 @@
 
 <section class="wrap band">
   <div class="grid" style="align-items:start">
-    {{- $whereList := sort (where .Site.RegularPages "Type" "metro") "Params.city" "asc" -}}
-    {{- with .Site.GetPage (cond $fr "/apprendre-le-tarot-en-ligne" "/learn-tarot-online") }}{{ $whereList = $whereList | append . }}{{ end -}}
-    {{- /* Pages de ville, puis la page « en ligne » (les pages pays y ont été fondues). Toutes sont masquées (brouillons)
-         depuis qu'il n'y a plus de cours : la colonne disparaît quand elle n'a rien à lister. */ -}}
-    {{ if $whereList }}
-    <div class="s5">
-      <p class="eyebrow">{{ if $fr }}Où{{ else }}Where{{ end }}</p>
-      <h2 class="mt-0">{{ $p.whereTitle }}</h2>
-      <ul class="index-list">
-        {{ range $whereList }}<li><a href="{{ .RelPermalink }}"><span><span class="title">{{ .Params.city | default (.Params.navTitle | default .Title) }}</span><span class="meta">{{ with .Params.region }}{{ . }}{{ else }}{{ if $fr }}Où que vous soyez{{ else }}Wherever you are{{ end }}{{ end }}</span></span><span class="arrow">→</span></a></li>{{ end }}
-      </ul>
-    </div>
-    {{ end }}
     <div class="s6 o7">{{ partial "guide-form.html" (dict "ctx" . "photo" "guide.jpg") }}</div>
   </div>
 </section>
