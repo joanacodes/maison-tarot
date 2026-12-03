@@ -62,6 +62,7 @@ function leaf(x, y, deg, len = 26, w = 6.5) {
 const WING = [[454, 178], [446, 152], [431, 133], [412, 125], [392, 127], [370, 135], [346, 146], [324, 160], [306, 180],
   [294, 204], [282, 236], [302, 216], [308, 238], [330, 210], [338, 232], [360, 206], [368, 226], [392, 203], [400, 222],
   [424, 202], [432, 218], [454, 208]];
+const COVERTS = [[436, 166], [404, 160], [370, 168], [342, 182], [324, 198]];
 
 // la crinière de la tête de lion vue de face : les joues larges, les oreilles, la barbe en pointe vers le caducée
 const MANE = [[510, 136], [530, 140], [548, 134], [564, 146], [568, 168], [574, 192], [570, 216], [560, 238], [542, 252],
@@ -80,11 +81,12 @@ export function draw() {
   const herHand = blob([[430, 450], [436, 436], [450, 430], [464, 434], [470, 448], [464, 462], [448, 466], [434, 462]]);
   const hisHand = blob([[592, 450], [586, 436], [572, 430], [556, 434], [551, 448], [557, 462], [574, 466], [588, 462]]);
   return [
-    // la tête de lion ailée : les deux ailes, puis la tête par-dessus, ses yeux et son mufle découpés à jour
+    // la tête de lion ailée : les deux ailes, chacune fendue au-dessus des grandes pennes le long du rang des petites
+    // plumes, puis la tête par-dessus, détachée des ailes, ses yeux et son mufle découpés à jour
     blob(WING, 0.8),
     blob(mirror(WING), 0.8),
-    cut(line([[436, 166], [404, 160], [370, 168], [342, 182], [324, 198]], 14)),
-    cut(line(mirror([[436, 166], [404, 160], [370, 168], [342, 182], [324, 198]]), 14)),
+    cut(line(COVERTS, 14)),
+    cut(line(mirror(COVERTS), 14)),
     halo(blob(MANE)),
     blob(tufts(dense(MANE, 17), 8), 0.8),
     cut(leaf(476, 186, 22, 28, 7.5)),
@@ -139,7 +141,8 @@ export function draw() {
     ...cups.map((c) => c.map(halo)),
     ...cups,
 
-    // l'avant-bras de la femme sort de la cape jusqu'à sa main ; celui de l'homme traverse la tunique jusqu'à la sienne
+    // l'avant-bras de la femme sort de la cape jusqu'à sa main ; l'autre bras de l'homme, replié devant la tunique,
+    // tient sa propre coupe
     member([[392, 474], [434, 452]], [FOREARM], 1),
     herHand,
     member([[666, 474], [594, 452]], [FOREARM], -1),

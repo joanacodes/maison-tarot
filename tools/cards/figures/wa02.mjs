@@ -1,11 +1,11 @@
 // Deux de Bâtons (Two of Wands), d'après la carte de Pamela Colman Smith, 1909 : l'homme en long manteau et en bonnet,
-// debout sur le rempart, le globe dans une main, l'autre tenant le bâton posé sur le merlon à la croix de roses et de
-// lys ; le second bâton est fixé au mur par un anneau.
+// debout sur le rempart, le globe dans une main, l'autre tenant le bâton posé sur le merlon ; le second bâton est fixé
+// au mur par un anneau.
 import { blob, circle, cut, line, poly } from '../kit/silhouettes/lib.mjs';
 import { wand } from '../suits.mjs';
 
-// la marge qui détache une forme de ce qui est derrière elle
-const halo = (s) => cut(s.stroke ? { ...s, width: s.width + 20 } : { ...s, grow: 20 });
+// la marge qui détache une forme (ou une liste de formes) de ce qui est derrière elle
+const halo = (s) => (Array.isArray(s) ? s.map(halo) : cut(s.stroke ? { ...s, width: s.width + 20 } : { ...s, grow: 20 }));
 
 export function draw() {
   // l'homme, de profil vers la gauche : le manteau d'un seul tenant du col à l'ourlet, son pan de devant qui tombe
@@ -33,7 +33,7 @@ export function draw() {
     cut(line([[257, 894], [372, 894], [372, 843], [750, 843]], 14)),
 
     // le bâton de droite devant le mur, puis l'anneau qui l'y attache
-    rightWand.map(halo),
+    halo(rightWand),
     rightWand,
     poly([[644, 778], [700, 778], [700, 800], [644, 800]]),
 

@@ -40,12 +40,13 @@ export function draw() {
     line([[590, 180], [608, 175], [626, 178], [644, 172], [660, 164]], 12),
   ];
 
-  // la foule à pied, à gauche : une tête levée vers le cavalier, coiffée d'un chapeau, et les épaules
+  // la foule à pied, à gauche : un homme coiffé d'une toque, la tête levée vers le cavalier, et ses épaules ; les
+  // autres têtes de la carte, serrées entre les bâtons et le manteau, sont omises
   const crowd = [
-    blob([[268, 500], [286, 492], [298, 500], [300, 514], [306, 526], [300, 532], [301, 544], [294, 556], [298, 570],
-      [318, 588], [324, 622], [262, 628], [262, 560]]),
-    ellipse(282, 490, 24, 10, -12),
-    circle(284, 478, 13),
+    blob([[246, 540], [238, 520], [240, 500], [250, 486], [264, 480], [276, 486], [279, 497], [285, 506], [279, 511],
+      [280, 518], [276, 527], [266, 532], [266, 546]]),
+    ellipse(256, 484, 22, 9, -15),
+    blob([[236, 548], [262, 542], [286, 554], [300, 576], [312, 600], [318, 626], [236, 630]]),
   ];
   // les poings serrés sur les deux bâtons, chacun au bout de son avant-bras
   const fists = [
@@ -88,7 +89,7 @@ export function draw() {
   const riderHead = [
     blob([[396, 402], [388, 384], [386, 362], [392, 340], [406, 326], [424, 320], [440, 326], [448, 340], [449, 354],
       [453, 362], [463, 375], [454, 380], [452, 388], [446, 395], [438, 400], [432, 404], [432, 414], [400, 414]]),
-    laurel(420, 360, 40, 160, 300, 6, 12, -150),
+    laurel(420, 360, 39, 165, 305, 7, 11, -150),
   ];
   // la jambe qui pend le long du caparaçon, le pied tendu vers l'avant
   const leg = [

@@ -1,6 +1,6 @@
 // Six de Pentacles (Six of Pentacles), d'après la carte de Pamela Colman Smith, 1909 : le marchand debout, la balance à
-// la main droite, fait l'aumône au mendiant agenouillé à sa droite ; un second mendiant attend à genoux à sa gauche ;
-// six deniers au-dessus d'eux, trois en haut, deux à gauche, un à droite.
+// la main gauche, fait de la droite l'aumône au mendiant agenouillé de ce côté ; un second mendiant attend à genoux de
+// l'autre ; six deniers au-dessus d'eux, trois en haut, deux de part et d'autre de sa tête, un plus bas à gauche.
 import { blob, cut, line, poly } from '../kit/silhouettes/lib.mjs';
 import { pentacle } from '../suits.mjs';
 
@@ -50,8 +50,8 @@ export function draw() {
     // les six deniers
     [[319, 158], [500, 158], [680, 158], [320, 294], [683, 290], [319, 423]].map(([x, y]) => pentacle(x, y, 49)),
 
-    // le marchand : le grand manteau ouvert sur la tunique, la manche gauche pendante, le bras droit levé à hauteur
-    // d'épaule ; la tunique rayée, les franges et la manche droite pendante sont omises
+    // le marchand : le grand manteau ouvert sur la tunique, la manche droite pendante, le bras gauche levé à hauteur
+    // d'épaule ; la tunique rayée, les franges et la manche qui pend sous le bras levé sont omises
     blob([[466, 372], [458, 386], [450, 404], [444, 432], [438, 466], [432, 500], [426, 540], [424, 600], [428, 640],
       [444, 660], [444, 700], [446, 726], [480, 731], [520, 735], [560, 732], [600, 728], [613, 718], [614, 680],
       [610, 630], [604, 580], [601, 520], [604, 470], [610, 432], [632, 424], [656, 420], [656, 392], [636, 378],
@@ -64,7 +64,7 @@ export function draw() {
       [486, 326]]),
     blob([[470, 318], [466, 328], [464, 337], [452, 351], [462, 354], [466, 358], [468, 362], [478, 370], [496, 370],
       [520, 360], [528, 342], [505, 322]]),
-    // l'avant-bras gauche tendu vers le bas et la main qui laisse tomber les pièces (les pièces, trop petites, sont omises)
+    // l'avant-bras droit tendu vers le bas et la main qui laisse tomber les pièces (les pièces, trop petites, sont omises)
     line([[438, 470], [416, 524]], 26),
     blob([[402, 528], [418, 524], [428, 534], [422, 550], [410, 564], [394, 576], [378, 580], [370, 574], [380, 562],
       [392, 546]]),

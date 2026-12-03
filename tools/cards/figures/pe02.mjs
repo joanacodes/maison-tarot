@@ -1,13 +1,13 @@
 // Deux de Pentacles (Two of Pentacles), d'après la carte de Pamela Colman Smith, 1909 : le jongleur au haut bonnet
 // danse sur un pied, un denier dans chaque main, les deux deniers pris dans la boucle sans fin d'un ruban en huit.
-import { blob, cut, limb, line, poly } from '../kit/silhouettes/lib.mjs';
+import { blob, circle, cut, limb, line, poly } from '../kit/silhouettes/lib.mjs';
 import { member } from '../shapes.mjs';
 import { pentacle } from '../suits.mjs';
 
 // la marge qui détache une forme de ce qui est derrière elle
 const halo = (s) => cut(s.stroke ? { ...s, width: s.width + 20 } : { ...s, grow: 20 });
 
-// une courbe lisse et fermée par des points (Catmull-Rom), échantillonnée finement : `steps` points par intervalle
+// une courbe lisse et fermée par des points (Catmull-Rom), échantillonnée finement : STEPS points par intervalle
 const STEPS = 10;
 function loop(points) {
   const n = points.length;
@@ -56,7 +56,7 @@ export function draw() {
   const skirt = poly([[408, 585], [596, 575], [606, 608], [592, 628], [576, 612], [562, 644], [544, 624], [524, 656],
     [507, 636], [489, 664], [470, 640], [451, 660], [433, 638], [415, 655], [398, 634]]);
   return [
-    // le sol, une bande sous le pied d'appui
+    // le sol, une bande sous le pied d'appui ; la mer houleuse du fond et ses deux navires sont omis
     poly([[262, 866], [738, 866], [738, 928], [262, 928]]),
 
     // les jambes et les souliers pointus : le pied d'appui posé, l'autre levé dans le pas de danse
@@ -64,7 +64,8 @@ export function draw() {
     blob([[494, 816], [516, 814], [529, 832], [528, 850], [508, 861], [484, 870], [461, 877], [453, 871], [467, 854],
       [481, 835]]),
     member([[558, 642], [582, 690], [558, 778]], [BENT_THIGH, BENT_SHIN], 1),
-    blob([[544, 774], [568, 772], [583, 789], [597, 805], [607, 821], [601, 834], [578, 829], [556, 819], [541, 800]]),
+    blob([[544, 774], [568, 772], [583, 789], [598, 806], [611, 824], [613, 836], [598, 833], [576, 828], [555, 818],
+      [541, 800]]),
 
     // la tunique serrée à la ceinture, la jupe détachée des jambes par un jour qui en suit les dents
     halo(skirt),
@@ -73,15 +74,15 @@ export function draw() {
       [430, 404], [450, 396], [464, 390]]),
     skirt,
 
-    // la tête de profil, tournée vers le denier levé, le cou ; la mèche bouclée sous le bonnet
+    // le cou et la tête de profil, tournée vers le denier levé, les cheveux sous le bonnet ; ses boucles sont omises
     limb(474, 376, 15, 478, 398, 18),
     blob([[452, 314], [447, 327], [442, 334], [431, 348], [443, 354], [441, 361], [445, 369], [449, 376], [458, 380],
       [474, 381], [492, 374], [508, 371], [522, 362], [528, 345], [527, 330], [520, 318], [495, 308], [468, 306]]),
     // le haut bonnet penché vers la droite, son bord roulé
     blob([[468, 296], [481, 268], [497, 244], [516, 222], [535, 210], [552, 213], [559, 230], [556, 252], [545, 276],
       [534, 300], [526, 322]], 0.9),
-    blob([[439, 299], [462, 293], [492, 300], [517, 311], [532, 323], [530, 340], [510, 337], [484, 327], [460, 317],
-      [441, 312]]),
+    blob([[443, 300], [463, 294], [492, 300], [517, 311], [532, 323], [530, 340], [510, 337], [484, 327], [461, 318],
+      [445, 313]]),
 
     // le bras levé : l'épaule, la manche bouffante qui pend sous le coude, l'avant-bras qui remonte vers le denier
     blob([[388, 414], [400, 404], [418, 400], [434, 404], [438, 425], [432, 450], [420, 466], [400, 466], [385, 450],
@@ -96,12 +97,12 @@ export function draw() {
 
     // les deux deniers ; celui de droite détaché de la manche
     pentacle(310, 355, 47),
-    halo({ d: `M597 526 a47 47 0 1 0 94 0 a47 47 0 1 0 -94 0 Z` }),
+    halo(circle(644, 526, 47)),
     pentacle(644, 526, 47),
-    // les mains qui les tiennent par dessous, posées après eux (le poignet de droite devant le bord du denier)
+    // les mains qui les tiennent par-dessous, posées après eux (le poignet de droite devant le bord du denier)
     blob([[296, 405], [312, 401], [330, 399], [342, 407], [344, 421], [334, 431], [316, 431], [300, 426], [292, 415]]),
-    blob([[592, 548], [612, 547], [628, 556], [640, 561], [658, 565], [669, 574], [661, 583], [640, 585], [620, 579],
-      [598, 571]]),
+    blob([[584, 546], [610, 546], [630, 553], [648, 559], [664, 565], [671, 574], [662, 581], [638, 582], [612, 578],
+      [590, 572], [580, 560]]),
 
     // le ruban : d'abord le brin de derrière, détaché de la poitrine et des manches qu'il croise, puis celui de devant,
     // détaché du premier là où ils se croisent

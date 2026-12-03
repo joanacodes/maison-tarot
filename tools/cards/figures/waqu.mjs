@@ -1,9 +1,26 @@
 // Reine de Bâtons (Queen of Wands), d'après la carte de Pamela Colman Smith, 1909 : la reine assise de face sur son trône aux lions, le bâton feuillu dans la main droite, le tournesol dans la gauche, le chat noir assis à ses pieds.
-import { blob, circle, cut, ellipse, line, poly } from '../kit/silhouettes/lib.mjs';
+import { blob, circle, cut, ellipse, limb, line, poly } from '../kit/silhouettes/lib.mjs';
 import { wand } from '../suits.mjs';
 
 // la marge qui détache une forme de ce qui est derrière elle
 const halo = (s) => cut(s.stroke ? { ...s, width: s.width + 20 } : { ...s, grow: 20 });
+
+// le dessin est relevé sur la carte, puis ramené à 89 % autour du bas de l'image, pour que les quatre reines
+// assises aient la même taille : sur la carte, celle-ci paraît plus grande que les trois autres. L'épaisseur des
+// traits et des jours ne change pas.
+const SCALE = 0.89;
+const ANCHOR = [500, 930];
+function resize(shape) {
+  const at = (x, y) => [ANCHOR[0] + (x - ANCHOR[0]) * SCALE, ANCHOR[1] + (y - ANCHOR[1]) * SCALE];
+  const path = (d) => d.replace(/([MLCa])([^MLCaZ]*)/g, (m, c, args) => {
+    const n = args.trim().split(/\s+/).map(Number);
+    const out = c === 'a'
+      ? n.map((v, i) => ([0, 1, 5, 6].includes(i % 7) ? v * SCALE : v))
+      : n.flatMap((v, i) => (i % 2 ? [] : at(v, n[i + 1])));
+    return `${c}${out.map((v) => Math.round(v * 10) / 10).join(' ')} `;
+  });
+  return shape.stroke ? { ...shape, stroke: path(shape.stroke) } : { ...shape, d: path(shape.d) };
+}
 
 // un accoudoir du trône : le chapiteau cannelé, et dessous le lion sculpté de profil, la tête ronde de sa crinière, le
 // mufle avancé, la crinière qui descend en mèches jusqu'aux pattes ; `side` vaut -1 à gauche (le lion regarde à
@@ -12,22 +29,21 @@ function pedestal(cx, side) {
   const at = ([u, y]) => [cx + side * u, y];
   return [
     poly([[-33, 604], [33, 604], [33, 616], [29, 618], [29, 640], [-29, 640], [-29, 618], [-33, 616]].map(at)),
-    circle(...at([2, 668]), 31),
-    blob([[8, 648], [26, 651], [37, 659], [43, 669], [41, 681], [35, 694], [22, 701], [8, 699]].map(at)),
-    blob([[-28, 680], [14, 694], [26, 706], [20, 722], [27, 740], [20, 758], [28, 776], [22, 794], [32, 814], [38, 832],
-      [38, 846], [-28, 846]].map(at)),
+    circle(...at([8, 667]), 30),
+    blob([[18, 648], [34, 650], [44, 657], [49, 667], [47, 680], [42, 692], [30, 700], [16, 700]].map(at)),
+    blob([[-28, 680], [12, 690], [26, 704], [32, 728], [28, 750], [36, 770], [32, 792], [40, 812], [44, 832], [44, 846],
+      [-28, 846]].map(at)),
   ];
 }
 // la gueule ouverte du lion, un coin découpé dans le mufle
-const mouth = (cx, side) => cut(poly([[50, 674], [25, 684], [48, 696]].map(([u, y]) => [cx + side * u, y])));
+const mouth = (cx, side) => cut(poly([[56, 675], [30, 685], [54, 697]].map(([u, y]) => [cx + side * u, y])));
 
 export function draw() {
-  const gown = blob([[470, 318], [452, 312], [430, 322], [412, 338], [400, 360], [390, 388], [382, 414], [377, 440],
-    [372, 462], [362, 500], [350, 530], [345, 565], [342, 605], [337, 645], [330, 690], [320, 740], [310, 790],
-    [303, 830], [302, 852], [312, 864], [345, 867], [378, 866], [420, 857], [470, 851], [530, 849], [590, 849],
-    [640, 846], [690, 842], [708, 836], [704, 820], [690, 795], [674, 752], [658, 704], [646, 660], [638, 620],
-    [626, 585], [614, 556], [620, 520], [628, 480], [626, 446], [618, 414], [608, 384], [596, 360], [578, 340],
-    [556, 326], [536, 318], [516, 316]]);
+  const gown = blob([[470, 318], [452, 312], [430, 320], [410, 332], [394, 352], [386, 380], [380, 412], [376, 440],
+    [372, 462], [366, 500], [362, 560], [360, 620], [358, 700], [336, 742], [328, 800], [322, 840], [320, 854],
+    [350, 858], [385, 856], [420, 852], [470, 849], [530, 848], [590, 848], [640, 845], [690, 841], [712, 836],
+    [714, 800], [708, 770], [690, 742], [668, 714], [652, 672], [642, 630], [630, 590], [614, 556], [620, 520],
+    [628, 480], [626, 446], [618, 414], [608, 384], [596, 360], [578, 340], [556, 326], [536, 318], [516, 316]]);
   const head = [
     blob([[494, 230], [515, 232], [532, 242], [541, 258], [542, 278], [537, 293], [524, 300], [510, 305], [496, 307],
       [482, 304], [468, 298], [454, 290], [448, 274], [449, 256], [456, 242], [472, 233]]),
@@ -42,7 +58,7 @@ export function draw() {
       return ellipse(494 + 90 * Math.sin(a), 292 - 90 * Math.cos(a), 7.5, 17, deg);
     }),
   ];
-  // le tournesol : la tige, deux grandes feuilles, la fleur ronde aux pétales en pointe
+  // le tournesol : la tige, deux grandes feuilles, le cœur rond de la fleur entouré de ses pétales
   const sunflower = [
     line([[641, 596], [643, 520], [647, 400], [648, 365]], 13),
     blob([[642, 412], [630, 408], [617, 418], [611, 436], [614, 456], [622, 462], [632, 450], [640, 432]]),
@@ -60,44 +76,54 @@ export function draw() {
   const rightFist = blob([[612, 505], [628, 498], [648, 500], [662, 510], [664, 526], [655, 540], [636, 545], [618, 540],
     [608, 526]]);
   return [
-    // le haut dossier du trône, qui monte hors de la carte ; la tapisserie aux lions et aux tournesols est omise
+    // le haut dossier du trône, coupé en haut comme par le bord de la carte ; la tapisserie aux lions et aux tournesols
+    // est omise
     poly([[377, 74], [615, 74], [615, 620], [377, 620]]),
     // les deux accoudoirs aux lions, de part et d'autre de la robe
     pedestal(321, -1),
     pedestal(670, 1),
     mouth(321, -1),
     mouth(670, 1),
-    // l'estrade sous ses pieds ; les pyramides du fond sont omises
+    // l'estrade sous ses pieds, le bord de sa marche fendu de part et d'autre du bâton et du chat ; les pyramides du
+    // fond sont omises
     poly([[298, 846], [712, 842], [762, 872], [762, 933], [238, 933], [238, 878]]),
+    cut(line([[230, 890], [398, 890]], 14)),
+    cut(line([[476, 890], [770, 890]], 14)),
 
     // la reine assise de face : le manteau sur les épaules, la robe large qui tombe jusqu'à l'estrade, les manches
     halo(gown),
     gown,
-    // le bord intérieur des deux manches, fendu dans la robe, qui fait lire les bras descendant vers les mains
-    cut(line([[412, 408], [405, 450], [400, 500], [398, 556]], 12)),
-    cut(line([[578, 408], [577, 450], [580, 500], [586, 552]], 12)),
+    // le bord intérieur des deux manches, fendu dans la robe, qui fait lire les bras descendant vers les mains, et le
+    // pli de la robe entre les genoux
+    cut(line([[418, 408], [414, 450], [412, 500], [410, 540], [402, 568], [386, 588]], 14)),
+    cut(line([[572, 408], [568, 450], [570, 500], [576, 532], [584, 550]], 14)),
+    cut(line([[496, 626], [491, 690], [492, 752]], 14)),
     // la tête droite, les cheveux sur les oreilles, détachée du dossier par un jour ; la couronne posée dessus
     head.map(halo),
     crown.map(halo),
     head,
     crown,
 
-    // le tournesol tenu dans la main gauche, la fleur au niveau de la tête
+    // le tournesol tenu dans la main gauche, la fleur au niveau de la tête ; le poignet rattache la main à la manche
     sunflower.flat().map(halo),
     sunflower,
     halo(rightFist),
+    limb(596, 526, 15, 620, 520, 17),
     rightFist,
 
-    // le bâton tenu droit dans la main droite, son pied posé sur l'estrade
+    // le bâton tenu droit dans la main droite, son pied posé sur l'estrade ; la main fermée dessus, rattachée à la
+    // manche par le poignet
     staff.map(halo),
     staff,
+    limb(370, 484, 13, 396, 478, 15),
     leftFist,
 
-    // le chat noir assis devant l'estrade, découpé dans la robe et l'estrade : les oreilles dressées, la queue
+    // le chat noir assis devant l'estrade, découpé dans la robe et l'estrade, qui garde un bord sous ses pattes : les
+    // oreilles dressées, le corps en poire, la queue qui remonte sur la marche
     cut(blob([[428, 800], [427, 785], [430, 768], [443, 781], [455, 779], [467, 781], [478, 766], [481, 785], [480, 802],
       [474, 818], [462, 826], [446, 826], [434, 818]])),
-    cut(blob([[436, 818], [470, 818], [482, 840], [488, 870], [492, 900], [494, 940], [416, 940], [418, 900], [424, 865],
-      [430, 838]])),
-    cut(line([[488, 920], [510, 912], [530, 898], [548, 880]], 15)),
-  ];
+    cut(blob([[436, 818], [470, 818], [482, 840], [488, 868], [492, 894], [490, 914], [455, 918], [420, 914], [418, 894],
+      [424, 865], [430, 838]])),
+    cut(line([[476, 904], [508, 898], [530, 888], [548, 872]], 15)),
+  ].flat(Infinity).map(resize);
 }

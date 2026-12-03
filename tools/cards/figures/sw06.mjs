@@ -29,9 +29,9 @@ const BOOT = [[0, 19, 19], [0.25, 18, 17], [0.7, 15, 14], [1, 14, 13]];
 export function draw() {
   // les six épées, de la plus lointaine à la plus proche : les quatre du fond à droite, serrées, la plus haute derrière
   // les autres, puis les deux de devant ; une marge détache chacune de celles qu'elle croise
-  const back = [standing(692, 360, 740, 13), standing(659, 386, 750, 13), standing(731, 410, 735, 13),
-    standing(627, 418, 760, 13)];
-  const front = [standing(573, 446, 790, 14), standing(516, 472, 790, 14)];
+  const back = [standing(694, 362, 740, 14), standing(728, 394, 735, 14), standing(664, 388, 750, 14),
+    standing(634, 414, 760, 14)];
+  const front = [standing(572, 440, 790, 14), standing(510, 466, 790, 14)];
 
   // la barque vue de trois quarts arrière : le plat-bord du fond, la proue qui se relève à droite, le flanc proche
   // dont le bord est fendu dans la barque pleine
@@ -61,11 +61,12 @@ export function draw() {
   const lowerHand = blob([[466, 630], [484, 624], [502, 632], [508, 648], [500, 664], [482, 666], [468, 654]]);
 
   // la femme assise, encapuchonnée de la tête aux pieds, et l'enfant blotti contre elle, la tête baissée
-  const woman = blob([[576, 594], [594, 598], [608, 614], [614, 642], [616, 672], [622, 700], [638, 722], [650, 752],
-    [656, 786], [652, 812], [600, 820], [540, 824], [510, 820], [508, 770], [510, 720], [516, 676], [528, 642],
-    [546, 616], [562, 600]]);
-  const child = blob([[478, 672], [494, 680], [502, 700], [504, 740], [502, 800], [482, 824], [454, 826], [440, 804],
-    [440, 760], [446, 720], [458, 690]]);
+  const woman = blob([[574, 590], [594, 594], [607, 608], [613, 632], [614, 660], [612, 684], [616, 698], [638, 712],
+    [654, 740], [662, 780], [658, 814], [600, 822], [540, 826], [508, 822], [504, 780], [504, 730], [510, 700],
+    [522, 684], [536, 672], [540, 656], [540, 636], [550, 612], [560, 598]]);
+  const child = blob([[446, 674], [458, 668], [470, 672], [476, 684], [474, 698], [478, 706], [488, 716], [494, 740],
+    [500, 790], [496, 820], [470, 830], [444, 828], [432, 808], [430, 770], [432, 734], [438, 712], [440, 698],
+    [440, 686]]);
 
   const lowerPole = line([poleAt(660), POLE_TO], 18);
 
