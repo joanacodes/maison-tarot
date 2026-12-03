@@ -5,7 +5,8 @@
 //
 //   node tools/cards/check.mjs ar00 [ar01 …] [--out <dossier>]      (par défaut /tmp/cartes)
 //
-// Le canevas fait 1000 × 1000. L'image de la carte, sans son cadre ni son titre, y est posée de y 70 à y 930, centrée :
+// Le canevas fait 1000 × 1000. L'image de la carte, sans son cadre ni son titre, y est posée de y 70 à y 930, centrée
+// (les cartes numérales, sans titre, ont l'image plus haute : elle y est un peu moins grande) :
 // les huit dessins réduisent ensuite le tout autour du centre, ce qui laisse la marge que demandent leurs bords.
 import { readFile, mkdir } from 'node:fs/promises';
 import { createRequire } from 'node:module';
@@ -15,10 +16,14 @@ import { ROOT, drawnCards } from './cards.mjs';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
-// l'image dans le scan de 480 × 800 : entre les filets noirs du cadre, au-dessus du cartouche du titre
-const ART = { x: 23, y: 16, w: 434, h: 711 };
-const K = 860 / ART.h;
-const AT = { x: 500 - (ART.w * K) / 2, y: 70, w: ART.w * K, h: 860 };
+// l'image dans le scan de 480 × 800, entre les filets noirs du cadre : au-dessus du cartouche du titre pour les arcanes
+// majeurs, les as et les figures ; jusqu'au filet du bas pour les cartes numérales (2 à 10), qui n'ont pas de titre
+const PIP = /^(cu|pe|sw|wa)(0[2-9]|10)$/;
+const placing = (id) => {
+  const ART = PIP.test(id) ? { x: 23, y: 16, w: 434, h: 767 } : { x: 23, y: 16, w: 434, h: 711 };
+  const K = 860 / ART.h;
+  return { ART, K, AT: { x: 500 - (ART.w * K) / 2, y: 70, w: ART.w * K, h: 860 } };
+};
 
 const args = process.argv.slice(2);
 const out = args.includes('--out') ? args[args.indexOf('--out') + 1] : '/tmp/cartes';
@@ -42,6 +47,7 @@ const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 3 * 620 + 20, height: 640 } });
 for (const card of cards) {
   const scan = (await readFile(`${ROOT}assets/cards/${card.id}.jpg`)).toString('base64');
+  const { ART, K, AT } = placing(card.id);
   const image = `<clipPath id="art"><rect x="${AT.x}" y="${AT.y}" width="${AT.w}" height="${AT.h}"/></clipPath>`
     + `<image href="data:image/jpeg;base64,${scan}" x="${AT.x - ART.x * K}" y="${AT.y - ART.y * K}" width="${480 * K}" height="${800 * K}" clip-path="url(#art)"/>`;
   const shapes = card.draw();

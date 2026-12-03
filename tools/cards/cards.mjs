@@ -5,8 +5,11 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 export const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 
-// les huit dessins noir et blanc choisis pour les réseaux de The Astro Study (kit/styles/mono/), dans l'ordre du choix
-export const DESIGNS = ['line', 'brush', 'stipple', 'halftone', 'mosaic', 'constellation', 'woodcut', 'paper-cut'];
+// les dessins propres à Maison Tarot (kit/styles/mono/), choisis le 3 décembre 2026 : les quatre dessins de l'étude noir
+// et blanc que The Astro Study n'a pas retenus, pour que les deux marques ne se ressemblent plus
+export const DESIGNS = ['topographic', 'op-art', 'scratchboard', 'stencil'];
+// les huit premiers dessins, ceux des réseaux de The Astro Study : seuls les 22 arcanes majeurs y ont été rendus
+export const FIRST_DESIGNS = ['line', 'brush', 'stipple', 'halftone', 'mosaic', 'constellation', 'woodcut', 'paper-cut'];
 const here = fileURLToPath(new URL('.', import.meta.url));
 
 // cards.yml est une liste plate de clés à valeur simple : quelques lignes la lisent, sans dépendance à installer

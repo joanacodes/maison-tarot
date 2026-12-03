@@ -57,21 +57,30 @@ Puis http://localhost:1313/ — la racine est le site anglais ; le français est
 
 ## Images des cartes pour les réseaux
 
-Chaque carte dessinée en silhouette d’après l’image de Pamela Colman Smith (1909), puis rendue dans les huit dessins noir et blanc des réseaux de The Astro Study : trait, pinceau, pointillé, trame, mosaïque, constellation, gravure sur bois, papier découpé. Ces images ne servent qu’aux publications : le site ne les lit pas, Hugo ne les copie pas.
+Les 78 cartes dessinées en silhouette d’après les images de Pamela Colman Smith (1909), puis rendues dans les quatre
+dessins propres à Maison Tarot (choisis le 3 décembre 2026, pour ne plus ressembler à The Astro Study) : lignes de
+niveau (`topographic`), lignes réglées (`op-art`), carte à gratter (`scratchboard`) et pochoir (`stencil`). Les 22
+arcanes majeurs existent aussi dans les huit premiers dessins, ceux qu’ils partageaient avec The Astro Study (trait,
+pinceau, pointillé, trame, mosaïque, constellation, gravure sur bois, papier découpé). Ces images ne servent qu’aux
+publications : le site ne les lit pas, Hugo ne les copie pas.
 
 | Quoi | Où |
 | --- | --- |
-| Les images, 2000 × 2000 px, en quatre versions : blanc sur noir, noir sur blanc, encre blanche ou noire sur fond transparent | `images/cards/<dessin>/<id>-<slug>--<version>.png` |
+| Les images, 2000 × 2000 px, en six versions : blanc sur noir, noir sur blanc, encre blanche ou noire sur fond transparent, or sur noir (`#a88c52` sur `#0a0a0a`), encre or sur fond transparent | `images/cards/<dessin>/<id>-<slug>--<version>.png` |
+| Les huit premiers dessins (arcanes majeurs seulement), en quatre versions, sans l’or | `images/cards/<premier dessin>/` |
 | La silhouette seule, noire sur fond transparent, à recolorer | `images/cards/silhouettes/<id>-<slug>.svg` |
 | Le dessin de chaque carte (formes du kit, commentées) | `tools/cards/figures/<id>.mjs` |
-| Le kit et les huit dessins, copiés tels quels de The Astro Study | `tools/cards/kit/` |
+| Les quatre enseignes des mineurs (coupe, denier, épée, bâton), dessinées une fois pour les 56 cartes | `tools/cards/suits.mjs` |
+| Le kit et les dessins (les quatre de Maison Tarot viennent de l’étude noir et blanc de The Astro Study, qui ne les a pas retenus) | `tools/cards/kit/` |
 
 ```
-node tools/cards/check.mjs ar00                 # la carte de 1909, le dessin, et l'un sur l'autre (pour dessiner)
-node tools/cards/render.mjs                     # toutes les images ; ou : render.mjs woodcut --cards ar00,ar01
-node tools/cards/page.mjs /tmp/page             # une page pour tout voir d'un coup
+node tools/cards/check.mjs cu02                 # la carte de 1909, le dessin, et l'un sur l'autre (pour dessiner)
+node tools/cards/preview.mjs cu02               # le dessin dans les quatre dessins de Maison Tarot, côte à côte
+node tools/cards/render.mjs                     # toutes les images ; ou : render.mjs stencil --cards cu02,cu03
+node tools/cards/render.mjs woodcut --cards ar00  # un des huit premiers dessins, en le nommant
 ```
-Il faut Node et Playwright (Chromium) pour le rendu, Python et Pillow pour les niveaux de gris et la transparence.
+Il faut Node et Playwright (Chromium) pour le rendu, Python et Pillow pour les niveaux de gris, la transparence et l’or
+(`tools/cards/kit/styles/versions.py`).
 
 ## Avant la mise en ligne
 
